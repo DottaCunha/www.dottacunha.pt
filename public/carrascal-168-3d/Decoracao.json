@@ -1,0 +1,384 @@
+{
+ "pecas": [
+  {
+   "nome": "Decoração — Quarto 1 — Cama de casal (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão; sem almofadas nem roupa de cama (Diogo, 29-11) (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — base estofada em bouclé creme",
+    "Cama — soco recuado escuro",
+    "Cama — roupa de cama branca"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — soco recuado escuro",
+    "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Cama de casal (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão; sem almofadas nem roupa de cama (Diogo, 29-11) (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — base estofada em bouclé creme",
+    "Cama — soco recuado escuro",
+    "Cama — roupa de cama branca"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — soco recuado escuro",
+    "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Cadeira do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cadeira de tubo cromado com assento e costas em tecido cinzento claro, de frente para a secretária (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira do ateliê — tecido cinzento claro",
+    "Aço cromado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cadeira do ateliê (Piso 2) — Cadeira do ateliê — tecido cinzento claro",
+    "Decoração — Quarto — Cadeira do ateliê (Piso 2) — Aço cromado"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Cama de casal (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos e colchão (Diogo, 29-11: sem almofadas nem roupa de cama) (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — base estofada em bouclé creme",
+    "Cama — soco recuado escuro",
+    "Cama — roupa de cama branca"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cama de casal (Piso 2) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto — Cama de casal (Piso 2) — Cama — soco recuado escuro",
+    "Decoração — Quarto — Cama de casal (Piso 2) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Mesa de cabeceira 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado, com candeeiro de cúpula cromada (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço cromado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Mesa de cabeceira 01 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Mesa de cabeceira 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado, com candeeiro de cúpula cromada (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço cromado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Mesa de cabeceira 02 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Prateleiras do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Duas prateleiras de parede em metal branco 45 x 22 cm por cima da secretária, com livros e uma planta pendente (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Prateleiras — metal branco",
+    "Livros — capas claras",
+    "Vaso branco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Prateleiras — metal branco",
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capas claras",
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Vaso branco",
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Quadro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Quadro 50 x 70 cm com moldura fina de carvalho: composição abstrata (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Quadro — papel creme",
+    "Quadro — terracota",
+    "Quadro — preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Carvalho",
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — papel creme",
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — terracota",
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Quadro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Quadro 50 x 70 cm com moldura fina de carvalho: composição abstrata (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Quadro — papel creme",
+    "Quadro — cinzento",
+    "Quadro — preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Carvalho",
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — papel creme",
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — cinzento",
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Secretária do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Secretária de carvalho 80 x 50 x 75 cm com laterais cheias, portátil e caneca (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Portátil — alumínio",
+    "Portátil — ecrã",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Carvalho",
+    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Portátil — alumínio",
+    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Portátil — ecrã",
+    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Tapete (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Tapete de algodão às riscas pretas e brancas, desfasadas a meio, 210 x 210 cm (imagens de referência; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete do quarto — branco",
+    "Tapete do quarto — preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Tapete (Piso 2) — Tapete do quarto — branco",
+    "Decoração — Quarto — Tapete (Piso 2) — Tapete do quarto — preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Candeeiro de pé (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Candeeiro de pé com base e haste em metal preto e abajur de linho Ø 42 cm, 1,60 m (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Candeeiro — metal preto",
+    "Candeeiro — abajur de linho"
+   ],
+   "nos": [
+    "Decoração — Sala — Candeeiro de pé (Piso 2) — Candeeiro — metal preto",
+    "Decoração — Sala — Candeeiro de pé (Piso 2) — Candeeiro — abajur de linho"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Mesa de apoio (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Mesa de apoio redonda Ø 40 x 40 cm (Sklum Alliser, folha da decoradora), pé em cone, aço lacado (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Mesa de apoio — aço lacado azul-acinzentado"
+   ],
+   "nos": [
+    "Decoração — Sala — Mesa de apoio (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Móvel de chão em carvalho 160 x 42 x 50 cm, com portas e topo arredondado (render da decoradora; modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Caixa de correio — interior preto mate"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV (Piso 2) — Carvalho",
+    "Decoração — Sala — Móvel da TV (Piso 2) — Caixa de correio — interior preto mate"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Planta (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Planta grande (tipo estrelícia) num vaso de pedra Ø 40 cm, junto à empena, a seguir ao móvel da TV (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Terra",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta (Piso 2) — Vaso de pedra bege",
+    "Decoração — Sala — Planta (Piso 2) — Terra",
+    "Decoração — Sala — Planta (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Sofá com chaise longue (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Modelo 3D \"Christian Sofa with Chaise Longue\" (Berto Salotti, Sketchfab, CC BY-NC-ND), à escala do Vente-unique AMELIA 240 x 167 x 85 cm escolhido pela decoradora (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Bombazina creme (sofá)",
+    "Costuras do sofá",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Sala — Sofá com chaise longue (Piso 2) — Bombazina creme (sofá)",
+    "Decoração — Sala — Sofá com chaise longue (Piso 2) — Costuras do sofá",
+    "Decoração — Sala — Sofá com chaise longue (Piso 2) — Pés do sofá (metal escuro)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Tapete (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Tapete creme de pelo curto (14 mm) com linhas onduladas em relevo, 200 x 300 cm (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Sala — Tapete (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Televisão (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Televisão de 65\" (1,45 x 0,83 m) fixa à empena por cima do móvel (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Televisão — moldura preta",
+    "Televisão — ecrã"
+   ],
+   "nos": [
+    "Decoração — Sala — Televisão (Piso 2) — Televisão — moldura preta",
+    "Decoração — Sala — Televisão (Piso 2) — Televisão — ecrã"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cadeira NOOM Gropius CS1 (Kateryna Sokolova), 53 x 55 x 73 cm: assento redondo e costas em rolo estofados em tecido cinzento, pés cilíndricos azuis (modelo 3D Warehouse; cores da render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido cinzento",
+    "Cadeira de jantar — estrutura azul"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 2) — Cadeira de jantar — tecido cinzento",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 2) — Cadeira de jantar — estrutura azul"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cadeira NOOM Gropius CS1 (Kateryna Sokolova), 53 x 55 x 73 cm: assento redondo e costas em rolo estofados em tecido cinzento, pés cilíndricos azuis (modelo 3D Warehouse; cores da render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido cinzento",
+    "Cadeira de jantar — estrutura azul"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 2) — Cadeira de jantar — tecido cinzento",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 2) — Cadeira de jantar — estrutura azul"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 03 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cadeira NOOM Gropius CS1 (Kateryna Sokolova), 53 x 55 x 73 cm: assento redondo e costas em rolo estofados em tecido cinzento, pés cilíndricos azuis (modelo 3D Warehouse; cores da render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido cinzento",
+    "Cadeira de jantar — estrutura azul"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 2) — Cadeira de jantar — tecido cinzento",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 2) — Cadeira de jantar — estrutura azul"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 04 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Cadeira NOOM Gropius CS1 (Kateryna Sokolova), 53 x 55 x 73 cm: assento redondo e costas em rolo estofados em tecido cinzento, pés cilíndricos azuis (modelo 3D Warehouse; cores da render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido cinzento",
+    "Cadeira de jantar — estrutura azul"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 2) — Cadeira de jantar — tecido cinzento",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 2) — Cadeira de jantar — estrutura azul"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Mesa de jantar 160 x 90 cm, tampo branco de 3 cm com cantos arredondados, 4 pés cilíndricos cromados Ø 6 cm (render da decoradora; modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Mesa de jantar — tampo branco",
+    "Aço cromado"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 2) — Mesa de jantar — tampo branco",
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 2) — Aço cromado"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Tapete (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Tapete de jantar azul acinzentado com faixas de blocos azul escuro e areia, 200 x 230 cm (render da decoradora; modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete de jantar — azul acinzentado",
+    "Tapete de jantar — azul escuro",
+    "Tapete de jantar — areia"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — azul acinzentado",
+    "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — azul escuro",
+    "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — areia"
+   ]
+  }
+ ]
+}

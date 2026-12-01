@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap">
 <style>
 /* VOICE: ferramenta técnica, calma, na identidade Carrascal 168 (igual ao visualizador GLB).
-   IDEA: um modelo BIM que se desmonta — pisos, sistemas e camadas da cobertura ligam e desligam.
+   IDEA: um modelo BIM que se desmonta — elementos construtivos, conjuntos e níveis ligam e desligam.
    PICTURE: o modelo ocupa o ecrã; painel lateral com filtros, árvore e ficha do elemento.
    COLOUR and TYPE: branco, palco #eef3f5, azul #acceda / #2b5564; Space Grotesk nos títulos, Inter no resto.
    LAYOUT: palco à esquerda, painel 360px à direita; abaixo de 800px o painel desce para baixo do palco. */
@@ -49,10 +49,27 @@ aside { border-left:1px solid var(--rule); display:flex; flex-direction:column; 
 .quick .chips button { border-radius:6px; }
 .quick .chips button:not(.on) { text-decoration:none; color:var(--ink); background:#fff; }
 .quick .chips button.on { background:var(--azul-deep); border-color:var(--azul-deep); color:#fff; }
-#elems { padding:6px 8px; border-bottom:1px solid var(--rule); display:flex; flex-direction:column; gap:1px; }
-#elems .row { padding-left:0; }
-#elems .lab_ { flex:1 1 auto; padding:4px 4px; font-weight:500; cursor:pointer; border-radius:4px; }
-#elems .lab_:hover { background:#f1f5f7; }
+/* (Diogo, 02-12) painéis da barra lateral colapsáveis: o título é um botão com chevron; as Câmaras vêm fechadas */
+.ptitle { padding:0; }
+.ptitle button { display:flex; align-items:center; width:100%; min-height:0; padding:10px 14px 8px; border:0; border-radius:0; background:none; font:inherit; color:inherit; letter-spacing:inherit; text-align:left; }
+.ptitle button:hover { background:#f1f5f7; }
+.ptitle button::before { content:''; flex:0 0 5px; width:5px; height:5px; margin:0 8px 0 1px; border-right:1.5px solid var(--muted); border-bottom:1.5px solid var(--muted); transform:rotate(45deg) translate(-1px,-1px); transition:transform .12s; }
+.ptitle.closed button::before { transform:rotate(-45deg); }
+@media (prefers-reduced-motion:reduce) { .ptitle button::before { transition:none; } }
+aside .pclosed { display:none !important; }
+aside.tree-closed #props { flex:1 1 auto; }
+aside.tree-closed #psplit, aside.props-closed #psplit { display:none; }
+/* (Diogo, 02-12) um nível por linha, com a letra da hierarquia (12px) */
+#levels { padding:4px 8px; border-bottom:1px solid var(--rule); display:grid; grid-template-columns:1fr; gap:0; font-size:12px; }
+#levels .row { padding-left:0; }
+#levels .lab_ { flex:1 1 auto; padding:3px 4px; font-size:12px; font-weight:400; cursor:pointer; border-radius:4px; }
+#levels .lab_:hover { background:#f1f5f7; }
+#levels .row.off .lab_ { color:#9aa6ab; }
+#cams { padding:4px 8px 8px; border-bottom:1px solid var(--rule); max-height:190px; overflow:auto; }
+#cams .cp { font:600 11px/1 var(--body); color:var(--muted); margin:8px 4px 4px; }
+#cams .cr { display:flex; align-items:center; gap:4px; padding:1px 4px; }
+#cams .cr span { flex:1 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+#cams .cr button { min-height:24px; padding:3px 8px; border-radius:6px; font-variant-numeric:tabular-nums; }
 #psplit { flex:0 0 7px; cursor:row-resize; background:var(--rule); position:relative; touch-action:none; }
 #psplit::after { content:''; position:absolute; left:50%; top:2px; width:36px; height:3px; margin-left:-18px; border-radius:2px; background:#b5c0c5; }
 #psplit:hover, #psplit.drag { background:var(--azul); }
@@ -72,14 +89,16 @@ aside { border-left:1px solid var(--rule); display:flex; flex-direction:column; 
 .eye.some .part { display:block; }
 summary { display:flex; align-items:center; gap:2px; }
 summary .t { flex:1 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-summary::before { content:'▸'; color:var(--muted); font-size:10px; width:12px; flex:0 0 12px; }
-details[open] > summary::before { content:'▾'; }
+/* (Diogo, 01-12) grupos e peças com o mesmo tamanho de letra (12px); o chevron é que marca o grupo */
+summary::before { content:''; flex:0 0 5px; width:5px; height:5px; margin:0 6px 0 1px; border-right:1.5px solid var(--muted); border-bottom:1.5px solid var(--muted); transform:rotate(-45deg); transition:transform .12s; }
+details[open] > summary::before { transform:rotate(45deg) translate(-1px,-1px); }
+@media (prefers-reduced-motion:reduce) { summary::before { transition:none; } }
 summary::-webkit-details-marker { display:none; }
 summary { list-style:none; }
-.row { display:flex; align-items:center; gap:2px; padding-left:12px; padding-right:4px; }
+.row { display:flex; align-items:center; gap:2px; padding-left:14px; padding-right:4px; }
 .row .el { padding-left:4px; }
 details { margin-left:8px; }
-summary { cursor:pointer; padding:3px 4px; border-radius:4px; font-weight:500; list-style-position:outside; }
+summary { cursor:pointer; padding:0 4px; border-radius:4px; font:400 12px/1 var(--body); color:#222; list-style-position:outside; }
 summary small { color:var(--muted); font-weight:400; }
 .n { flex:0 0 3.2ch; width:3.2ch; text-align:right; color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; margin-right:4px; }
 #tree > details { margin-left:0; }
@@ -87,6 +106,9 @@ summary small { color:var(--muted); font-weight:400; }
 .el:hover { background:#f1f5f7; }
 .el.sel { background:var(--azul); }
 .el.off { color:#aab; }
+.comp > .parts { display:none; padding-left:12px; border-left:2px solid var(--azul); margin-left:14px; }
+.comp.in > .parts { display:block; }
+.el.ce::before { content:'▣'; color:#7a8a92; margin-right:5px; font-size:11px; }
 #props { flex:0 0 auto; height:300px; overflow:auto; padding:10px 14px 14px; background:#fbfcfd; }
 #props h3 { font:700 15px/1.2 var(--display); margin:0 0 2px; }
 #props .cls { color:var(--muted); font-size:12px; margin-bottom:8px; }
@@ -113,7 +135,6 @@ summary small { color:var(--muted); font-weight:400; }
   aside { border-left:0; border-top:1px solid var(--rule); }
   #tree { max-height:50vh; }
   #props { flex-basis:auto; height:320px; }
-  .quick { position:static; margin:0; border-radius:0; border-width:1px 0 0; max-width:none; }
   .cut label { grid-template-columns:20px 56px minmax(80px,1fr) 48px; }
 }
 </style>
@@ -139,6 +160,8 @@ summary small { color:var(--muted); font-weight:400; }
       <button data-view="topo">Topo</button>
       <button id="edges" class="on">Arestas</button>
       <button id="cotas" aria-pressed="false">Cotas</button>
+      <button id="envolv" aria-pressed="false" title="Edifícios vizinhos e ruas em volta (camada à parte, Envolvente.glb)">Envolvente</button>
+      <button id="decor" class="on" aria-pressed="true" title="Mobiliário solto e decoração, só para os renders (camada à parte, Decoracao.glb)">Decoração</button>
       <button id="showall">Mostrar tudo</button>
       <button id="exitIso" class="on">Sair do isolamento</button>
     </div>
@@ -146,38 +169,66 @@ summary small { color:var(--muted); font-weight:400; }
       <label><input type="checkbox" id="cutH"><span>Altura</span><input type="range" id="hZ" step="0.01"><output id="hZo"></output></label>
       <label><input type="checkbox" id="cutV"><span>Corte x</span><input type="range" id="vX" step="0.01"><output id="vXo"></output></label>
     </div>
-    <div class="quick"><div class="chips" id="fPisos" role="radiogroup" aria-label="Ver um piso por dentro"></div></div>
     <div id="labels"></div>
     <div id="err"></div>
   </section>
   <aside>
-    <h2 class="ptitle">Atalhos</h2>
-    <div id="elems"></div>
-    <h2 class="ptitle">Hierarquia</h2>
+    <h2 class="ptitle" data-p="levels">Níveis</h2>
+    <div id="levels" role="group" aria-label="Níveis: ver ou esconder cada piso, a cobertura e o jardim"></div>
+    <h2 class="ptitle" data-p="cams" data-closed>Câmaras</h2>
+    <div id="cams" role="group" aria-label="Vistas por divisão"></div>
+    <h2 class="ptitle" data-p="tree">Hierarquia</h2>
     <div id="tree"></div>
     <div id="psplit" role="separator" aria-orientation="horizontal" aria-label="Redimensionar o painel de propriedades" tabindex="0"></div>
-    <h2 class="ptitle">Propriedades</h2>
-    <div id="props" style="border-top:0"><p class="empty">Clica num elemento do modelo ou da lista para ver a ficha: tipo, camadas, piso, sistema e propriedades.</p></div>
+    <h2 class="ptitle" data-p="props">Propriedades</h2>
+    <div id="props" style="border-top:0"><p class="empty">Clica num elemento do modelo ou da lista para ver a ficha. Num conjunto (parede, empena, capoto), o duplo clique entra para ver as peças.</p></div>
   </aside>
 </main>
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import * as WEBIFC from 'web-ifc';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { readInfo } from './info.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const status = t => { $('#status').textContent = t; };
+// (Diogo, 02-12) painéis da barra lateral colapsáveis
+for (const h of document.querySelectorAll('.ptitle[data-p]')) {
+  const k = h.dataset.p, body = $('#' + k), b = document.createElement('button');
+  b.type = 'button'; b.textContent = h.textContent; b.setAttribute('aria-controls', k); h.textContent = ''; h.append(b);
+  const set = shut => { h.classList.toggle('closed', shut); body.classList.toggle('pclosed', shut); b.setAttribute('aria-expanded', !shut); h.parentElement.classList.toggle(k + '-closed', shut); };
+  set(h.hasAttribute('data-closed')); b.addEventListener('click', () => set(!h.classList.contains('closed')));
+}
 const fail = e => { console.error(e); const b = $('#err'); b.style.display = 'block'; b.textContent = 'Erro: ' + (e?.message || e); status('Erro ao carregar'); };
 
 const ORDEM = ['Estrutura','Fachada da rua','Fachada do jardim','Empenas','Caixilharia exterior','Cantarias','Varandas',
   'Paredes interiores','Portas interiores','Tetos falsos','Cobertura','Escadas','Acabamentos interiores',
   'Equipamento das casas de banho','Cozinhas','Móveis fixos','Rua','Jardim'];
+// (Diogo, 01-12) hierarquia por elemento construtivo (propriedade ElementoConstrutivo do IFC), não por piso nem por especialidade
+const ELEMS = ['Fachada da rua','Fachada do jardim','Empenas','Estrutura','Cobertura','Escadas','Paredes interiores','Portas interiores',
+  'Pavimentos e tetos','Casas de banho','Cozinhas','Mobiliário fixo','Instalações','Jardim','Decoração'];
+const POR_PISO = new Set(['Paredes interiores','Portas interiores','Pavimentos e tetos','Casas de banho','Cozinhas','Mobiliário fixo','Decoração']);   // dentro destes, as peças arrumam-se por piso
+const NIVEIS = ['Piso 0','Piso 1','Piso 2','Piso 3','Cobertura','Jardim'];
+const ACIMA = { 'Piso 0': 'Piso 1', 'Piso 1': 'Piso 2', 'Piso 2': 'Piso 3', 'Piso 3': 'Cobertura' };
+const nivelDe = (ec, piso) => ec === 'Cobertura' ? 'Cobertura' : ec === 'Jardim' ? 'Jardim' : piso || null;
+const subKey = e => {   // segundo nível da hierarquia; null = fica logo dentro do elemento construtivo
+  const ec = e.ec, i = e.info;
+  if (ec.startsWith('Fachada')) return e.sys === 'Cantarias' ? 'Cantarias' : e.sys === 'Caixilharia exterior' ? 'Caixilharia' : e.sys === 'Varandas' ? 'Varandas'
+    : /^Caixa de correio/.test(i.name) ? 'Caixas de correio' : null;
+  if (ec === 'Estrutura') return { IfcColumn: 'Pilares', IfcSlab: 'Lajes', IfcFooting: 'Fundações' }[i.cls] || 'Estuque e rodapé dos pilares';
+  if (ec === 'Cobertura') return e.cob || 'Outros';
+  if (ec === 'Escadas') return e.esc || 'Outros';
+  if (ec === 'Instalações') return i.cls === 'IfcTank' ? 'AQS' : ({ 'Climatização': 'Ar condicionado', 'Iluminação': 'Iluminação', 'Instalação elétrica': 'Interruptores' }[e.sys] || e.sys);
+  if (POR_PISO.has(ec)) return i.storey || 'Sem piso';
+  return null;
+};
+const SUBORD = ['Cantarias','Caixilharia','Varandas','Frisos e cornija','Caixas de correio','Pilares','Lajes','Fundações','Estuque e rodapé dos pilares','Ar condicionado','Iluminação','Interruptores','AQS'];
 const ESCK = ['Lanços','Patamares','Vigas e calços','Guardas e corrimão'];
 const escKey = e => ({ IfcStairFlight: 'Lanços', IfcSlab: 'Patamares', IfcMember: 'Vigas e calços', IfcRailing: 'Guardas e corrimão' }[e.cls] || null);
 const COB = ['Telhas','Ripado','Subtelha','Painel','Vigas','Isolamento (lã)','Pladur (teto)','Caleiras e muretes','Chaminés','Trapeiras','Outros'];
-const sysKey = s => ORDEM.find(k => s === k || s.startsWith(k + ' —')) || s || 'Outros';
+const sysKey = s => ORDEM.find(k => s === k || s.startsWith(k + ' —')) || (s || 'Outros').replace(/ — (equipamento|drenagem pluvial)$/, '');
 const cobKey = e => {
   const t = e.type?.name, n = e.name;
   if (t === 'CB-T' || t === 'CB-TC') return 'Telhas';
@@ -211,50 +262,153 @@ const fill = new THREE.DirectionalLight(0xffffff, 0.5); fill.position.set(10, 6,
 const planeH = new THREE.Plane(new THREE.Vector3(0, -1, 0), 100);
 const planeV = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 100);
 const clips = [];
-const planeF = new THREE.Plane(new THREE.Vector3(0, -1, 0), 100);   // corte do piso selecionado (por baixo da laje de cima)
-const updateClips = () => { clips.length = 0; if ($('#cutH').checked) clips.push(planeH); if ($('#cutV').checked) clips.push(planeV); if (floorSel >= 0 && floorSel < 3) clips.push(planeF); };
+const updateClips = () => { clips.length = 0; if ($('#cutH').checked) clips.push(planeH); if ($('#cutV').checked) clips.push(planeV); };
 const mOpaque = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .9, metalness: 0, side: THREE.DoubleSide, clippingPlanes: clips, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
 const mGlass = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .1, metalness: 0, transparent: true, opacity: .35, depthWrite: false, side: THREE.DoubleSide, clippingPlanes: clips });
 const mSel = new THREE.MeshStandardMaterial({ color: 0x4f9fbf, emissive: 0x16404f, roughness: .6, side: THREE.DoubleSide, clippingPlanes: clips, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+const mGhost = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .9, metalness: 0, transparent: true, opacity: .12, depthWrite: false, side: THREE.DoubleSide, clippingPlanes: clips });   // o resto da cena quando se entra num componente
 const mEdge = new THREE.LineBasicMaterial({ color: 0x33434a, transparent: true, opacity: .35, clippingPlanes: clips });
 
 const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
 const ro = new ResizeObserver(resize); ro.observe(stage);
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); updateLabels(); });
+// câmaras por divisão (no máximo 2 por divisão): posição e alvo nas coordenadas do modelo; transição suave
+// câmaras: as mesmas do render no Blender (exportadas pelo atualiza_render.py para cameras.json; coordenadas já no sistema do visualizador)
+let CAMS = [];
+let tween = null;
+renderer.setAnimationLoop(() => {
+  if (tween) {
+    const t = Math.min(1, (performance.now() - tween.t0) / 700), k = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    camera.position.lerpVectors(tween.p0, tween.p1, k); controls.target.lerpVectors(tween.q0, tween.q1, k);
+    camera.fov = tween.f0 + (tween.f1 - tween.f0) * k; camera.updateProjectionMatrix();
+    if (t >= 1) tween = null;
+  }
+  controls.update(); renderer.render(scene, camera); updateLabels();
+});
+function goCam(i) {
+  const c = CAMS[i];
+  if (c.k >= 0 && lvOff.has('Piso ' + c.k)) { lvOff.clear(); applyVis(); }   // o nível da divisão está desligado: volta a ligar todos (sem mudar a vista)
+  tween = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(), f0: camera.fov, p1: new THREE.Vector3(...c.pos), q1: new THREE.Vector3(...c.tgt), f1: c.fov };
+  for (const b of document.querySelectorAll('#cams button')) b.classList.toggle('on', +b.dataset.cam === i);
+}
+function buildCams() {
+  const NP = {'-1': 'Exterior', 0: 'Piso 0', 1: 'Piso 1', 2: 'Piso 2', 3: 'Piso 3'};
+  let h = '';
+  for (const k of [-1, 0, 1, 2, 3]) {
+    const rooms = [...new Set(CAMS.filter(c => c.k === k).map(c => c.room))]; if (!rooms.length) continue;
+    h += `<div class="cp">${NP[k]}</div>` + rooms.map(r => `<div class="cr"><span title="${esc(r)}">${esc(r)}</span>` +
+      CAMS.map((c, i) => [c, i]).filter(([c]) => c.k === k && c.room === r).map(([c, i]) => `<button data-cam="${i}" aria-label="${esc(r + ' — vista ' + c.n)}">${c.n}</button>`).join('') + '</div>').join('');
+  }
+  $('#cams').innerHTML = h || '<div class="cr"><span>Sem câmaras</span></div>';
+  $('#cams').addEventListener('click', ev => { const b = ev.target.closest('[data-cam]'); if (b) goCam(+b.dataset.cam); });
+}
+fetch('./cameras.json').then(r => r.ok ? r.json() : []).then(j => { CAMS = j; buildCams(); }).catch(() => buildCams());
 
 // ---------- estado ----------
 const E = new Map();          // id -> { info, meshes:[], edges, group, cob }
 let box = new THREE.Box3(), selected = null;
+const C = new Map();          // componente (id do pai) -> { info, parts:[ids], btn }
+let selComp = null, inside = null, insideSet = null;   // componente selecionado; componente em que se entrou (duplo clique)
 const hidden = new Set();
-let floorSel = -1, PISOS = [];
-const FLOORS = [{ floor: 0, ceil: 3.45 }, { floor: 3.75, ceil: 6.35 }, { floor: 6.65, ceil: 9.15 }, { floor: 9.45, ceil: 13.2 }];   // pavimento e face de baixo da laje de cima (como no outro visualizador)
-const ROOF3 = new Set(['Telhas', 'Ripado', 'Subtelha', 'Painel', 'Vigas', 'Isolamento (lã)', 'Pladur (teto)']);
-const roofToPladur = e => /Velux/.test(e.info.name) || (e.sys === 'Cobertura' && (ROOF3.has(e.cob) || e.info.cls === 'IfcBeam' || e.info.type?.name === 'CT-OIT' || /Chaminé|Cantoneira/.test(e.info.name)));
-const floorHide = e => {   // piso selecionado: esconde o que está por cima, os tetos falsos desse piso e, no sótão, a cobertura até ao pladur
-  if (floorSel < 0) return false;
-  const k = PISOS.indexOf(e.info.storey);
-  if (k > floorSel) return true;
-  if (k === floorSel && e.sys === 'Tetos falsos') return true;
-  return floorSel === 3 && roofToPladur(e);
-};
-const QUICK = { 'Empenas': s => s === 'Empenas', 'Fachadas': s => s === 'Fachada da rua' || s === 'Fachada do jardim', 'Cobertura': s => s === 'Cobertura' };
-const QIDS = {};   // atalho -> ids dos elementos
+const lvOff = new Set();      // níveis desligados (Piso 0–3, Cobertura, Jardim)
 let isolated = null;
-
-const visible = e => !floorHide(e) && !hidden.has(e.info.id) && (!isolated || isolated.has(e.info.id));
+const layerOn = k => $('#' + k).getAttribute('aria-pressed') === 'true';
+const inTree = e => e.layer !== 'envolv' && (e.layer !== 'decor' || layerOn('decor'));   // a rua vai com a envolvente (fora da hierarquia); a decoração só com a camada ligada
+// regra de visibilidade (Diogo, 01-12): camada ligada E elemento/conjunto ligado E nível ligado E não isolado.
+// Os tetos falsos de um piso escondem-se quando o nível de cima está desligado, para se ver o piso por dentro (como faziam os botões dos pisos)
+const visible = e => (!e.layer || layerOn(e.layer)) && !hidden.has(e.info.id) && !(e.nivel && lvOff.has(e.nivel)) && !(e.sys === 'Tetos falsos' && lvOff.has(ACIMA[e.nivel])) && (!isolated || isolated.has(e.info.id));
 const applyVis = () => {
   for (const e of E.values()) { const v = visible(e); e.group.visible = v; e.btn?.classList.toggle('off', !v); }
   updateEyes();
-  const n = [...E.values()].filter(visible).length;
-  status(`${n} de ${E.size} elementos visíveis` + (isolated ? ' · isolado' : ''));
+  const T = [...E.values()].filter(inTree), n = T.filter(visible).length;
+  status(`${n} de ${T.length} peças visíveis` + (isolated ? ' · isolado' : ''));
   $('#exitIso').classList.toggle('show', !!isolated);
-  updateElems();
+  applyLayers();
+  updateLevels();
   if (LABS.length) occLater();
 };
 
 // ---------- carregar ----------
+let IFC = null;   // leitor IFC (fica aberto para carregar a envolvente quando é pedida)
+const tmpM = new THREE.Matrix4(), tmpV = new THREE.Vector3(), tmpN = new THREE.Vector3(), tmpNM = new THREE.Matrix3();
+function meshParts(api, m, fm) {   // geometria de um elemento: opaca (o) e vidro (g), já nas coordenadas do modelo
+  const parts = { o: [], g: [] };
+  for (let i = 0; i < fm.geometries.size(); i++) {
+    const pg = fm.geometries.get(i), geo = api.GetGeometry(m, pg.geometryExpressID);
+    const va = api.GetVertexArray(geo.GetVertexData(), geo.GetVertexDataSize());
+    const ia = api.GetIndexArray(geo.GetIndexData(), geo.GetIndexDataSize());
+    tmpM.fromArray(pg.flatTransformation); tmpNM.getNormalMatrix(tmpM);
+    const c = pg.color, nv = va.length / 6, pos = new Float32Array(nv * 3), nor = new Float32Array(nv * 3), col = new Float32Array(nv * 3);
+    for (let k = 0; k < nv; k++) {
+      tmpV.set(va[k*6], va[k*6+1], va[k*6+2]).applyMatrix4(tmpM); pos.set([tmpV.x, tmpV.y, tmpV.z], k*3);
+      tmpN.set(va[k*6+3], va[k*6+4], va[k*6+5]).applyMatrix3(tmpNM).normalize(); nor.set([tmpN.x, tmpN.y, tmpN.z], k*3);
+      col.set([c.x, c.y, c.z], k*3);
+    }
+    (c.w < 0.99 ? parts.g : parts.o).push({ pos, nor, col, idx: ia.slice() });
+    geo.delete();
+  }
+  return parts;
+}
+// camadas à parte (Diogo, 01-12): o IFC só tem os elementos construtivos; a envolvente e a decoração vêm em GLB (y para cima, nas coordenadas do IFC)
+// e juntam-se à cena no fim. A envolvente não entra na hierarquia nem na seleção. A decoração entra na hierarquia enquanto a camada está ligada:
+// cada peça (Decoracao.json: nome, piso, materiais, descrição e nós do GLB) seleciona-se e esconde-se como as do IFC.
+const LAYERS = { envolv: { url: './Envolvente.glb', grp: null, loading: null, edge: 25, label: 'a envolvente' },
+                 decor: { url: './Decoracao.glb', meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
+const gltf = new GLTFLoader();
+async function loadLayer(k) {
+  const L = LAYERS[k];
+  // o artefacto do Claude não serve .glb: lá o GLB vem em base64 (.b64.txt); no site (dottacunha.pt) carrega-se o .glb diretamente
+  const resp = await fetch(L.url);
+  const bin = L.url.endsWith('.txt') ? Uint8Array.from(atob((await resp.text()).trim()), c => c.charCodeAt(0)) : new Uint8Array(await resp.arrayBuffer());
+  const meta = L.meta ? await fetch(L.meta).then(r => r.ok ? r.json() : null).catch(() => null) : null;
+  const g = await gltf.parseAsync(bin.buffer, '');
+  const grp = new THREE.Group(); grp.userData.layer = k; const meshes = [];
+  g.scene.updateMatrixWorld(true);
+  g.scene.traverse(o => { if (o.isMesh) meshes.push(o); });
+  // o GLTFLoader troca os espaços dos nomes por _ : os nós de cada peça procuram-se com a mesma regra
+  const san = n => THREE.PropertyBinding.sanitizeNodeName(n || ''), dono = new Map(), pecas = [];
+  (meta?.pecas || []).forEach((p, i) => { const id = -(i + 1), holder = new THREE.Group(); holder.userData.id = id; grp.add(holder);
+    pecas.push({ id, p, holder, meshes: [] }); for (const n of p.nos) dono.set(san(n), pecas[i]); });
+  for (const o of meshes) {
+    const geo = o.geometry.clone(); geo.applyMatrix4(o.matrixWorld);
+    if (!geo.attributes.normal) geo.computeVertexNormals();
+    const c = o.material.color || new THREE.Color(0.8, 0.8, 0.8), n = geo.attributes.position.count, col = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) col.set([c.r, c.g, c.b], i * 3);
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    const glass = (o.material.opacity ?? 1) < 0.99, mesh = new THREE.Mesh(geo, glass ? mGlass : mOpaque);
+    const pc = dono.get(o.name) || dono.get(o.parent?.name) || dono.get((o.name || '').replace(/_\d+$/, ''));
+    const holder = pc ? pc.holder : new THREE.Group();
+    if (pc) { mesh.userData.id = pc.id; mesh.userData.base = mesh.material; pc.meshes.push(mesh); } else grp.add(holder);
+    holder.add(mesh);
+    if (!glass) { const ed = new THREE.LineSegments(new THREE.EdgesGeometry(geo, L.edge), mEdge); ed.userData.edge = true; holder.add(ed); }
+  }
+  for (const { id, p, holder, meshes: ms } of pecas) {
+    if (!ms.length) continue;
+    const info = { id, name: p.nome, cls: p.classe, desc: p.descricao, tag: null, otype: null, storey: p.piso || '', system: 'Decoração', type: null,
+      layers: (p.materiais || []).map(n => ({ name: n, t: null })), psets: [], comp: null, ec: 'Decoração', esp: p.especialidade || 'Decoração' };
+    E.set(id, { info, path: [], comp: null, sys: 'Decoração', ec: 'Decoração', nivel: nivelDe('Decoração', p.piso), layer: 'decor', cob: null, esc: null, meshes: ms, group: holder });
+  }
+  scene.add(grp); L.grp = grp;
+  if (pecas.length) buildTree();
+  applyVis();
+}
+function applyLayers() {   // a envolvente liga e desliga inteira; as peças da decoração seguem a regra de visibilidade (applyVis)
+  const L = LAYERS.envolv; if (L.grp) L.grp.visible = layerOn('envolv') && !isolated;
+}
+async function ensureLayer(k) {
+  const L = LAYERS[k]; if (L.grp) return;
+  try { await (L.loading ||= loadLayer(k)); }
+  catch (e) { L.loading = null; const b = $('#' + k); b.classList.remove('on'); b.setAttribute('aria-pressed', 'false'); status('Não foi possível carregar ' + L.label); }
+}
+for (const k of Object.keys(LAYERS)) $('#' + k).addEventListener('click', async ev => {
+  if (!IFC) return;   // ainda a carregar o modelo
+  const b = ev.currentTarget, on = b.getAttribute('aria-pressed') !== 'true';
+  b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+  if (on) await ensureLayer(k);
+  if (k === 'decor') { if (!on && selected < 0) select(null); buildTree(); }   // a decoração entra e sai da hierarquia com a camada
+  applyVis();
+});
 async function load() {
-  const api = new WEBIFC.IfcAPI();
+  const api = IFC = new WEBIFC.IfcAPI();
   api.SetWasmPath(new URL('./', location.href).href, true);
   status('A iniciar o leitor IFC…');
   await api.Init(undefined, true);
@@ -263,23 +417,8 @@ async function load() {
   const m = api.OpenModel(new Uint8Array(buf), { COORDINATE_TO_ORIGIN: false });
   const info = readInfo(api, WEBIFC, m);
   status('A gerar geometria…');
-  const tmp = new THREE.Matrix4(), v = new THREE.Vector3(), n = new THREE.Vector3(), nm = new THREE.Matrix3();
   api.StreamAllMeshes(m, fm => {
-    const id = fm.expressID, parts = { o: [], g: [] };
-    for (let i = 0; i < fm.geometries.size(); i++) {
-      const pg = fm.geometries.get(i), geo = api.GetGeometry(m, pg.geometryExpressID);
-      const va = api.GetVertexArray(geo.GetVertexData(), geo.GetVertexDataSize());
-      const ia = api.GetIndexArray(geo.GetIndexData(), geo.GetIndexDataSize());
-      tmp.fromArray(pg.flatTransformation); nm.getNormalMatrix(tmp);
-      const c = pg.color, nv = va.length / 6, pos = new Float32Array(nv * 3), nor = new Float32Array(nv * 3), col = new Float32Array(nv * 3);
-      for (let k = 0; k < nv; k++) {
-        v.set(va[k*6], va[k*6+1], va[k*6+2]).applyMatrix4(tmp); pos.set([v.x, v.y, v.z], k*3);
-        n.set(va[k*6+3], va[k*6+4], va[k*6+5]).applyMatrix3(nm).normalize(); nor.set([n.x, n.y, n.z], k*3);
-        col.set([c.x, c.y, c.z], k*3);
-      }
-      (c.w < 0.99 ? parts.g : parts.o).push({ pos, nor, col, idx: ia.slice() });
-      geo.delete();
-    }
+    const id = fm.expressID, parts = meshParts(api, m, fm);
     const group = new THREE.Group(); group.userData.id = id;
     const meshes = [];
     for (const [k, list] of Object.entries(parts)) {
@@ -290,16 +429,23 @@ async function load() {
       g.computeBoundingBox(); box.union(g.boundingBox);
     }
     scene.add(group);
-    const el = info.elem(id), sys = sysKey(el.system);
-    E.set(id, { info: el, sys, cob: sys === 'Cobertura' ? cobKey(el) : null, esc: sys === 'Escadas' ? escKey(el) : null, meshes, group });
+    const el = info.elem(id), sys = sysKey(el.system), ec = el.ec || sys;
+    E.set(id, { info: el, sys, ec, nivel: nivelDe(ec, el.storey), layer: ec === 'Rua' ? 'envolv' : null, cob: ec === 'Cobertura' ? cobKey(el) : null, esc: ec === 'Escadas' ? escKey(el) : null, meshes, group });
   });
+  for (const [pid, ids_] of Object.entries(info.parts)) {   // conjuntos: uma linha no navegador, selecionados inteiros; podem ter conjuntos dentro
+    const ps = ids_.map(Number).filter(i => E.has(i)); if (!ps.length) continue;
+    C.set(+pid, { info: info.elem(+pid), parts: ps, parent: info.cpai[pid] ?? null });
+  }
+  for (const c of C.values()) if (c.parent != null && !C.has(c.parent)) c.parent = null;
+  for (const e of E.values()) { e.path = e.info.path.filter(p => C.has(p)); e.comp = e.path[0] ?? null; }   // comp: o conjunto de cima
   api.CloseModel(m);
-  buildUI(info);
+  buildTree();
   buildLabels();
   try { if (localStorage.getItem('c168-cotas') === '1') $('#cotas').click(); } catch {}
   setupCuts();
   view('iso');
   applyVis();
+  for (const k of Object.keys(LAYERS)) if ($('#' + k).getAttribute('aria-pressed') === 'true') ensureLayer(k);   // camadas ligadas por defeito: entram no fim
 }
 function merge(list) {
   let nv = 0, ni = 0; for (const p of list) { nv += p.pos.length; ni += p.idx.length; }
@@ -323,9 +469,9 @@ function chips(el, keys, off, label = k => k) {
 }
 const EYE = '<svg class="part" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z" stroke-dasharray="3 2.6"/><path d="M12 9a3 3 0 0 0 0 6z" fill="currentColor"/><circle cx="12" cy="12" r="3"/></svg><svg class="open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10.5 7 10.5 7a17 17 0 0 1-3.2 3.9M6.6 6.6A17 17 0 0 0 1.5 12S5.5 19 12 19a9.8 9.8 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>';
 const GRP = [];   // índice -> ids dos elementos do grupo (botão do olho)
-const idsOf = b => b.dataset.q != null ? QIDS[b.dataset.q] : b.dataset.g != null ? GRP[+b.dataset.g] : [+b.dataset.id];
+const idsOf = b => b.dataset.g != null ? GRP[+b.dataset.g] : [+b.dataset.id];
 function updateEyes() {   // três estados: visível, escondido e parcial (há filhos diferentes dos outros)
-  for (const b of document.querySelectorAll('#tree .eye, #elems .eye')) {
+  for (const b of document.querySelectorAll('#tree .eye')) {
     const ids = idsOf(b);
     const nh = ids.reduce((s, id) => s + hidden.has(id), 0);
     b.classList.toggle('hid', nh === ids.length); b.classList.toggle('some', nh > 0 && nh < ids.length);
@@ -333,79 +479,148 @@ function updateEyes() {   // três estados: visível, escondido e parcial (há f
     b.title = nh === ids.length ? 'Mostrar' : nh ? 'Parcialmente escondido — carregar para esconder tudo' : 'Esconder';
   }
 }
-function updateElems() {}
+function updateLevels() {   // painel Níveis: um olho por piso, cobertura e jardim; o número é o de peças do nível (com a decoração, se estiver ligada)
+  const T = [...E.values()].filter(inTree);
+  $('#levels').innerHTML = NIVEIS.filter(k => T.some(e => e.nivel === k)).map(k => { const off = lvOff.has(k);
+    return `<div class="row${off ? ' off' : ''}"><span class="lab_" data-lv="${esc(k)}">${esc(k)}</span><small class="n">${T.filter(e => e.nivel === k).length}</small><button class="eye${off ? ' hid' : ''}" data-lv="${esc(k)}" aria-pressed="${off}" aria-label="Ver ou esconder ${esc(k)}" title="${off ? 'Mostrar' : 'Esconder'}">${EYE}</button></div>`; }).join('');
+}
+$('#levels').addEventListener('click', ev => { const t = ev.target.closest('[data-lv]'); if (!t) return; const k = t.dataset.lv; lvOff.has(k) ? lvOff.delete(k) : lvOff.add(k); applyVis(); if (selected) select(selected, true, true); });
 function toggleIds(ids) {   // tudo escondido -> mostra tudo; senão (visível ou parcial) esconde tudo
   const allHidden = ids.every(id => hidden.has(id));
   for (const id of ids) allHidden ? hidden.delete(id) : hidden.add(id);
   applyVis(); if (selected && ids.includes(selected)) select(selected, true, true);
 }
-function pickFloor(k) {   // um piso de cada vez; voltar a carregar no mesmo mostra tudo
-  floorSel = k;
-  for (const b of document.querySelectorAll('#fPisos button')) { const on = +b.dataset.k === k; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); }
-  if (k >= 0 && k < 3) planeF.constant = FLOORS[k].ceil - 0.05;
-  updateClips(); applyVis();
-  if (k >= 0) { const dy = FLOORS[k].floor + 1 - controls.target.y; controls.target.y += dy; camera.position.y += dy; }
-  else view('iso');
-}
-function buildUI(info) {
-  const all = [...E.values()];
-  const pisos = info.storeys.map(s => s.name).filter(p => all.some(e => e.info.storey === p));
-  const sist = [...new Set(all.map(e => e.sys))].sort((a, b) => (ORDEM.indexOf(a) + 1 || 99) - (ORDEM.indexOf(b) + 1 || 99));
-  const cob = COB.filter(k => all.some(e => e.cob === k));
-  PISOS = pisos;
-  $('#fPisos').innerHTML = '<button role="radio" aria-checked="true" class="on" data-k="-1">Todos</button>' + pisos.map((p, k) => `<button role="radio" aria-checked="false" data-k="${k}">${esc(p)}</button>`).join('');
-  $('#fPisos').addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) pickFloor(+b.dataset.k === floorSel ? -1 : +b.dataset.k); });   // 'Todos' (-1) ou voltar a carregar no piso escolhido mostra tudo
-  for (const k of Object.keys(QUICK)) QIDS[k] = all.filter(e => QUICK[k](e.sys)).map(e => e.info.id);
-  $('#elems').innerHTML = Object.keys(QUICK).filter(k => QIDS[k].length).map(k => `<div class="row"><span class="lab_" data-q="${esc(k)}">${esc(k)}</span><small class="n"></small><button class="eye" data-q="${esc(k)}" aria-label="Ver ou esconder ${esc(k)}">${EYE}</button></div>`).join('');
-  $('#elems').addEventListener('click', ev => { const t = ev.target.closest('[data-q]'); if (!t) return; toggleIds(QIDS[t.dataset.q]); });
-  // árvore: piso > sistema (> camada da cobertura) > elemento; cada grupo e cada elemento com olho para ver/esconder
+const semPiso = s => s.replace(/ \(Piso \d\)$/, '');
+function buildTree() {   // elemento construtivo > (grupo ou piso) > conjunto ou peça; cada linha com olho. Um conjunto é uma linha só: as peças abrem-se com duplo clique
+  const abertos = new Set([...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.k));
+  GRP.length = 0;
+  for (const e of E.values()) e.btn = null; for (const c of C.values()) c.btn = null;
+  const all = [...E.values()].filter(inTree);
   const byName = (a, b) => a.info.name.localeCompare(b.info.name, 'pt', { numeric: true });
+  const linha = e => e.comp ? C.get(e.comp).info.name : e.info.name, porLinha = (a, b) => linha(a).localeCompare(linha(b), 'pt', { numeric: true }) || byName(a, b);   // um conjunto ordena-se pelo nome dele
   const eyeG = items => { GRP.push(items.map(e => e.info.id)); return `<button class="eye" data-g="${GRP.length - 1}" aria-label="Ver ou esconder o grupo">${EYE}</button>`; };
-  const leaf = e => `<div class="row"><button class="el" data-id="${e.info.id}" title="${esc(e.info.name)}">${esc(e.info.name || e.info.cls)}</button><small class="n"></small><button class="eye" data-id="${e.info.id}" aria-label="Ver ou esconder">${EYE}</button></div>`;
-  const det = (title, items, inner) => `<details><summary><span class="t">${esc(title)}</span><small class="n">${items.length}</small>${eyeG(items)}</summary>${inner}</details>`;
-  const cobGroup = es => cob.filter(k => es.some(e => e.cob === k)).map(k => { const ek = es.filter(e => e.cob === k).sort(byName); return det(k, ek, ek.map(leaf).join('')); }).join('');
-  const ecob = all.filter(e => e.sys === 'Cobertura');
-  $('#tree').innerHTML = pisos.map(p => {   // piso > sistema > elemento; a cobertura é um grupo à parte, na raiz, depois do piso 3 (Diogo)
-    const ep = all.filter(e => e.info.storey === p && e.sys !== 'Cobertura');
-    if (!ep.length) return '';
-    return det(p, ep, sist.filter(s => s !== 'Cobertura' && ep.some(e => e.sys === s)).map(s => {
-      const es = ep.filter(e => e.sys === s).sort(byName);
-      if (s === 'Escadas') return det(s, es, ESCK.filter(k => es.some(e => e.esc === k)).map(k => { const ek = es.filter(e => e.esc === k); return det(k, ek, ek.map(leaf).join('')); }).join(''));
-      return det(s, es, es.map(leaf).join(''));
-    }).join(''));
-  }).join('') + (ecob.length ? det('Cobertura', ecob, cobGroup(ecob)) : '')
-    + (() => {   // o que não está num piso (rua e jardim, no lote): grupo na raiz, por sistema
-      const fora = all.filter(e => !pisos.includes(e.info.storey) && e.sys !== 'Cobertura'); if (!fora.length) return '';
-      return [...new Set(fora.map(e => e.sys))].map(s => { const es = fora.filter(e => e.sys === s).sort(byName); return det(s, es, es.map(leaf).join('')); }).join('');
-    })();
-  for (const b of document.querySelectorAll('#tree .el')) E.get(+b.dataset.id).btn = b;
-  $('#tree').addEventListener('click', ev => {
-    const eye = ev.target.closest('.eye');
-    if (eye) {
-      ev.preventDefault(); ev.stopPropagation();   // não abre/fecha o grupo
-      toggleIds(idsOf(eye)); return;
-    }
-    const b = ev.target.closest('.el'); if (b) select(+b.dataset.id, true);
-  });
+  const curto = (e, sub) => { let n = e.info.name || e.info.cls; if (sub && / \(Piso \d\)$/.test(n) && sub === e.info.storey) n = semPiso(n); return n.replace(/^Decoração — /, ''); };
+  const leaf = (e, sub) => `<div class="row"><button class="el" data-id="${e.info.id}" title="${esc(e.info.name)}">${esc(curto(e, sub))}</button><small class="n"></small><button class="eye" data-id="${e.info.id}" aria-label="Ver ou esconder">${EYE}</button></div>`;
+  const linhaPeca = (c, e) => `<div class="row"><button class="el" data-id="${e.info.id}" title="${esc(e.info.name)}">${esc(partName(c, e.info, e.ec))}</button><small class="n"></small><button class="eye" data-id="${e.info.id}" aria-label="Ver ou esconder">${EYE}</button></div>`;
+  const compRow = (pid, sub, par) => { const c = C.get(pid); GRP.push(c.parts); const g = GRP.length - 1, ec = E.get(c.parts[0]).ec;
+    let nome = par != null ? partName(C.get(par), c.info, ec) : c.info.name.replace(/^Cozinha — /, '').replace(ec + ' — ', ''); if (par == null && sub === c.info.storey) nome = semPiso(nome);
+    const filhos = [...C.entries()].filter(([, x]) => x.parent === pid).sort((a, b) => a[1].info.name.localeCompare(b[1].info.name, 'pt', { numeric: true })).map(([k]) => k);
+    const soltas = c.parts.map(i => E.get(i)).filter(e => e.path[e.path.length - 1] === pid).sort(byName);
+    return `<div class="comp" data-comp="${pid}"><div class="row"><button class="el ce" data-comp="${pid}" title="${esc(c.info.name)} — duplo clique para entrar">${esc(nome)}</button><small class="n">${c.parts.length}</small><button class="eye" data-g="${g}" aria-label="Ver ou esconder o conjunto">${EYE}</button></div><div class="parts">${filhos.map(k => compRow(k, null, pid)).join('')}${soltas.map(e => linhaPeca(c, e)).join('')}</div></div>`; };
+  const leaves = (es, sub) => { const seen = new Set(); return es.map(e => !e.comp ? leaf(e, sub) : seen.has(e.comp) ? '' : (seen.add(e.comp), compRow(e.comp, sub, null))).join(''); };
+  const det = (key, title, items, inner) => `<details data-k="${esc(key)}"${abertos.has(key) ? ' open' : ''}><summary><span class="t">${esc(title)}</span><small class="n">${items.length}</small>${eyeG(items)}</summary>${inner}</details>`;
+  const rank = k => { for (const [L, o] of [[SUBORD, 0], [COB, 100], [ESCK, 200]]) { const i = L.indexOf(k); if (i >= 0) return o + i; } return 999; };
+  const ordem = ks => ks.sort((a, b) => rank(a) - rank(b) || a.localeCompare(b, 'pt', { numeric: true }));
+  // um conjunto fica num só grupo (o da primeira peça); as escadas ficam logo dentro de Escadas
+  const subDe = e => { if (!e.comp) return subKey(e); const c = C.get(e.comp); if (c.sub === undefined) c.sub = e.ec === 'Escadas' ? null : subKey(c.parts.map(i => E.get(i)).sort(byName)[0]); return c.sub; };
+  const nlinhas = es => new Set(es.map(e => e.comp ? 'c' + e.comp : e.info.id)).size;
+  const ecs = [...ELEMS, ...new Set(all.map(e => e.ec).filter(k => !ELEMS.includes(k)))];
+  $('#tree').innerHTML = ecs.map(ec => {
+    const es = all.filter(e => e.ec === ec).sort(porLinha); if (!es.length) return '';
+    // (Diogo, 01-12) um grupo com uma só linha não vale a pena: a peça (ou o conjunto) fica no nível de cima
+    if (nlinhas(es) === 1) return leaves(es, null);
+    const soltos = es.filter(e => subDe(e) == null), subs = ordem([...new Set(es.map(subDe).filter(k => k != null))]);
+    return det(ec, ec, es, leaves(soltos, null) + subs.map(k => { const ek = es.filter(e => subDe(e) === k); return nlinhas(ek) === 1 ? leaves(ek, null) : det(ec + '/' + k, k, ek, leaves(ek, k)); }).join(''));
+  }).join('');
+  for (const b of document.querySelectorAll('#tree .el[data-id]')) E.get(+b.dataset.id).btn = b;
+  for (const b of document.querySelectorAll('#tree .el[data-comp]')) C.get(+b.dataset.comp).btn = b;
+  if (selected) E.get(selected)?.btn?.classList.add('sel');
+  if (selComp) C.get(selComp)?.btn?.classList.add('sel');
+  for (let p = inside; p != null; p = C.get(p).parent) C.get(p).btn?.closest('.comp')?.classList.add('in');
+  for (const e of E.values()) e.btn?.classList.toggle('off', !visible(e));
+  updateEyes();
 }
+// nome de uma peça dentro do conjunto: sem o nome do conjunto nem o do elemento construtivo (a peça com o mesmo nome do conjunto fica com o tipo)
+function partName(c, i, ec) {   // i: ficha da peça ou do conjunto de dentro
+  const base = semPiso(c.info.name); let n = i.name;
+  for (const p of [base, ec, c.info.otype]) if (p) n = n.replace(p + ' — ', '').replace(' — ' + p, '');
+  if (/ \(Piso \d\)$/.test(c.info.name)) n = semPiso(n);
+  if (n === base || n === ec) n = (i.cls === 'IfcWall' ? 'Parede' : i.cls.replace(/^Ifc/, '')) + (i.type ? ' (' + i.type.name + ')' : '');
+  return n;
+}
+const nivel = p => { if (inside !== p) { exitComp(); if (p != null) enterComp(p); } };   // põe o navegador dentro do conjunto p (null = fora de todos)
+$('#tree').addEventListener('click', ev => {
+  const eye = ev.target.closest('.eye');
+  if (eye) {
+    ev.preventDefault(); ev.stopPropagation();   // não abre/fecha o grupo
+    toggleIds(idsOf(eye)); return;
+  }
+  const b = ev.target.closest('.el'); if (!b) return;
+  if (b.dataset.comp) { const pid = +b.dataset.comp; nivel(C.get(pid).parent); selectComp(pid, true); return; }
+  const id = +b.dataset.id, e = E.get(id);
+  nivel(e.path[e.path.length - 1] ?? null); select(id, true);
+});
+$('#tree').addEventListener('dblclick', ev => { const b = ev.target.closest('.el[data-comp]'); if (b) { ev.preventDefault(); enterComp(+b.dataset.comp); } });
 
+const matFor = (e, m) => inside && !insideSet.has(e.info.id) ? mGhost : m.userData.base;
+function clearSel() {
+  if (selected) { const p = E.get(selected); p.meshes.forEach(m => m.material = matFor(p, m)); p.btn?.classList.remove('sel'); selected = null; }
+  if (selComp) { const c = C.get(selComp); for (const i of c.parts) { const p = E.get(i); p.meshes.forEach(m => m.material = matFor(p, m)); } c.btn?.classList.remove('sel'); selComp = null; }
+}
+const openTo = b => { let d = b.parentElement; while (d) { if (d.tagName === 'DETAILS') d.open = true; d = d.parentElement; } b.scrollIntoView({ block: 'nearest' }); };
+function selectComp(pid, fromTree = false) {   // o componente inteiro: todas as partes realçadas, ficha do componente
+  clearSel(); selComp = pid; const c = C.get(pid), i = c.info;
+  for (const id of c.parts) E.get(id).meshes.forEach(m => { if (m.userData.base !== mGlass) m.material = mSel; });
+  c.btn?.classList.add('sel'); if (!fromTree && c.btn) openTo(c.btn);
+  const row = (k, v) => v == null || v === '' ? '' : `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`;
+  const fmt = v => typeof v === 'boolean' ? (v ? 'sim' : 'não') : typeof v === 'number' ? (+v.toFixed(3)).toLocaleString('pt-PT') : v;
+  const iso = isolated && c.parts.every(x => isolated.has(x)), hid = c.parts.every(x => hidden.has(x)), ec = E.get(c.parts[0]).ec;
+  const filhos = [...C.entries()].filter(([, x]) => x.parent === pid).sort((a, b) => a[1].info.name.localeCompare(b[1].info.name, 'pt', { numeric: true }));
+  $('#props').innerHTML = `<h3>${esc(i.name)}</h3><div class="cls">${i.cls === 'IfcElementAssembly' ? 'Conjunto' : 'Componente'}${i.otype ? ' · ' + esc(i.otype) : ''} · ${c.parts.length} peças · duplo clique para entrar</div>
+    <div class="acts"><button id="aIn">Entrar</button><button id="aIso"${iso ? ' class="on"' : ''}>${iso ? 'Sair do isolamento' : 'Isolar'}</button><button id="aHide"${hid ? ' class="on"' : ''}>${hid ? 'Mostrar' : 'Esconder'}</button><button id="aFocus">Centrar</button></div>
+    <table>${row('Elemento construtivo', i.ec || ec)}${row('Dentro de', c.parent != null ? C.get(c.parent).info.name : '')}${row('Piso', [...new Set(c.parts.map(x => E.get(x).info.storey).filter(Boolean))].sort().join(', '))}${row('Sistema', i.system)}${row('Descrição', i.desc)}</table>
+    ${i.psets.filter(ps => ps.name !== 'DC_Classificacao').map(ps => `<h4>${esc(ps.name === 'DC_Componente' ? 'Parâmetros do componente' : ps.name)}</h4><table>${ps.props.map(([k, v]) => row(k, fmt(v))).join('')}</table>`).join('')}
+    <h4>${filhos.length ? 'Conjuntos e peças' : 'Peças'}</h4><table>${filhos.map(([k, x]) => row(partName(c, x.info, ec), x.parts.length + ' peças')).join('')}${c.parts.map(x => E.get(x)).filter(e => e.path[e.path.length - 1] === pid).sort((a, b) => a.info.name.localeCompare(b.info.name, 'pt', { numeric: true })).map(e => row(partName(c, e.info, e.ec), e.info.esp || e.info.cls)).join('')}</table>`;
+  $('#aIn').onclick = () => enterComp(pid);
+  $('#aIso').onclick = () => { isolated = iso ? null : new Set(c.parts); applyVis(); if (!iso) focusIds(c.parts); selectComp(pid, true); };
+  $('#aHide').onclick = () => { toggleIds(c.parts); selectComp(pid, true); };
+  $('#aFocus').onclick = () => focusIds(c.parts);
+}
+function enterComp(pid) {   // dentro do conjunto: o resto fica transparente; cada clique seleciona um conjunto de dentro ou uma peça
+  if (inside === pid) return; if (inside) exitComp(true);
+  clearSel(); inside = pid; const c = C.get(pid); insideSet = new Set(c.parts);
+  for (const e of E.values()) { const out = !insideSet.has(e.info.id); for (const m of e.meshes) m.material = out ? mGhost : m.userData.base; for (const ch of e.group.children) if (ch.userData.edge) ch.visible = !out; }
+  for (let p = pid; p != null; p = C.get(p).parent) C.get(p).btn?.closest('.comp')?.classList.add('in');
+  if (c.btn) openTo(c.btn);
+  status('Dentro de ' + c.info.name + ' · clica fora do conjunto ou carrega em Esc para sair');
+  $('#props').innerHTML = `<h3>${esc(c.info.name)}</h3><div class="cls">Dentro do conjunto · clica numa peça${[...C.values()].some(x => x.parent === pid) ? ' ou num conjunto de dentro' : ''} · Esc sobe um nível, clique fora sai</div><div class="acts"><button id="aOut">Sair do conjunto</button></div>`;
+  $('#aOut').onclick = () => sobe();
+}
+function exitComp(quiet = false) {
+  if (!inside) return; clearSel(); inside = null; insideSet = null;
+  for (const e of E.values()) { for (const m of e.meshes) m.material = m.userData.base; for (const ch of e.group.children) if (ch.userData.edge) ch.visible = true; }
+  for (const d of document.querySelectorAll('#tree .comp.in')) d.classList.remove('in');
+  if (!quiet) applyVis();
+}
+function sobe() {   // Esc: sobe um nível e deixa selecionado o conjunto de onde se saiu
+  const p = inside; if (!p) return; const up = C.get(p).parent;
+  exitComp(); if (up != null) enterComp(up); selectComp(p);
+}
+// o que um clique numa peça seleciona, no nível em que se está: o conjunto seguinte no caminho da peça, ou a própria peça; null = a peça está fora do conjunto em que se entrou
+const alvo = id => { const e = E.get(id), k = inside ? e.path.indexOf(inside) : -1; if (inside && k < 0) return null; const n = e.path[k + 1]; return n != null ? { comp: n } : { id }; };
+function entra(pid, id) { enterComp(pid); const a = alvo(id); a.comp ? selectComp(a.comp) : select(id); }
+function focusIds(ids) {
+  const b = new THREE.Box3(); for (const id of ids) b.expandByObject(E.get(id).group);
+  const c = b.getCenter(new THREE.Vector3()), r = Math.max(b.getSize(new THREE.Vector3()).length(), 1.5), dir = camera.position.clone().sub(controls.target).normalize();
+  controls.target.copy(c); camera.position.copy(c).addScaledVector(dir, r * 1.6);
+}
 function select(id, fromTree = false, keep = false) {
-  if (selected) { const p = E.get(selected); p.meshes.forEach(m => m.material = m.userData.base); p.btn?.classList.remove('sel'); }
+  clearSel();
   selected = id;
   const box_ = $('#props');
-  if (!id) { box_.innerHTML = '<p class="empty">Clica num elemento do modelo ou da lista para ver a ficha: tipo, camadas, piso, sistema e propriedades.</p>'; return; }
+  if (!id) { box_.innerHTML = '<p class="empty">Clica num elemento do modelo ou da lista para ver a ficha. Num conjunto (parede, empena, capoto), o duplo clique entra para ver as peças.</p>'; return; }
   const e = E.get(id), i = e.info;
-  e.meshes.forEach(m => { if (m.material !== mGlass) m.material = mSel; });
+  e.meshes.forEach(m => { if (m.userData.base !== mGlass) m.material = mSel; });
   e.btn?.classList.add('sel');
-  if (!fromTree && e.btn) { let d = e.btn.parentElement; while (d && d.tagName === 'DETAILS') { d.open = true; d = d.parentElement; } e.btn.scrollIntoView({ block: 'nearest' }); }
+  if (!fromTree && e.btn) openTo(e.btn);
   const row = (k, v) => v == null || v === '' ? '' : `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`;
   const fmt = v => typeof v === 'boolean' ? (v ? 'sim' : 'não') : typeof v === 'number' ? (+v.toFixed(3)).toLocaleString('pt-PT') : v;
   const tot = i.layers.reduce((s, l) => s + (l.t || 0), 0);
-  box_.innerHTML = `<h3>${esc(i.name || i.cls)}</h3><div class="cls">${esc(i.cls)} · #${i.id}</div>
+  box_.innerHTML = `<h3>${esc(i.name || i.cls)}</h3><div class="cls">${esc(i.cls)}${id > 0 ? ' · #' + i.id : ' · camada Decoração'}</div>
     <div class="acts"><button id="aIso"${isolated && isolated.has(id) ? ' class="on"' : ''}>${isolated && isolated.has(id) ? 'Sair do isolamento' : 'Isolar'}</button><button id="aHide"${hidden.has(id) ? ' class="on"' : ''}>${hidden.has(id) ? 'Mostrar' : 'Esconder'}</button><button id="aFocus">Centrar</button></div>
-    <table>${row('Piso', i.storey)}${row('Sistema', i.system)}${e.cob ? row('Camada', e.cob) : ''}${e.esc ? row('Parte', e.esc) : ''}${row('Tipo', i.type && (i.type.name + (i.type.desc ? ' — ' + i.type.desc : '')))}${row('Descrição', i.desc)}${row('Etiqueta', i.tag)}</table>
+    <table>${row('Elemento construtivo', e.ec)}${row('Conjunto', e.path.map(p => C.get(p).info.name).join(' › '))}${row('Especialidade', i.esp)}${row('Piso', i.storey)}${row('Sistema', i.system)}${e.cob ? row('Camada', e.cob) : ''}${e.esc ? row('Parte', e.esc) : ''}${row('Tipo', i.type && (i.type.name + (i.type.desc ? ' — ' + i.type.desc : '')))}${row('Descrição', i.desc)}${row('Etiqueta', i.tag)}</table>
     ${i.layers.length ? `<h4>Composição${tot ? ' · ' + (tot * 100).toLocaleString('pt-PT', { maximumFractionDigits: 1 }) + ' cm' : ''}</h4><table>${i.layers.map(l => `<tr><td colspan="${l.t ? 1 : 2}" style="width:auto;color:var(--ink)">${esc(l.name)}</td>${l.t ? `<td class="n">${esc((l.t * 100).toLocaleString('pt-PT', { maximumFractionDigits: 1 }))} cm</td>` : ''}</tr>`).join('')}</table>` : ''}
-    ${i.psets.map(ps => `<h4>${esc(ps.name)}</h4><table>${ps.props.map(([k, v]) => row(k, fmt(v))).join('')}</table>`).join('')}`;
+    ${i.psets.filter(ps => ps.name !== 'DC_Classificacao').map(ps => `<h4>${esc(ps.name)}</h4><table>${ps.props.map(([k, v]) => row(k, fmt(v))).join('')}</table>`).join('')}`;
   $('#aIso').onclick = () => { const was = isolated && isolated.has(id); isolated = was ? null : new Set([id]); applyVis(); if (!was) focus(id); select(id, true, true); };
   $('#aHide').onclick = () => { hidden.has(id) ? hidden.delete(id) : hidden.add(id); applyVis(); select(id, true, true); };
   $('#aFocus').onclick = () => focus(id);
@@ -416,23 +631,34 @@ function focus(id) {
   controls.target.copy(c); camera.position.copy(c).addScaledVector(dir, r * 1.6);
 }
 function view(k) {
+  tween = null; camera.fov = 35; camera.updateProjectionMatrix(); for (const b of document.querySelectorAll('#cams button')) b.classList.remove('on');
   const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length();
   const d = { iso: [0.9, 0.55, 1.1], rua: [0, 0.15, 1], jardim: [0, 0.15, -1], topo: [0.001, 1, 0.001] }[k];
   controls.target.copy(c); camera.position.copy(c).add(new THREE.Vector3(...d).normalize().multiplyScalar(r * 1.75));
 }
 
 // ---------- seleção no modelo ----------
-const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); let down = null;
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); let down = null, lastTap = null;
 renderer.domElement.addEventListener('pointerdown', ev => { down = [ev.clientX, ev.clientY]; });
 renderer.domElement.addEventListener('pointerup', ev => {
   if (!down || Math.hypot(ev.clientX - down[0], ev.clientY - down[1]) > 4) return;
+  const id = pick(ev), now = performance.now();
+  if (!id) { lastTap = null; if (inside) exitComp(); select(null); return; }
+  let a = alvo(id);
+  if (!a) { exitComp(); a = alvo(id); }   // fora do conjunto em que se entrou: sai de todos os níveis e volta ao normal
+  if (a.comp && lastTap && lastTap.c === a.comp && now - lastTap.t < 400) { lastTap = null; entra(a.comp, id); return; }   // duplo clique ou duplo toque: entra no conjunto
+  lastTap = a.comp ? { c: a.comp, t: now } : null;
+  a.comp ? selectComp(a.comp) : select(id);
+});
+function pick(ev) {   // dentro de um componente, as peças dele têm prioridade sobre o resto (transparente)
   const r = renderer.domElement.getBoundingClientRect();
   ptr.set((ev.clientX - r.left) / r.width * 2 - 1, -(ev.clientY - r.top) / r.height * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  const objs = []; for (const e of E.values()) if (e.group.visible) objs.push(...e.meshes);
-  const hit = ray.intersectObjects(objs, false).find(h => clips.every(p => p.distanceToPoint(h.point) >= 0));
-  select(hit ? hit.object.userData.id : null);
-});
+  const first = objs => ray.intersectObjects(objs, false).find(h => clips.every(p => p.distanceToPoint(h.point) >= 0));
+  if (inside) { const h = first(C.get(inside).parts.flatMap(i => E.get(i).group.visible ? E.get(i).meshes : [])); if (h) return h.object.userData.id; }
+  const objs = []; for (const e of E.values()) if (e.group.visible && e.layer !== 'envolv') objs.push(...e.meshes);
+  const h = first(objs); return h ? h.object.userData.id : null;
+}
 
 // ---------- cortes ----------
 function setupCuts() {
@@ -507,7 +733,7 @@ $('#cotas').addEventListener('click', ev => { const on = !$('#labels').classList
 // ---------- barra ----------
 for (const b of document.querySelectorAll('[data-view]')) b.addEventListener('click', () => view(b.dataset.view));
 $('#edges').addEventListener('click', ev => { const on = !ev.currentTarget.classList.contains('on'); ev.currentTarget.classList.toggle('on', on); mEdge.visible = on; });
-$('#showall').addEventListener('click', () => { hidden.clear(); isolated = null; pickFloor(-1); if (selected) select(selected, true, true); });
+$('#showall').addEventListener('click', () => { hidden.clear(); isolated = null; lvOff.clear(); applyVis(); if (selected) select(selected, true, true); });
 $('#exitIso').addEventListener('click', () => { isolated = null; applyVis(); if (selected) select(selected, true, true); });
 // ---------- painel de propriedades redimensionável (arrastar a barra; fica guardado) ----------
 {
@@ -521,7 +747,7 @@ $('#exitIso').addEventListener('click', () => { isolated = null; applyVis(); if 
   sp.addEventListener('pointerup', end); sp.addEventListener('pointercancel', end);
   sp.addEventListener('keydown', ev => { if (ev.key === 'ArrowUp' || ev.key === 'ArrowDown') { setH(pr.getBoundingClientRect().height + (ev.key === 'ArrowUp' ? 30 : -30)); ev.preventDefault(); } });
 }
-addEventListener('keydown', ev => { if (ev.key === 'Escape') select(null); });
+addEventListener('keydown', ev => { if (ev.key === 'Escape') { if (inside) sobe(); else select(null); } });
 
 load().catch(fail);
 </script>

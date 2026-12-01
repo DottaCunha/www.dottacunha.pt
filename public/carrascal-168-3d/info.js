@@ -29,9 +29,24 @@ export function readInfo(api, W, m) {
     const props = refs(ps.HasProperties).map(L).map(p => [val(p.Name), val(p.NominalValue)]).filter(p => p[1] != null);
     for (const e of refs(r.RelatedObjects)) (psets[e] ||= []).push({ name: val(ps.Name), props });
   }
+  // instâncias de componentes e conjuntos: agregados cujo pai tem a propriedade DC_Componente ou é um IfcElementAssembly (as partes ficam dentro dele)
+  // (01-12) conjuntos: agregados cujo pai é um componente (DC_Componente), um IfcElementAssembly ou um IfcStair. Há conjuntos dentro de conjuntos
+  // (cozinha > módulo, roupeiro > módulo, escada comum > um IfcStair por piso): cada peça guarda o caminho, do conjunto de cima até ao mais próximo
+  const parts = {}, pai = {}, cpai = {}, pathOf = {};
+  for (const r of ids(W.IFCRELAGGREGATES).map(L)) { const p = val(r.RelatingObject); for (const e of refs(r.RelatedObjects)) pai[e] = p; }
+  const comFilhos = new Set(Object.values(pai).map(Number));
+  const _conj = {}, conj = p => p in _conj ? _conj[p] : (_conj[p] = comFilhos.has(+p) && ((psets[p] || []).some(ps => ps.name === 'DC_Componente') || [W.IFCELEMENTASSEMBLY, W.IFCSTAIR].includes(L(p).type)));   // um componente sem peças (tampo, soco) é uma peça
+  for (const e of Object.keys(pai)) {
+    const a = []; for (let p = pai[e]; p != null; p = pai[p]) if (conj(p)) a.unshift(p);
+    if (!a.length) continue;
+    if (conj(+e)) { cpai[e] = a[a.length - 1]; continue; }   // um conjunto dentro de outro
+    pathOf[e] = a; for (const p of a) (parts[p] ||= []).push(+e);
+  }
   const sname = Object.fromEntries(storeys.map(s => [s.id, s.name]));
-  const elem = id => { const x = L(id); return { id, name: val(x.Name) || '', cls: api.GetNameFromTypeCode(x.type), desc: val(x.Description), tag: val(x.Tag),
-    storey: sname[storeyOf[id]] || '', system: systemOf[id] || '', type: typeOf[id] || null,
-    layers: matOf[id] || (typeOf[id] && matOf[typeOf[id].id]) || [], psets: psets[id] || [] }; };
-  return { storeys, elem };
+  // (01-12) classificação: elemento construtivo (hierarquia), especialidade e piso (as peças de um conjunto só têm o piso aqui)
+  const cl = id => Object.fromEntries(((psets[id] || []).find(ps => ps.name === 'DC_Classificacao') || { props: [] }).props);
+  const elem = id => { const x = L(id), c = cl(id); return { id, name: val(x.Name) || '', cls: api.GetNameFromTypeCode(x.type), desc: val(x.Description), tag: val(x.Tag), otype: val(x.ObjectType),
+    storey: c.Piso || sname[storeyOf[id]] || '', system: systemOf[id] || '', type: typeOf[id] || null, ec: c.ElementoConstrutivo || '', esp: c.Especialidade || '',
+    layers: matOf[id] || (typeOf[id] && matOf[typeOf[id].id]) || [], psets: psets[id] || [], path: pathOf[id] || [] }; };
+  return { storeys, elem, parts, cpai };
 }
