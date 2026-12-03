@@ -1,0 +1,262 @@
+{
+ "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha.",
+ "exposicao": 1.2,
+ "pisos": {
+  "2": 6.65,
+  "3": 9.45
+ },
+ "pontos": [
+  {
+   "id": "p2_entrada",
+   "piso": 2,
+   "nome": "Entrada",
+   "x": 1.55,
+   "y": 5.2,
+   "altura": 1.5,
+   "olhar": [
+    4.5,
+    5.3
+   ],
+   "liga": [
+    "p2_is",
+    "p2_porta_quarto"
+   ],
+   "costura": 180
+  },
+  {
+   "id": "p2_is",
+   "piso": 2,
+   "nome": "Casa de banho",
+   "x": 1.2,
+   "y": 6.8,
+   "altura": 1.5,
+   "olhar": [
+    1.1,
+    8.4
+   ],
+   "liga": [
+    "p2_entrada"
+   ],
+   "costura": 61
+  },
+  {
+   "id": "p2_porta_quarto",
+   "piso": 2,
+   "nome": "Corredor",
+   "x": 3.2,
+   "y": 5.2,
+   "altura": 1.5,
+   "olhar": [
+    3.2,
+    3.0
+   ],
+   "liga": [
+    "p2_entrada",
+    "p2_quarto",
+    "p2_cozinha",
+    "p2_sala",
+    "p2_escada"
+   ],
+   "costura": 180
+  },
+  {
+   "id": "p2_quarto",
+   "piso": 2,
+   "nome": "Quarto",
+   "x": 3.3,
+   "y": 3.45,
+   "altura": 1.5,
+   "olhar": [
+    4.6,
+    1.8
+   ],
+   "liga": [
+    "p2_porta_quarto"
+   ],
+   "costura": 269
+  },
+  {
+   "id": "p2_cozinha",
+   "piso": 2,
+   "nome": "Cozinha e refeições",
+   "x": 6.9,
+   "y": 2.3,
+   "altura": 1.5,
+   "olhar": [
+    6.9,
+    4.6
+   ],
+   "liga": [
+    "p2_porta_quarto",
+    "p2_sala"
+   ],
+   "costura": 314
+  },
+  {
+   "id": "p2_sala",
+   "piso": 2,
+   "nome": "Sala",
+   "x": 6.2,
+   "y": 7.0,
+   "altura": 1.5,
+   "olhar": [
+    8.2,
+    7.7
+   ],
+   "liga": [
+    "p2_porta_quarto",
+    "p2_cozinha",
+    "p2_escada"
+   ],
+   "costura": 44
+  },
+  {
+   "id": "p2_escada",
+   "piso": 2,
+   "nome": "Escada do sótão",
+   "x": 2.61,
+   "y": 8.39,
+   "altura": 2.06,
+   "olhar": [
+    2.74,
+    4.6
+   ],
+   "liga": [
+    "p2_sala",
+    "p2_porta_quarto",
+    "p3_patamar"
+   ],
+   "costura": 275,
+   "chao": 0.56,
+   "inclina": 10,
+   "chegada": "olhar"
+  },
+  {
+   "id": "p3_patamar",
+   "piso": 3,
+   "nome": "Sótão, patamar",
+   "x": 2.74,
+   "y": 4.6,
+   "altura": 1.45,
+   "olhar": [
+    2.74,
+    3.0
+   ],
+   "liga": [
+    "p2_escada",
+    "p3_is",
+    "p3_quarto"
+   ],
+   "costura": 231
+  },
+  {
+   "id": "p3_is",
+   "piso": 3,
+   "nome": "Sótão, casa de banho",
+   "x": 1.35,
+   "y": 4.6,
+   "altura": 1.45,
+   "olhar": [
+    1.3,
+    6.2
+   ],
+   "liga": [
+    "p3_patamar"
+   ],
+   "costura": 127
+  },
+  {
+   "id": "p3_quarto",
+   "piso": 3,
+   "nome": "Sótão, quarto",
+   "x": 4.7,
+   "y": 4.55,
+   "altura": 1.45,
+   "olhar": [
+    6.5,
+    2.8
+   ],
+   "liga": [
+    "p3_patamar",
+    "p3_trapeira"
+   ],
+   "costura": 305
+  },
+  {
+   "id": "p3_trapeira",
+   "piso": 3,
+   "nome": "Sótão, junto ao terraço",
+   "x": 6.54,
+   "y": 5.9,
+   "altura": 1.45,
+   "olhar": [
+    6.54,
+    8.0
+   ],
+   "liga": [
+    "p3_quarto",
+    "p3_terraco"
+   ],
+   "costura": 82
+  },
+  {
+   "id": "p3_terraco",
+   "piso": 3,
+   "nome": "Terraço",
+   "x": 6.54,
+   "y": 7.55,
+   "altura": 1.5,
+   "olhar": [
+    6.54,
+    12.0
+   ],
+   "liga": [
+    "p3_trapeira"
+   ],
+   "exposicao": 0.5,
+   "costura": 249,
+   "exposicao_noite": 1.8
+  }
+ ],
+ "percurso": [
+  "p2_entrada",
+  "p2_is",
+  "p2_porta_quarto",
+  "p2_quarto",
+  "p2_cozinha",
+  "p2_sala",
+  "p2_escada",
+  "p3_patamar",
+  "p3_is",
+  "p3_quarto",
+  "p3_trapeira",
+  "p3_terraco"
+ ],
+ "conjuntos": [
+  {
+   "id": "base",
+   "nome": "Blender",
+   "curto": "Blender"
+  },
+  {
+   "id": "ia_v6",
+   "nome": "IA v6",
+   "curto": "IA v6"
+  }
+ ],
+ "exposicao_noite": 1.4,
+ "fundo_noite": 1.0,
+ "modos": [
+  {
+   "id": "dia",
+   "nome": "Dia",
+   "sufixo": ""
+  },
+  {
+   "id": "noite",
+   "nome": "Noite",
+   "sufixo": "_noite"
+  }
+ ],
+ "predefinido": "ia_v6"
+}

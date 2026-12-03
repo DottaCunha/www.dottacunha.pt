@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="pt">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visita 360° · Carrascal 168</title>
+<!-- Visita 360 com o Photo Sphere Viewer 5.15.1 e o plugin de visita virtual (02-12-2026). Substituiu o visualizador próprio (decisão do Diogo, 02-12-2026; o antigo fica no histórico do git).
+     Lê o mesmo visita.json e as mesmas imagens (imagens/<conjunto>/<id>.jpg): os nós e as ligações do plugin são gerados aqui, nada é acertado à mão.
+     Cada imagem é equiretangular 2:1 com o centro virado para +Y do modelo e a rodar para +X, por isso o "yaw" do visualizador é atan2(dx, dy).
+     As folhas de estilo da biblioteca estão embutidas (o artefacto do Claude não carrega CSS de fora); o código vem do jsDelivr, com versões fixas. -->
+<style>
+/*! Photo Sphere Viewer 5.15.1 (MIT): core + virtual-tour-plugin */
+/*!
+ * Photo Sphere Viewer 5.15.1
+ * @copyright 2014-2015 Jérémy Heleine
+ * @copyright 2015-2026 Damien "Mistic" Sorel
+ * @licence MIT (https://opensource.org/licenses/MIT)
+ */
+/* src/styles/index.scss */
+.psv-container {
+  --psv-core-loaded: true;
+  container-name: psv-container;
+  container-type: size;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  background:
+    radial-gradient(
+      #fff 0%,
+      #fdfdfd 16%,
+      #fbfbfb 33%,
+      #f8f8f8 49%,
+      #efefef 66%,
+      #dfdfdf 82%,
+      #bfbfbf 100%);
+  overflow: hidden;
+}
+.psv-container * {
+  box-sizing: content-box;
+}
+.psv-canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  transition: opacity linear 100ms;
+}
+.psv-fullscreen-emulation {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 9999;
+}
+.psv-loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 80;
+}
+.psv-loader {
+  --psv-loader-border: 3px;
+  --psv-loader-tickness: 10px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.7);
+  width: 150px;
+  height: 150px;
+}
+.psv-loader-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: rgba(61, 61, 61, 0.5);
+  z-index: -1;
+}
+.psv-loader-text {
+  font: 600 16px sans-serif;
+  text-align: center;
+}
+.psv-loader--undefined .psv-loader-canvas {
+  animation: psv-loader 2s cubic-bezier(0.75, 0.25, 0.25, 0.75) infinite;
+}
+@keyframes psv-loader {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.psv-navbar {
+  display: flex;
+  position: absolute;
+  z-index: 90;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: rgba(61, 61, 61, 0.5);
+  transition: bottom ease-in-out 0.1s;
+  font: 16px sans-serif;
+  cursor: default;
+}
+.psv-navbar--open {
+  bottom: 0;
+}
+.psv-navbar,
+.psv-navbar * {
+  box-sizing: content-box;
+}
+.psv-button {
+  flex: 0 0 auto;
+  padding: 10px;
+  position: relative;
+  cursor: pointer;
+  height: 20px;
+  width: 20px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+}
+.psv-button--active {
+  background: rgba(255, 255, 255, 0.2);
+}
+.psv-button--disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+.psv-button-svg {
+  width: 100%;
+  transform: scale(1);
+  transition: transform 200ms ease;
+  vertical-align: initial;
+}
+.psv-button:not(.psv-button--disabled):focus-visible {
+  outline: 2px solid #007cff;
+  outline-offset: -2px;
+}
+.psv-container:not(.psv--is-touch) .psv-button--hover-scale:not(.psv-button--disabled):hover .psv-button-svg {
+  transform: scale(1.2);
+}
+.psv-move-button + .psv-move-button {
+  margin-left: -10px;
+}
+.psv-download-button {
+  color: rgba(255, 255, 255, 0.7) !important;
+  text-decoration: none !important;
+}
+.psv-download-button::before,
+.psv-download-button::after {
+  display: none !important;
+}
+.psv-custom-button {
+  width: auto;
+  min-width: 20px;
+}
+.psv-custom-button--no-padding {
+  padding: 0;
+  height: 100%;
+}
+.psv-caption {
+  flex: 1 1 100%;
+  color: rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+  text-align: center;
+  cursor: unset;
+  padding: unset;
+  height: unset;
+  width: unset;
+}
+.psv-caption-content {
+  display: inline-block;
+  padding: 10px;
+  white-space: nowrap;
+}
+.psv-zoom-range.psv-button {
+  width: 80px;
+  height: 1px;
+  margin: 10px 0;
+  padding: 9.5px 0;
+  max-width: 600px;
+}
+.psv-zoom-range-line {
+  position: relative;
+  width: 80px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+.psv-zoom-range-handle {
+  position: absolute;
+  border-radius: 50%;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  background: rgba(255, 255, 255, 0.7);
+  transform: scale(1);
+  transition: transform 0.3s ease;
+}
+.psv-zoom-range:not(.psv-button--disabled):hover .psv-zoom-range-line {
+  box-shadow: 0 0 2px rgba(255, 255, 255, 0.7);
+}
+.psv-zoom-range:not(.psv-button--disabled):hover .psv-zoom-range-handle {
+  transform: scale(1.3);
+}
+.psv-notification {
+  position: absolute;
+  z-index: 100;
+  bottom: -40px;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 2em;
+  opacity: 0;
+  transition-property: opacity, bottom;
+  transition-timing-function: ease-in-out;
+  transition-duration: 200ms;
+}
+.psv-notification-content {
+  max-width: 50em;
+  background: rgba(61, 61, 61, 0.8);
+  border-radius: 4px;
+  padding: 0.5em 1em;
+  font: 14px sans-serif;
+  color: rgb(255, 255, 255);
+}
+.psv-notification--visible {
+  opacity: 100;
+  bottom: 80px;
+}
+.psv-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 110;
+  inset: 0;
+  background:
+    radial-gradient(
+      #fff 0%,
+      #fdfdfd 16%,
+      #fbfbfb 33%,
+      #f8f8f8 49%,
+      #efefef 66%,
+      #dfdfdf 82%,
+      #bfbfbf 100%);
+  opacity: 0.8;
+  cursor: default;
+}
+.psv-overlay-image {
+  width: 100%;
+  text-align: center;
+  color: rgb(48, 48, 48);
+}
+.psv-overlay-image svg {
+  width: 50%;
+}
+@container psv-container (orientation: landscape) {
+  .psv-overlay-image svg {
+    width: 33%;
+  }
+}
+.psv-overlay-title {
+  color: black;
+  margin-top: 1em;
+  font: 30px sans-serif;
+  text-align: center;
+}
+.psv-overlay-text {
+  color: rgba(0, 0, 0, 0.8);
+  font: 20px sans-serif;
+  opacity: 0.8;
+  text-align: center;
+}
+.psv-panel {
+  position: absolute;
+  z-index: 90;
+  right: 0;
+  height: 100%;
+  width: 400px;
+  max-width: calc(100% - 9px);
+  background: rgba(10, 10, 10, 0.7);
+  transform: translate3d(100%, 0, 0);
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-timing-function: ease-in-out;
+  transition-duration: 100ms;
+  cursor: default;
+  margin-left: 9px;
+}
+.psv--has-navbar .psv-panel {
+  height: calc(100% - 40px);
+}
+.psv-panel-close-button {
+  display: none;
+  position: absolute;
+  top: -1px;
+  right: 0;
+  width: 19.2px;
+  height: 19.2px;
+  padding: 6.4px;
+  background: transparent;
+  color: #fff;
+  transition: background 300ms ease-in-out;
+  cursor: pointer;
+}
+.psv-panel-close-button svg {
+  transition: transform 300ms ease-in-out;
+}
+.psv-panel-close-button:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+.psv-panel-close-button:hover svg {
+  transform: scale(-1);
+}
+.psv-panel-resizer {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: -9px;
+  width: 9px;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  cursor: col-resize;
+}
+.psv-panel-resizer::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 5.5px;
+  margin-top: -14.5px;
+  width: 1px;
+  height: 1px;
+  box-shadow:
+    1px 0 #fff,
+    3px 0px #fff,
+    5px 0px #fff,
+    1px 2px #fff,
+    3px 2px #fff,
+    5px 2px #fff,
+    1px 4px #fff,
+    3px 4px #fff,
+    5px 4px #fff,
+    1px 6px #fff,
+    3px 6px #fff,
+    5px 6px #fff,
+    1px 8px #fff,
+    3px 8px #fff,
+    5px 8px #fff,
+    1px 10px #fff,
+    3px 10px #fff,
+    5px 10px #fff,
+    1px 12px #fff,
+    3px 12px #fff,
+    5px 12px #fff,
+    1px 14px #fff,
+    3px 14px #fff,
+    5px 14px #fff,
+    1px 16px #fff,
+    3px 16px #fff,
+    5px 16px #fff,
+    1px 18px #fff,
+    3px 18px #fff,
+    5px 18px #fff,
+    1px 20px #fff,
+    3px 20px #fff,
+    5px 20px #fff,
+    1px 22px #fff,
+    3px 22px #fff,
+    5px 22px #fff,
+    1px 24px #fff,
+    3px 24px #fff,
+    5px 24px #fff,
+    1px 26px #fff,
+    3px 26px #fff,
+    5px 26px #fff,
+    1px 28px #fff,
+    3px 28px #fff,
+    5px 28px #fff;
+  background: transparent;
+}
+.psv-panel-content {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  color: rgb(220, 220, 220);
+  font: 16px sans-serif;
+  overflow: auto;
+}
+.psv-panel-content:not(.psv-panel-content--no-margin) {
+  padding: 1em;
+}
+.psv-panel-content--no-interaction {
+  user-select: none;
+  pointer-events: none;
+}
+.psv-panel--open {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+  transition-duration: 0.2s;
+}
+.psv-panel--open .psv-panel-close-button,
+.psv-panel--open .psv-panel-resizer {
+  display: block;
+}
+@container psv-container (max-width: 400px) {
+  .psv-panel {
+    width: 100% !important;
+    max-width: none;
+  }
+  .psv-panel-resizer {
+    display: none !important;
+  }
+}
+.psv-panel-menu {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.psv-panel-menu-title {
+  flex: none;
+  display: flex;
+  align-items: center;
+  font: 24px sans-serif;
+  margin: 24px 12px;
+}
+.psv-panel-menu-title svg {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+.psv-panel-menu-list {
+  flex: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+.psv-panel-menu-item {
+  min-height: 1.5em;
+  padding: 0.5em 1em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  transition: background 0.1s ease-in-out;
+}
+.psv-panel-menu-item--active {
+  outline: 1px solid currentcolor;
+  outline-offset: -1px;
+}
+.psv-panel-menu-item-icon {
+  flex: none;
+  height: 1.5em;
+  width: 1.5em;
+  margin-right: 0.5em;
+}
+.psv-panel-menu-item-icon img {
+  max-width: 100%;
+  max-height: 100%;
+}
+.psv-panel-menu-item-icon {
+}
+.psv-panel-menu-item-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.psv-panel-menu-item:focus-visible {
+  outline: 2px solid #007cff;
+  outline-offset: -2px;
+}
+.psv-panel-menu--stripped .psv-panel-menu-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.psv-panel-menu--stripped .psv-panel-menu-item:nth-child(odd),
+.psv-panel-menu--stripped .psv-panel-menu-item:nth-child(odd)::before {
+  background: rgba(255, 255, 255, 0.1);
+}
+.psv-panel-menu--stripped .psv-panel-menu-item:nth-child(even),
+.psv-panel-menu--stripped .psv-panel-menu-item:nth-child(even)::before {
+  background: transparent;
+}
+.psv-container:not(.psv--is-touch) .psv-panel-menu-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.psv-tooltip {
+  position: absolute;
+  z-index: 50;
+  box-sizing: border-box;
+  max-width: 200px;
+  background: rgba(61, 61, 61, 0.8);
+  border-radius: 4px;
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-timing-function: ease-in-out;
+  transition-duration: 100ms;
+  cursor: default;
+}
+.psv-tooltip-content {
+  color: rgb(255, 255, 255);
+  font: 14px sans-serif;
+  text-shadow: 0 1px #000;
+  padding: 0.5em 1em;
+}
+.psv-tooltip-arrow {
+  position: absolute;
+  height: 0;
+  width: 0;
+  border: 7px solid transparent;
+}
+.psv-tooltip--top-left,
+.psv-tooltip--top-center,
+.psv-tooltip--top-right {
+  transform: translate3d(0, 5px, 0);
+}
+.psv-tooltip--top-left .psv-tooltip-arrow,
+.psv-tooltip--top-center .psv-tooltip-arrow,
+.psv-tooltip--top-right .psv-tooltip-arrow {
+  border-top-color: rgba(61, 61, 61, 0.8);
+}
+.psv-tooltip--bottom-left,
+.psv-tooltip--bottom-center,
+.psv-tooltip--bottom-right {
+  transform: translate3d(0, -5px, 0);
+}
+.psv-tooltip--bottom-left .psv-tooltip-arrow,
+.psv-tooltip--bottom-center .psv-tooltip-arrow,
+.psv-tooltip--bottom-right .psv-tooltip-arrow {
+  border-bottom-color: rgba(61, 61, 61, 0.8);
+}
+.psv-tooltip--left-top,
+.psv-tooltip--center-left,
+.psv-tooltip--left-bottom {
+  transform: translate3d(5px, 0, 0);
+}
+.psv-tooltip--left-top .psv-tooltip-arrow,
+.psv-tooltip--center-left .psv-tooltip-arrow,
+.psv-tooltip--left-bottom .psv-tooltip-arrow {
+  border-left-color: rgba(61, 61, 61, 0.8);
+}
+.psv-tooltip--right-top,
+.psv-tooltip--center-right,
+.psv-tooltip--right-bottom {
+  transform: translate3d(-5px, 0, 0);
+}
+.psv-tooltip--right-top .psv-tooltip-arrow,
+.psv-tooltip--center-right .psv-tooltip-arrow,
+.psv-tooltip--right-bottom .psv-tooltip-arrow {
+  border-right-color: rgba(61, 61, 61, 0.8);
+}
+.psv-tooltip--left-top,
+.psv-tooltip--top-left {
+  box-shadow: -3px -3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--top-center {
+  box-shadow: 0 -3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--right-top,
+.psv-tooltip--top-right {
+  box-shadow: 3px -3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--left-bottom,
+.psv-tooltip--bottom-left {
+  box-shadow: -3px 3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--bottom-center {
+  box-shadow: 0 3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--right-bottom,
+.psv-tooltip--bottom-right {
+  box-shadow: 3px 3px 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--center-left {
+  box-shadow: -3px 0 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--center-right {
+  box-shadow: 3px 0 0 rgba(90, 90, 90, 0.7);
+}
+.psv-tooltip--visible {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+/*!
+ * Photo Sphere Viewer / Virtual Tour Plugin 5.15.1
+ * @copyright 2015-2026 Damien "Mistic" Sorel
+ * @licence MIT (https://opensource.org/licenses/MIT)
+ */
+/* src/styles/index.scss */
+.psv-container {
+  --psv-virtual-tour-plugin-loaded: true;
+}
+.psv-virtual-tour-tooltip h3 {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+}
+.psv-virtual-tour-tooltip h3:not(:last-child) {
+  margin-bottom: 0.5em;
+}
+.psv-virtual-tour-tooltip img {
+  display: block;
+  width: 200px;
+  margin: 0 -1em;
+}
+.psv-virtual-tour-tooltip img:first-child {
+  border-radius: 4px 4px 0 0;
+}
+.psv-virtual-tour-tooltip img:last-child {
+  border-radius: 0 0 4px 4px;
+}
+.psv-virtual-tour-tooltip img:not(:last-child) {
+  margin-bottom: 0.5em;
+}
+.psv-virtual-tour-tooltip p {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+}
+.psv-virtual-tour-link {
+  cursor: pointer;
+  transform-origin: center;
+}
+.psv-virtual-tour-arrows {
+  position: absolute;
+  overflow: visible !important;
+  z-index: 11;
+  bottom: 0;
+  left: 0;
+  filter: drop-shadow(0 10px 2px rgba(0, 0, 0, 0.7));
+  pointer-events: none;
+  transition: margin ease-in-out 0.3s;
+}
+.psv-virtual-tour-arrows .psv-virtual-tour-link {
+  transition: opacity linear 0.2s;
+}
+.psv-virtual-tour-arrows .psv-virtual-tour-link:hover {
+  opacity: 1 !important;
+}
+.psv-virtual-tour-arrow {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+}
+.psv-virtual-tour-arrow:hover {
+  animation: psv-virtual-tour-link-button-in 1s ease-out forwards;
+}
+.psv-virtual-tour-loader {
+  display: block;
+  position: relative;
+  width: 40px;
+  height: 30px;
+  margin: 0 40px;
+}
+.psv-virtual-tour-loader div {
+  display: inline-block;
+  position: absolute;
+  left: 10%;
+  width: 20%;
+  background: #fff;
+  animation: psv-virtual-tour-loader 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+}
+.psv-virtual-tour-loader div:nth-child(1) {
+  left: 10%;
+  animation-delay: -0.24s;
+}
+.psv-virtual-tour-loader div:nth-child(2) {
+  left: 40%;
+  animation-delay: -0.12s;
+}
+.psv-virtual-tour-loader div:nth-child(3) {
+  left: 70%;
+  animation-delay: 0;
+}
+@keyframes psv-virtual-tour-loader {
+  0% {
+    top: 10%;
+    height: 80%;
+  }
+  50%, 100% {
+    top: 30%;
+    height: 40%;
+  }
+}
+@keyframes psv-virtual-tour-link-button-in {
+  0% {
+    box-shadow: 0 0 0 0 rgba(97, 170, 242, 0);
+  }
+  20% {
+    box-shadow: 0 0 0 5px #61aaf2;
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(97, 170, 242, 0);
+  }
+}
+
+</style>
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#161513;color:#f5f0e8;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px}
+h1{font:600 17px/1.2 system-ui,sans-serif;margin:0;letter-spacing:.01em;text-wrap:balance}
+h1 span{color:#b9ad9b;font-weight:400}
+.sel{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,.bar button{font:inherit;color:inherit;background:#2a2824;border:1px solid #4a463f;border-radius:8px;padding:7px 12px;min-height:38px;cursor:pointer}
+select:hover,.bar button:hover{background:#35322d}
+:focus-visible{outline:2px solid #e9c46a;outline-offset:2px}
+.bar button[disabled]{opacity:.4;cursor:default}
+.frame{position:relative;flex:1 1 auto;min-height:0;background:#000;overflow:hidden}
+#visor{position:absolute;inset:0}
+#status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;background:rgba(20,19,17,.85);padding:10px 16px;border-radius:10px;z-index:99}
+.seg{display:flex;border:1px solid #4a463f;border-radius:8px;overflow:hidden}
+.seg button{font:inherit;color:#b9ad9b;background:#2a2824;border:0;border-left:1px solid #4a463f;padding:7px 12px;min-height:38px;cursor:pointer}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{background:#e9c46a;color:#1d1b18;font-weight:600}
+.seg button.falta{opacity:.5}
+.seg.ico button{padding:0;width:38px;display:grid;place-items:center}
+.opc{position:relative}
+.opc summary{list-style:none;display:grid;place-items:center;width:38px;height:38px;background:#2a2824;border:1px solid #4a463f;border-radius:8px;cursor:pointer;color:#b9ad9b}
+.opc summary::-webkit-details-marker{display:none}
+.opc summary:hover,.opc[open] summary{background:#35322d;color:#f5f0e8}
+.opc .painel{position:absolute;right:0;top:calc(100% + 6px);z-index:200;background:#211f1c;border:1px solid #4a463f;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.opc .rot{font-size:12px;color:#b9ad9b}
+.opc .seg button{white-space:nowrap}
+.bar{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px 14px}
+#onde{min-width:11em;text-align:center;font-variant-numeric:tabular-nums}
+#onde small{display:block;color:#b9ad9b;font-size:12px}
+/* seta de ligação: círculo discreto e translúcido com o nome do destino; fica opaco ao passar ou tocar */
+.seta{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;opacity:.6;transition:opacity .15s}
+.seta i{display:block;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.28);border:1.5px solid rgba(255,255,255,.85);position:relative}
+.seta i::after{content:'';position:absolute;left:50%;top:56%;width:11px;height:11px;border-left:2px solid #fff;border-top:2px solid #fff;transform:translate(-50%,-50%) rotate(45deg)}
+.seta b{font:500 12px/1.2 system-ui,sans-serif;color:#fff;background:rgba(20,19,17,.5);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.seta:hover,.seta:active{opacity:1}
+@media (max-width:640px){header,.bar{padding:8px 10px}#onde{min-width:8em}
+  /* telemóvel: os controlos ficam sempre numa só linha; o menu dos pontos encolhe e o link do modelo fica só "3D" */
+  .sel{flex-wrap:nowrap;width:100%;gap:6px}.sel select{flex:1 1 auto;min-width:0}.sel>*:not(select){flex:0 0 auto}.lnk .lg{display:none}.lnk{padding:7px 10px}}
+</style>
+<header>
+  <h1>Carrascal 168 <span>· visita 360°</span></h1>
+  <div class="sel">
+    <select id="ponto" aria-label="Ponto da visita"></select>
+    <div id="modo" class="seg ico" role="group" aria-label="Dia ou noite"></div>
+    <details id="opcoes" class="opc">
+      <summary aria-label="Opções" title="Opções"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
+      <div class="painel"><span class="rot">Imagens</span><div id="conj" class="seg" role="group" aria-label="Versão das imagens"></div></div>
+    </details>
+  </div>
+</header>
+<section class="frame">
+  <div id="visor"></div>
+  <p id="status" role="status" hidden></p>
+</section>
+<script type="importmap">
+{"imports":{
+ "three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+ "@photo-sphere-viewer/core":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.module.js",
+ "@photo-sphere-viewer/virtual-tour-plugin":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/virtual-tour-plugin@5.15.1/index.module.js",
+ "@photo-sphere-viewer/gyroscope-plugin":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/gyroscope-plugin@5.15.1/index.module.js"
+}}
+</script>
+<script type="module">
+const $ = s => document.querySelector(s);
+const report = m => { $('#status').textContent = m; $('#status').hidden = !m; };
+let Viewer, VirtualTourPlugin, GyroscopePlugin;
+try {
+  ({ Viewer } = await import('@photo-sphere-viewer/core'));
+  ({ VirtualTourPlugin } = await import('@photo-sphere-viewer/virtual-tour-plugin'));
+  // giroscópio: o botão só aparece onde o navegador dá acesso aos sensores (no artefacto do Claude estão bloqueados; no site funciona)
+  try { ({ GyroscopePlugin } = await import('@photo-sphere-viewer/gyroscope-plugin')); } catch (e) {}
+  start(await (await fetch('./visita.json')).json());
+} catch (e) { console.error(e); report('Não foi possível carregar a visita (biblioteca ou visita.json).'); }
+
+function start(V) {
+  const P = Object.fromEntries(V.pontos.map(p => [p.id, p])), rota = V.percurso.filter(id => P[id]);
+  const conjuntos = V.conjuntos && V.conjuntos.length ? V.conjuntos : [{ id: 'base', nome: 'Blender' }];
+  const modos = V.modos || [{ id: 'dia', nome: 'Dia', sufixo: '' }]; let modo = modos[0];   // dia / noite: a pasta das imagens leva o sufixo do modo
+  let conj = (conjuntos.find(c => c.id === V.predefinido) || conjuntos[0]).id, manter = null;   // manter: ao trocar de versão das imagens, a vista (direção e zoom) fica exatamente onde estava
+  // um conjunto pode cobrir só alguns pontos ('pontos' no visita.json); os restantes mostram a imagem base
+  const tem = id => { const c = conjuntos.find(c => c.id === conj); return !c || !c.pontos || c.pontos.includes(id); };
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const azim = (p, x, y) => Math.atan2(x - p.x, y - p.y);            // a partir de +Y, a rodar para +X = yaw do visualizador
+  const olhar = p => ({ yaw: p.olhar ? azim(p, p.olhar[0], p.olhar[1]) : 0, pitch: (p.inclina || 0) * Math.PI / 180 });   // 'inclina': graus acima do horizonte
+  const ZOOM = 36;                                                    // campo de visão de 75° (entre 30° e 100°)
+  // nós e ligações do plugin, gerados dos pontos
+  const nos = () => V.pontos.map(p => ({
+    id: p.id, name: p.nome, caption: p.nome + ' · piso ' + p.piso, panorama: 'imagens/' + (tem(p.id) ? conj : 'base') + modo.sufixo + '/' + p.id + '.jpg',
+    links: (p.liga || []).filter(id => P[id]).map(id => { const q = P[id], d = Math.hypot(q.x - p.x, q.y - p.y);
+      // o pin fica no chão do destino, visto da altura dos olhos de onde se está: conta com a diferença de cota entre pisos e com o patamar da escada
+      // ('chao' = altura do chão do ponto acima do pavimento do piso). Limitado a ±60° para ficar sempre ao alcance da vista.
+      const zc = z => (V.pisos ? V.pisos[String(z.piso)] : 0) + (z.chao || 0), dz = zc(q) - (zc(p) - (p.chao || 0) + p.altura);
+      return { nodeId: id, position: { yaw: azim(p, q.x, q.y), pitch: Math.max(-1.05, Math.min(1.05, Math.atan2(dz, Math.max(d, 0.5)))) } }; }),
+  }));
+  const seta = link => { const q = P[link.nodeId], cur = P[tour.getCurrentNode()?.id] || q;
+    const el = document.createElement('div'); el.className = 'seta'; el.innerHTML = '<i></i><b></b>';
+    el.lastChild.textContent = (q.piso > cur.piso ? '↑ ' : q.piso < cur.piso ? '↓ ' : '') + q.nome; return el; };
+  const h0 = decodeURIComponent(location.hash.slice(1)), inicio = P[h0] ? h0 : rota[0];
+  const viewer = new Viewer({
+    container: $('#visor'), defaultZoomLvl: ZOOM, minFov: 30, maxFov: 100, defaultYaw: olhar(P[inicio]).yaw, defaultPitch: 0,
+    navbar: ['zoom', 'gyroscope', 'caption', 'fullscreen'], loadingTxt: 'A carregar…', touchmoveTwoFingers: false, mousewheelCtrlKey: false,
+    lang: { gyroscope: 'Giroscópio', loading: 'A carregar…', zoom: 'Zoom', zoomOut: 'Afastar', zoomIn: 'Aproximar', fullscreen: 'Ecrã inteiro', menu: 'Menu', close: 'Fechar', loadError: 'Falta a imagem deste ponto.' },
+    plugins: [...(GyroscopePlugin ? [GyroscopePlugin] : []), VirtualTourPlugin.withConfig({
+      positionMode: 'manual', renderMode: '2d', nodes: nos(), startNodeId: inicio, preload: true,
+      arrowStyle: { element: seta, size: { width: 130, height: 72 } },
+      // Por uma seta: roda para o destino e aproxima (dá a ideia de avançar) enquanto as imagens se fundem; depois o zoom volta ao normal.
+      // Pelo percurso ou pelo menu: funde e roda até à vista de abertura do ponto. Com "reduzir movimento" no sistema, troca direta.
+      transitionOptions: (to, from, link) => manter ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? undefined : olhar(P[to.id]) }
+        : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: P[to.id].chegada === 'olhar' ? olhar(P[to.id]) : { yaw: azim(P[from.id], P[to.id].x, P[to.id].y), pitch: 0 }, zoomTo: Math.min(90, viewer.getZoomLevel() + 28) }
+        : { showLoader: false, effect: 'fade', rotation: true, speed: 1100, rotateTo: olhar(P[to.id]), zoomTo: ZOOM },
+    })],
+  });
+  const tour = viewer.getPlugin(VirtualTourPlugin);
+  window.__psv = { viewer, tour };
+  const ui = id => { const cur = P[id], i = rota.indexOf(id);
+    $('#ponto').value = id;   // (Diogo, 03-12) sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
+    try { history.replaceState(null, '', '#' + id); } catch (e) {} };
+  tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null;
+    if (data.fromLink && !calmo && viewer.getZoomLevel() > ZOOM + 1) viewer.animate({ zoom: ZOOM, speed: 500 }); });
+  const go = id => { if (P[id]) tour.setCurrentNode(id); };
+  // (Diogo, 03-12) duplo clique (ou duplo toque): avança para o pin que está em frente, isto é, o mais próximo da direção para onde se está a olhar
+  // (até 40° para cada lado); se não houver nenhum, não faz nada.
+  viewer.addEventListener('dblclick', () => { const n = tour.getCurrentNode(); if (!n || !n.links || !n.links.length) return;
+    const y = viewer.getPosition().yaw, dif = a => Math.abs(Math.atan2(Math.sin(a - y), Math.cos(a - y)));
+    const l = n.links.map(l => ({ l, d: dif(l.position.yaw) })).sort((a, b) => a.d - b.d)[0];
+    if (l && l.d <= 40 * Math.PI / 180) tour.setCurrentNode(l.l.nodeId, null, l.l); });
+  for (const pi of [...new Set(V.pontos.map(p => p.piso))]) {
+    const g = document.createElement('optgroup'); g.label = 'Piso ' + pi;
+    for (const p of V.pontos.filter(p => p.piso === pi)) g.append(new Option(p.nome, p.id));
+    $('#ponto').append(g);
+  }
+  // versões das imagens: botões (um por conjunto). Num ponto que o conjunto escolhido não cobre mostra-se a imagem base e o botão fica esbatido.
+  const cobre = (c, id) => !c.pontos || c.pontos.includes(id);
+  const botoes = () => { const id = tour.getCurrentNode()?.id || inicio;
+    for (const b of $('#conj').children) { const c = conjuntos.find(c => c.id === b.dataset.id);
+      b.setAttribute('aria-pressed', c.id === conj); b.classList.toggle('falta', !cobre(c, id)); b.title = cobre(c, id) ? '' : 'Este ponto ainda não tem imagem nesta versão: mostra-se a do Blender'; } };
+  for (const c of conjuntos) { const b = document.createElement('button'); b.type = 'button'; b.dataset.id = c.id; b.textContent = c.curto || c.nome;
+    b.onclick = () => { if (conj === c.id) return; conj = c.id; const id = tour.getCurrentNode().id, pos = viewer.getPosition(), z = viewer.getZoomLevel();
+      manter = { pos, zoom: z }; tour.setNodes(nos(), id); botoes(); };
+    $('#conj').append(b); }
+  $('#opcoes').hidden = conjuntos.length < 2;
+  addEventListener('pointerdown', e => { if (!$('#opcoes').contains(e.target)) $('#opcoes').open = false; });
+  const ICO = { dia: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
+    noite: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>' };
+  for (const m of modos) { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', m === modo);
+    if (ICO[m.id]) { b.innerHTML = ICO[m.id]; b.setAttribute('aria-label', m.nome); b.title = m.nome; } else b.textContent = m.nome;
+    b.onclick = () => { if (modo === m) return; modo = m; for (const x of $('#modo').children) x.setAttribute('aria-pressed', x === b);
+      const id = tour.getCurrentNode().id; manter = { pos: viewer.getPosition(), zoom: viewer.getZoomLevel() }; tour.setNodes(nos(), id); };
+    $('#modo').append(b); }
+  $('#modo').hidden = modos.length < 2;
+  $('#ponto').onchange = e => go(e.target.value);
+  addEventListener('hashchange', () => go(decodeURIComponent(location.hash.slice(1))));
+  ui(inicio); botoes();
+}
+</script>
+</html>
