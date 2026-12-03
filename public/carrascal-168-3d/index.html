@@ -26,6 +26,9 @@ main { flex:1 1 auto; display:grid; grid-template-columns:minmax(0,1fr) 360px; m
 #stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; }
 .tools { position:absolute; left:10px; top:10px; right:10px; display:flex; flex-wrap:wrap; gap:6px; pointer-events:none; }
 .tools > * { pointer-events:auto; }
+/* (Diogo, 02-12) andar pelo modelo com o teclado (WASD, Q/E): só em computador (fica de fora em ecrãs táteis) */
+.walkhint { position:absolute; left:10px; bottom:10px; font-size:11px; color:var(--muted); background:rgba(255,255,255,.85); border:1px solid var(--rule); border-radius:6px; padding:3px 8px; pointer-events:none; }
+@media (hover:none), (max-width:800px) { .walkhint { display:none; } }
 .cut { position:absolute; right:10px; bottom:10px; display:flex; flex-direction:column; gap:6px; background:rgba(255,255,255,.92); border:1px solid var(--rule); border-radius:8px; padding:8px 10px; }
 .cut label { display:grid; grid-template-columns:20px 64px 150px 52px; align-items:center; gap:6px; font-size:12px; color:var(--muted); }
 .cut output { font-variant-numeric:tabular-nums; text-align:right; color:var(--ink); }
@@ -163,12 +166,14 @@ summary small { color:var(--muted); font-weight:400; }
       <button id="envolv" aria-pressed="false" title="Edifícios vizinhos e ruas em volta (camada à parte, Envolvente.glb)">Envolvente</button>
       <button id="decor" class="on" aria-pressed="true" title="Mobiliário solto e decoração, só para os renders (camada à parte, Decoracao.glb)">Decoração</button>
       <button id="showall">Mostrar tudo</button>
+      <button id="lnk360" hidden title="Visita 360° ao piso 2 e ao sótão">Visita 360°</button>
       <button id="exitIso" class="on">Sair do isolamento</button>
     </div>
     <div class="cut">
       <label><input type="checkbox" id="cutH"><span>Altura</span><input type="range" id="hZ" step="0.01"><output id="hZo"></output></label>
       <label><input type="checkbox" id="cutV"><span>Corte x</span><input type="range" id="vX" step="0.01"><output id="vXo"></output></label>
     </div>
+    <div class="walkhint" aria-hidden="true">W S A D: andar · Q E: subir e descer · ← → ↑ ↓: olhar · Shift: mais depressa</div>
     <div id="labels"></div>
     <div id="err"></div>
   </section>
@@ -275,7 +280,36 @@ const ro = new ResizeObserver(resize); ro.observe(stage);
 // câmaras: as mesmas do render no Blender (exportadas pelo atualiza_render.py para cameras.json; coordenadas já no sistema do visualizador)
 let CAMS = [];
 let tween = null;
+// (Diogo, 02-12) andar pelo modelo com o teclado: W/S avançam e recuam na horizontal, A/D andam de lado, Q sobe e E desce; as setas esquerda/direita
+// rodam o olhar; Shift anda mais depressa. Usa a posição física das teclas (ev.code), por isso funciona em qualquer teclado.
+// Não se aplica quando o foco está na barra lateral ou num campo de texto ou cursor. Só em computador.
+const WALK = { v: 1.6, w: 1.1, keys: new Set(), t: 0 };   // m/s e rad/s
+const WKEYS = ['KeyW', 'KeyS', 'KeyA', 'KeyD', 'KeyQ', 'KeyE', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'];
+const walkKey = ev => WKEYS.includes(ev.code) && !ev.ctrlKey && !ev.metaKey && !ev.altKey &&
+  !(ev.target instanceof Element && ev.target.closest('aside, input, select, textarea, [contenteditable], [role="separator"]'));
+addEventListener('keydown', ev => { if (walkKey(ev)) { WALK.keys.add(ev.code); WALK.fast = ev.shiftKey; ev.preventDefault(); } });
+addEventListener('keyup', ev => { WALK.keys.delete(ev.code); WALK.fast = ev.shiftKey; });
+addEventListener('blur', () => WALK.keys.clear());
+function walk(now) {
+  const dt = Math.min(0.1, (now - (WALK.t || now)) / 1000); WALK.t = now;
+  if (!WALK.keys.size || !dt) return;
+  tween = null;
+  const on = c => WALK.keys.has(c) ? 1 : 0, f = on('KeyW') - on('KeyS'), l = on('KeyA') - on('KeyD'), u = on('KeyQ') - on('KeyE'), r = on('ArrowLeft') - on('ArrowRight'), p = on('ArrowUp') - on('ArrowDown');
+  const look = controls.target.clone().sub(camera.position), Y = new THREE.Vector3(0, 1, 0);
+  if (r) { look.applyAxisAngle(Y, r * WALK.w * dt); controls.target.copy(camera.position).add(look); }
+  if (p) {   // (Diogo, 03-12) setas para cima e para baixo: olhar para cima e para baixo, até 80° da horizontal
+    const h = Math.hypot(look.x, look.z), L = look.length(), a0 = Math.atan2(look.y, h), a1 = Math.max(-1.4, Math.min(1.4, a0 + p * WALK.w * dt));
+    if (h > 1e-6) { const k = L * Math.cos(a1) / h; look.set(look.x * k, L * Math.sin(a1), look.z * k); controls.target.copy(camera.position).add(look); }
+  }
+  if (f || l || u) {
+    const d = new THREE.Vector3(look.x, 0, look.z); if (d.lengthSq() < 1e-8) d.set(0, 0, -1).applyQuaternion(camera.quaternion).setY(0);
+    d.normalize(); const lado = new THREE.Vector3().crossVectors(Y, d);   // para a esquerda de quem olha
+    const m = d.multiplyScalar(f).addScaledVector(lado, l).addScaledVector(Y, u); if (m.lengthSq() > 1) m.normalize();
+    m.multiplyScalar(WALK.v * (WALK.fast ? 3 : 1) * dt); camera.position.add(m); controls.target.add(m);
+  }
+}
 renderer.setAnimationLoop(() => {
+  walk(performance.now());
   if (tween) {
     const t = Math.min(1, (performance.now() - tween.t0) / 700), k = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
     camera.position.lerpVectors(tween.p0, tween.p1, k); controls.target.lerpVectors(tween.q0, tween.q1, k);
@@ -351,6 +385,8 @@ function meshParts(api, m, fm) {   // geometria de um elemento: opaca (o) e vidr
 // camadas à parte (Diogo, 01-12): o IFC só tem os elementos construtivos; a envolvente e a decoração vêm em GLB (y para cima, nas coordenadas do IFC)
 // e juntam-se à cena no fim. A envolvente não entra na hierarquia nem na seleção. A decoração entra na hierarquia enquanto a camada está ligada:
 // cada peça (Decoracao.json: nome, piso, materiais, descrição e nós do GLB) seleciona-se e esconde-se como as do IFC.
+// no site (pasta carrascal-168-3d) há a visita 360 na pasta ao lado; no artefacto do Claude o botão fica escondido
+if (/carrascal-168-3d/.test(location.pathname)) { const b = document.getElementById('lnk360'); b.hidden = false; b.onclick = () => { location.href = '../carrascal-168-360/'; }; }
 const LAYERS = { envolv: { url: './Envolvente.glb', grp: null, loading: null, edge: 25, label: 'a envolvente' },
                  decor: { url: './Decoracao.glb', meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
 const gltf = new GLTFLoader();

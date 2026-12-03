@@ -1,6 +1,83 @@
 {
  "pecas": [
   {
+   "nome": "Decoração — Cozinha — Bloco de facas (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Bloco de facas em carvalho com cinco facas de cabo preto, na bancada (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Bloco de facas (Piso 2) — Carvalho",
+    "Decoração — Cozinha — Bloco de facas (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Chaleira (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Chaleira elétrica em inox com base e pega pretas, na bancada (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Chaleira (Piso 2) — Comando — plástico preto",
+    "Decoração — Cozinha — Chaleira (Piso 2) — Aço inox escovado"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Jarra com flores (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Jarra branca pequena com flores, na bancada (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso branco",
+    "Planta — folhas",
+    "Flor — pétalas"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Jarra com flores (Piso 2) — Vaso branco",
+    "Decoração — Cozinha — Jarra com flores (Piso 2) — Planta — folhas",
+    "Decoração — Cozinha — Jarra com flores (Piso 2) — Flor — pétalas"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Suporte de copos de pé (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Suporte de copos em inox fixo por baixo do módulo alto, com seis copos de vinho pendurados de boca para baixo (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Suporte de copos de pé (Piso 2) — Aço inox escovado",
+    "Decoração — Cozinha — Suporte de copos de pé (Piso 2) — Vidro"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Torradeira (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Torradeira de duas ranhuras em inox, na bancada (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Torradeira (Piso 2) — Aço inox escovado",
+    "Decoração — Cozinha — Torradeira (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto 1 — Cama de casal (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -35,6 +112,23 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Cadeira da secretária (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Cadeira de escritório estofada a bege, com braços e base de cinco raios em aço cromado, com rodízios (renders da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — base estofada em bouclé creme",
+    "Aço cromado",
+    "Cama — soco recuado escuro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cadeira da secretária (Piso 3) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto — Cadeira da secretária (Piso 3) — Aço cromado",
+    "Decoração — Quarto — Cadeira da secretária (Piso 3) — Cama — soco recuado escuro"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Cadeira do ateliê (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -64,6 +158,55 @@
     "Decoração — Quarto — Cama de casal (Piso 2) — Cama — base estofada em bouclé creme",
     "Decoração — Quarto — Cama de casal (Piso 2) — Cama — soco recuado escuro",
     "Decoração — Quarto — Cama de casal (Piso 2) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Cama de casal (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Cama de casal tipo sommier 160 x 200 com cabeceira estofada de 1,10 m e 5 cm de espessura, de cantos arredondados, base forrada a tecido bege e colchão; sem almofadas nem roupa de cama (renders da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — base estofada em bouclé creme",
+    "Cama — roupa de cama branca",
+    "Cama — soco recuado escuro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cama de casal (Piso 3) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto — Cama de casal (Piso 3) — Cama — roupa de cama branca",
+    "Decoração — Quarto — Cama de casal (Piso 3) — Cama — soco recuado escuro"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro da secretária (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Candeeiro de secretária de cúpula branca, 44 cm de altura, com luz quente (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso branco",
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Vaso branco",
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Tira LED — difusor opalino"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livros, jarra e planta nos nichos do móvel da cama (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Vaso branco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Vaso branco",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Planta — folhas"
    ]
   },
   {
@@ -112,6 +255,29 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Quadro (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Quadro 110 x 110 cm com moldura fina de carvalho, no oitão: composição abstrata (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Quadro — papel creme",
+    "Quadro — preto",
+    "Tapete do quarto — branco",
+    "Quadro — terracota",
+    "Quadro — cinzento"
+   ],
+   "nos": [
+    "Decoração — Quarto — Quadro (Piso 3) — Carvalho",
+    "Decoração — Quarto — Quadro (Piso 3) — Quadro — papel creme",
+    "Decoração — Quarto — Quadro (Piso 3) — Quadro — preto",
+    "Decoração — Quarto — Quadro (Piso 3) — Tapete do quarto — branco",
+    "Decoração — Quarto — Quadro (Piso 3) — Quadro — terracota",
+    "Decoração — Quarto — Quadro (Piso 3) — Quadro — cinzento"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Quadro 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -150,6 +316,27 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Secretária (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Secretária em carvalho junto à parede 04, 143 x 60 cm, encostada ao móvel da cama, com o murete forrado a carvalho por trás, até ao teto; portátil, chávena e jarra com ramos (renders da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Portátil — alumínio",
+    "Portátil — ecrã",
+    "Vaso branco",
+    "Cama — soco recuado escuro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Secretária (Piso 3) — Carvalho",
+    "Decoração — Quarto — Secretária (Piso 3) — Portátil — alumínio",
+    "Decoração — Quarto — Secretária (Piso 3) — Portátil — ecrã",
+    "Decoração — Quarto — Secretária (Piso 3) — Vaso branco",
+    "Decoração — Quarto — Secretária (Piso 3) — Cama — soco recuado escuro"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Secretária do ateliê (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -184,6 +371,19 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Tapete (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Tapete de lã creme 240 x 230 cm, debaixo dos dois terços da cama do lado dos pés (renders da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Quarto — Tapete (Piso 3)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Candeeiro de pé (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -215,7 +415,7 @@
    "nome": "Decoração — Sala — Móvel da TV (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Móvel de chão em carvalho 160 x 42 x 50 cm, com portas e topo arredondado (render da decoradora; modelo de referência, não construtivo)",
+   "descricao": "Móvel de chão em carvalho 240 x 42 x 50 cm, com portas e as duas pontas arredondadas, centrado com a TV e o sofá (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Carvalho",
@@ -227,20 +427,79 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Objetos da mesa de apoio (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Comando da televisão, vela em copo e um livro, em cima da mesa de apoio (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Vela — cera creme",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Comando — plástico preto",
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — cera creme",
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Planta (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Planta grande (tipo estrelícia) num vaso de pedra Ø 40 cm, junto à empena, a seguir ao móvel da TV (modelo de referência, não construtivo)",
+   "descricao": "Planta grande (tipo estrelícia) num vaso de pedra Ø 40 cm, junto à empena, do lado direito do móvel da TV (o da mesa de jantar) (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Vaso de pedra bege",
-    "Terra",
+    "Vaso — terra",
     "Planta — folhas"
    ],
    "nos": [
     "Decoração — Sala — Planta (Piso 2) — Vaso de pedra bege",
-    "Decoração — Sala — Planta (Piso 2) — Terra",
+    "Decoração — Sala — Planta (Piso 2) — Vaso — terra",
     "Decoração — Sala — Planta (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Prateleira em carvalho 240 x 22 x 4 cm por cima da televisão, com livros, duas jarras e uma planta pendente (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Livros — capas claras",
+    "Vaso branco",
+    "Vaso de pedra bege",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Carvalho",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso branco",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso de pedra bege",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Quadro da parede 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Quadro 70 x 100 cm com moldura fina de carvalho, centrado no pano de parede entre a porta do quarto e a sala, com o centro a 1,50 m: composição abstrata (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Quadro — papel creme",
+    "Quadro — terracota",
+    "Quadro — cinzento",
+    "Quadro — preto"
+   ],
+   "nos": [
+    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Carvalho",
+    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — papel creme",
+    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — terracota",
+    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — cinzento",
+    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — preto"
    ]
   },
   {
@@ -277,15 +536,51 @@
    "nome": "Decoração — Sala — Televisão (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Televisão de 65\" (1,45 x 0,83 m) fixa à empena por cima do móvel (modelo de referência, não construtivo)",
+   "descricao": "Televisão de 85\" (1,89 x 1,06 m) fixa à empena por cima do móvel, a ~3,45 m do sofá (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Televisão — moldura preta",
-    "Televisão — ecrã"
+    "Televisão — ecrã",
+    "Televisão — LED de standby (vermelho)"
    ],
    "nos": [
     "Decoração — Sala — Televisão (Piso 2) — Televisão — moldura preta",
-    "Decoração — Sala — Televisão (Piso 2) — Televisão — ecrã"
+    "Decoração — Sala — Televisão (Piso 2) — Televisão — ecrã",
+    "Decoração — Sala — Televisão (Piso 2) — Televisão — LED de standby (vermelho)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Velas e livros do móvel da TV (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Duas velas em copo e dois livros deitados em cima do móvel da TV (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vela — cera creme",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — cera creme",
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Terraço — Árvore em vaso (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Vaso de barro com uma oliveira pequena no terraço da trapeira (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de barro",
+    "Vaso — terra",
+    "Planta — tronco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso de barro",
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso — terra",
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — tronco",
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — folhas"
    ]
   },
   {
@@ -349,6 +644,27 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Centro de mesa (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Centro de mesa: jarra de pedra com ramos verdes, duas velas baixas e uma taça branca sobre base de carvalho (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Planta — folhas",
+    "Vela — cera creme",
+    "Carvalho",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vaso de pedra bege",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Planta — folhas",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vela — cera creme",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Carvalho",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vaso branco"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -367,7 +683,7 @@
    "nome": "Decoração — Zona de refeições — Tapete (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Tapete de jantar azul acinzentado com faixas de blocos azul escuro e areia, 200 x 230 cm (render da decoradora; modelo de referência, não construtivo)",
+   "descricao": "Tapete de jantar azul acinzentado, 200 x 230 cm, com 11 faixas azul escuro atravessadas à mesa e quadrados areia em colunas: padrão medido no render da decoradora, com a perspetiva desfeita (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete de jantar — azul acinzentado",
