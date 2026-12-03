@@ -88,9 +88,28 @@
    ],
    "liga": [
     "p2_porta_quarto",
-    "p2_sala"
+    "p2_sala",
+    "p2_varanda_rua"
    ],
    "costura": 314
+  },
+  {
+   "id": "p2_varanda_rua",
+   "piso": 2,
+   "nome": "Varanda da rua",
+   "x": 6.92,
+   "y": -0.27,
+   "altura": 1.5,
+   "olhar": [
+    6.92,
+    -10.0
+   ],
+   "liga": [
+    "p2_cozinha"
+   ],
+   "costura": 270,
+   "exposicao": -0.9,
+   "exposicao_noite": 1.6
   },
   {
    "id": "p2_sala",
@@ -106,9 +125,28 @@
    "liga": [
     "p2_porta_quarto",
     "p2_cozinha",
-    "p2_escada"
+    "p2_escada",
+    "p2_varanda_tardoz"
    ],
    "costura": 44
+  },
+  {
+   "id": "p2_varanda_tardoz",
+   "piso": 2,
+   "nome": "Varanda do tardoz",
+   "x": 5.6,
+   "y": 9.62,
+   "altura": 1.5,
+   "olhar": [
+    5.6,
+    20.0
+   ],
+   "liga": [
+    "p2_sala"
+   ],
+   "costura": 90,
+   "exposicao": -0.9,
+   "exposicao_noite": 1.6
   },
   {
    "id": "p2_escada",
@@ -224,7 +262,9 @@
   "p2_porta_quarto",
   "p2_quarto",
   "p2_cozinha",
+  "p2_varanda_rua",
   "p2_sala",
+  "p2_varanda_tardoz",
   "p2_escada",
   "p3_patamar",
   "p3_is",
