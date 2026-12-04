@@ -802,6 +802,8 @@ function start(V) {
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const azim = (p, x, y) => Math.atan2(x - p.x, y - p.y);            // a partir de +Y, a rodar para +X = yaw do visualizador
   const olhar = p => ({ yaw: p.olhar ? azim(p, p.olhar[0], p.olhar[1]) : 0, pitch: (p.inclina || 0) * Math.PI / 180 });   // 'inclina': graus acima do horizonte
+  // (Diogo, 04-12) o zoom mantém-se entre vistas: zU guarda o zoom de quem está a ver, antes de cada transição
+  let zU = 36;
   const ZOOM = 36;                                                    // campo de visão de 75° (entre 30° e 100°)
   // nós e ligações do plugin, gerados dos pontos
   const nos = () => V.pontos.map(p => ({
@@ -825,9 +827,9 @@ function start(V) {
       arrowStyle: { element: seta, size: { width: 130, height: 72 } },
       // Por uma seta: roda para o destino e aproxima (dá a ideia de avançar) enquanto as imagens se fundem; depois o zoom volta ao normal.
       // Pelo percurso ou pelo menu: funde e roda até à vista de abertura do ponto. Com "reduzir movimento" no sistema, troca direta.
-      transitionOptions: (to, from, link) => manter ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? undefined : olhar(P[to.id]) }
-        : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: P[to.id].chegada === 'olhar' ? olhar(P[to.id]) : { yaw: azim(P[from.id], P[to.id].x, P[to.id].y), pitch: 0 }, zoomTo: Math.min(90, viewer.getZoomLevel() + 28) }
-        : { showLoader: false, effect: 'fade', rotation: true, speed: 1100, rotateTo: olhar(P[to.id]), zoomTo: ZOOM },
+      transitionOptions: (to, from, link) => (zU = viewer.getZoomLevel(), manter) ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? undefined : olhar(P[to.id]), zoomTo: zU }
+        : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: P[to.id].chegada === 'olhar' ? olhar(P[to.id]) : { yaw: azim(P[from.id], P[to.id].x, P[to.id].y), pitch: 0 }, zoomTo: Math.min(90, zU + 28) }
+        : { showLoader: false, effect: 'fade', rotation: true, speed: 1100, rotateTo: olhar(P[to.id]), zoomTo: zU },
     })],
   });
   const tour = viewer.getPlugin(VirtualTourPlugin);
@@ -835,8 +837,8 @@ function start(V) {
   const ui = id => { const cur = P[id], i = rota.indexOf(id);
     $('#ponto').value = id;   // (Diogo, 03-12) sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
     try { history.replaceState(null, '', '#' + id); } catch (e) {} };
-  tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null;
-    if (data.fromLink && !calmo && viewer.getZoomLevel() > ZOOM + 1) viewer.animate({ zoom: ZOOM, speed: 500 }); });
+  tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null; $('#lnk3d').href = '../carrascal-168-3d/#' + node.id;   // o modelo 3D abre no mesmo ponto
+    if (data.fromLink && !calmo && Math.abs(viewer.getZoomLevel() - zU) > 1) viewer.animate({ zoom: zU, speed: 500 }); });
   const go = id => { if (P[id]) tour.setCurrentNode(id); };
   // (Diogo, 03-12) duplo clique (ou duplo toque): avança para o pin que está em frente, isto é, o mais próximo da direção para onde se está a olhar
   // (até 40° para cada lado); se não houver nenhum, não faz nada.

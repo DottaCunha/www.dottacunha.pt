@@ -278,7 +278,8 @@ const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; rend
 const ro = new ResizeObserver(resize); ro.observe(stage);
 // câmaras por divisão (no máximo 2 por divisão): posição e alvo nas coordenadas do modelo; transição suave
 // câmaras: as mesmas do render no Blender (exportadas pelo atualiza_render.py para cameras.json; coordenadas já no sistema do visualizador)
-let CAMS = [];
+let CAMS = [], PONTO360 = '', MODELO_OK = false;
+function camDoEndereco() { const i = CAMS.findIndex(c => c.id && c.id === decodeURIComponent(location.hash.slice(1))); if (i >= 0 && MODELO_OK) goCam(i); }
 let tween = null;
 // (Diogo, 02-12) andar pelo modelo com o teclado: W/S avançam e recuam na horizontal, A/D andam de lado, Q sobe e E desce; as setas esquerda/direita
 // rodam o olhar; Shift anda mais depressa. Usa a posição física das teclas (ev.code), por isso funciona em qualquer teclado.
@@ -323,6 +324,7 @@ function goCam(i) {
   if (c.k >= 0 && lvOff.has('Piso ' + c.k)) { lvOff.clear(); applyVis(); }   // o nível da divisão está desligado: volta a ligar todos (sem mudar a vista)
   tween = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(), f0: camera.fov, p1: new THREE.Vector3(...c.pos), q1: new THREE.Vector3(...c.tgt), f1: c.fov };
   for (const b of document.querySelectorAll('#cams button')) b.classList.toggle('on', +b.dataset.cam === i);
+  if (c.id) { PONTO360 = c.id; history.replaceState(null, '', '#' + c.id); }   // o botão "Visita 360°" abre a visita neste ponto
 }
 function buildCams() {
   const NP = {'-1': 'Exterior', 0: 'Piso 0', 1: 'Piso 1', 2: 'Piso 2', 3: 'Piso 3'};
@@ -335,7 +337,11 @@ function buildCams() {
   $('#cams').innerHTML = h || '<div class="cr"><span>Sem câmaras</span></div>';
   $('#cams').addEventListener('click', ev => { const b = ev.target.closest('[data-cam]'); if (b) goCam(+b.dataset.cam); });
 }
-fetch('./cameras.json').then(r => r.ok ? r.json() : []).then(j => { CAMS = j; buildCams(); }).catch(() => buildCams());
+// (Diogo, 03-12) além das câmaras do render, os pontos da visita 360 (visita360.json, feito pelo exporta_cameras_3d.py): botão "360" em cada divisão.
+// O endereço com #id (ex.: …/carrascal-168-3d/#p2_sala) abre o modelo já nesse ponto; é assim que a visita 360 manda para aqui.
+const lê = u => fetch(u).then(r => r.ok ? r.json() : []).catch(() => []);
+Promise.all([lê('./cameras.json'), lê('./visita360.json')]).then(([a, b]) => { CAMS = [...a, ...b]; buildCams();
+  camDoEndereco(); });
 
 // ---------- estado ----------
 const E = new Map();          // id -> { info, meshes:[], edges, group, cob }
@@ -386,7 +392,7 @@ function meshParts(api, m, fm) {   // geometria de um elemento: opaca (o) e vidr
 // e juntam-se à cena no fim. A envolvente não entra na hierarquia nem na seleção. A decoração entra na hierarquia enquanto a camada está ligada:
 // cada peça (Decoracao.json: nome, piso, materiais, descrição e nós do GLB) seleciona-se e esconde-se como as do IFC.
 // no site (pasta carrascal-168-3d) há a visita 360 na pasta ao lado; no artefacto do Claude o botão fica escondido
-if (/carrascal-168-3d/.test(location.pathname)) { const b = document.getElementById('lnk360'); b.hidden = false; b.onclick = () => { location.href = '../carrascal-168-360/'; }; }
+if (/carrascal-168-3d/.test(location.pathname)) { const b = document.getElementById('lnk360'); b.hidden = false; b.onclick = () => { location.href = '../carrascal-168-360/' + (PONTO360 ? '#' + PONTO360 : ''); }; }
 const LAYERS = { envolv: { url: './Envolvente.glb', grp: null, loading: null, edge: 25, label: 'a envolvente' },
                  decor: { url: './Decoracao.glb', meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
 const gltf = new GLTFLoader();
@@ -479,7 +485,7 @@ async function load() {
   buildLabels();
   try { if (localStorage.getItem('c168-cotas') === '1') $('#cotas').click(); } catch {}
   setupCuts();
-  view('iso');
+  view('iso'); MODELO_OK = true; camDoEndereco();   // se o endereço traz um ponto da visita 360, abre nele
   applyVis();
   for (const k of Object.keys(LAYERS)) if ($('#' + k).getAttribute('aria-pressed') === 'true') ensureLayer(k);   // camadas ligadas por defeito: entram no fim
 }

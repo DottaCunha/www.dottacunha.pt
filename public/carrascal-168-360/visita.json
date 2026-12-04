@@ -1,11 +1,103 @@
 {
- "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha.",
+ "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha. (04-12) Escada comum: entrada do prédio no piso 0, patamares de acesso aos pisos 1 e 2 e patamares intermédios ('chao' acima do piso de baixo).",
  "exposicao": 1.2,
  "pisos": {
+  "0": 0.0,
+  "1": 3.75,
   "2": 6.65,
   "3": 9.45
  },
  "pontos": [
+  {
+   "id": "p0_entrada",
+   "piso": 0,
+   "nome": "Entrada do prédio",
+   "x": 3.19,
+   "y": 1.0,
+   "altura": 1.5,
+   "olhar": [
+    3.19,
+    4.5
+   ],
+   "liga": [
+    "p0_patamar"
+   ],
+   "costura": 90
+  },
+  {
+   "id": "p0_patamar",
+   "piso": 0,
+   "nome": "Escada, patamar intermédio",
+   "x": 1.4,
+   "y": 1.02,
+   "altura": 3.82,
+   "olhar": [
+    2.0,
+    3.0
+   ],
+   "liga": [
+    "p0_entrada",
+    "p1_patamar"
+   ],
+   "costura": 270,
+   "chao": 2.32,
+   "inclina": 10,
+   "chegada": "olhar"
+  },
+  {
+   "id": "p1_patamar",
+   "piso": 1,
+   "nome": "Escada, patamar do 1.º andar",
+   "x": 1.55,
+   "y": 3.95,
+   "altura": 1.5,
+   "olhar": [
+    1.55,
+    4.6
+   ],
+   "liga": [
+    "p0_patamar",
+    "p1_patamar_int"
+   ],
+   "costura": 270
+  },
+  {
+   "id": "p1_patamar_int",
+   "piso": 1,
+   "nome": "Escada, patamar intermédio",
+   "x": 1.4,
+   "y": 1.02,
+   "altura": 2.95,
+   "olhar": [
+    2.0,
+    3.0
+   ],
+   "liga": [
+    "p1_patamar",
+    "p2_patamar"
+   ],
+   "costura": 270,
+   "chao": 1.45,
+   "inclina": 10,
+   "chegada": "olhar"
+  },
+  {
+   "id": "p2_patamar",
+   "piso": 2,
+   "nome": "Escada, patamar do 2.º andar",
+   "x": 1.55,
+   "y": 3.95,
+   "altura": 1.5,
+   "olhar": [
+    1.55,
+    4.6
+   ],
+   "liga": [
+    "p1_patamar_int",
+    "p2_entrada"
+   ],
+   "costura": 270
+  },
   {
    "id": "p2_entrada",
    "piso": 2,
@@ -19,7 +111,8 @@
    ],
    "liga": [
     "p2_is",
-    "p2_porta_quarto"
+    "p2_porta_quarto",
+    "p2_patamar"
    ],
    "costura": 180
   },
@@ -257,6 +350,11 @@
   }
  ],
  "percurso": [
+  "p0_entrada",
+  "p0_patamar",
+  "p1_patamar",
+  "p1_patamar_int",
+  "p2_patamar",
   "p2_entrada",
   "p2_is",
   "p2_porta_quarto",

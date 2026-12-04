@@ -1,6 +1,23 @@
 {
  "pecas": [
   {
+   "nome": "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livros de pé e deitados e uma planta pequena em vaso branco nas prateleiras da casa de banho (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Vaso branco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Livros — capas claras",
+    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Vaso branco",
+    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Bloco de facas (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
