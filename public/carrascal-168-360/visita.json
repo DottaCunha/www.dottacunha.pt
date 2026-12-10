@@ -1,5 +1,5 @@
 {
- "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha. (04-12) Escada comum: entrada do prédio no piso 0, patamares de acesso aos pisos 1 e 2 e patamares intermédios ('chao' acima do piso de baixo).",
+ "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha. (04-12) Escada comum: entrada do prédio no piso 0, patamares de acesso aos pisos 1 e 2 e patamares intermédios ('chao' acima do piso de baixo). (05-12) p1_is: casa de banho do piso 1, no mesmo sítio da do piso 2; liga só ao patamar do 1.º andar (o piso 1 não tem outros pontos). (06-12) p0_is: casa de banho do piso 0, no mesmo sítio das dos pisos 1 e 2; liga só à entrada do prédio (o piso 0 não tem outros pontos). (07-12) Racionalização a pedido do Diogo: 17 pontos. Saíram os patamares intermédios da escada comum (as entradas dos pisos ligam-se diretamente); a entrada e o corredor do piso 2 juntaram-se num ponto (p2_porta_quarto, junto à porta do quarto: vê o quarto, a casa de banho e a sala); o quarto do sótão ficou com um só ponto (p3_quarto, aos pés da cama, em vez de p3_quarto + p3_trapeira). 'niveis' e 'largura' num conjunto: níveis de qualidade das imagens (subpastas leve/ e alta/) para o visualizador adaptativo.",
  "exposicao": 1.2,
  "pisos": {
   "0": 0.0,
@@ -20,34 +20,31 @@
     4.5
    ],
    "liga": [
-    "p0_patamar"
+    "p1_patamar",
+    "p0_is"
    ],
    "costura": 90
   },
   {
-   "id": "p0_patamar",
+   "id": "p0_is",
    "piso": 0,
-   "nome": "Escada, patamar intermédio",
-   "x": 1.4,
-   "y": 1.02,
-   "altura": 3.82,
+   "nome": "Casa de banho",
+   "x": 1.2,
+   "y": 6.8,
+   "altura": 1.5,
    "olhar": [
-    2.0,
-    3.0
+    1.1,
+    8.4
    ],
    "liga": [
-    "p0_entrada",
-    "p1_patamar"
+    "p0_entrada"
    ],
-   "costura": 270,
-   "chao": 2.32,
-   "inclina": 10,
-   "chegada": "olhar"
+   "costura": 61
   },
   {
    "id": "p1_patamar",
    "piso": 1,
-   "nome": "Escada, patamar do 1.º andar",
+   "nome": "Escada, 1.º andar",
    "x": 1.55,
    "y": 3.95,
    "altura": 1.5,
@@ -56,35 +53,32 @@
     4.6
    ],
    "liga": [
-    "p0_patamar",
-    "p1_patamar_int"
+    "p0_entrada",
+    "p2_patamar",
+    "p1_is"
    ],
    "costura": 270
   },
   {
-   "id": "p1_patamar_int",
+   "id": "p1_is",
    "piso": 1,
-   "nome": "Escada, patamar intermédio",
-   "x": 1.4,
-   "y": 1.02,
-   "altura": 2.95,
+   "nome": "Casa de banho",
+   "x": 1.2,
+   "y": 6.8,
+   "altura": 1.5,
    "olhar": [
-    2.0,
-    3.0
+    1.1,
+    8.4
    ],
    "liga": [
-    "p1_patamar",
-    "p2_patamar"
+    "p1_patamar"
    ],
-   "costura": 270,
-   "chao": 1.45,
-   "inclina": 10,
-   "chegada": "olhar"
+   "costura": 61
   },
   {
    "id": "p2_patamar",
    "piso": 2,
-   "nome": "Escada, patamar do 2.º andar",
+   "nome": "Escada, 2.º andar",
    "x": 1.55,
    "y": 3.95,
    "altura": 1.5,
@@ -93,28 +87,10 @@
     4.6
    ],
    "liga": [
-    "p1_patamar_int",
-    "p2_entrada"
+    "p1_patamar",
+    "p2_porta_quarto"
    ],
    "costura": 270
-  },
-  {
-   "id": "p2_entrada",
-   "piso": 2,
-   "nome": "Entrada",
-   "x": 1.55,
-   "y": 5.2,
-   "altura": 1.5,
-   "olhar": [
-    4.5,
-    5.3
-   ],
-   "liga": [
-    "p2_is",
-    "p2_porta_quarto",
-    "p2_patamar"
-   ],
-   "costura": 180
   },
   {
    "id": "p2_is",
@@ -128,23 +104,24 @@
     8.4
    ],
    "liga": [
-    "p2_entrada"
+    "p2_porta_quarto"
    ],
    "costura": 61
   },
   {
    "id": "p2_porta_quarto",
    "piso": 2,
-   "nome": "Corredor",
-   "x": 3.2,
-   "y": 5.2,
+   "nome": "Entrada e corredor",
+   "x": 2.65,
+   "y": 4.95,
    "altura": 1.5,
    "olhar": [
-    3.2,
-    3.0
+    5.3,
+    7.0
    ],
    "liga": [
-    "p2_entrada",
+    "p2_patamar",
+    "p2_is",
     "p2_quarto",
     "p2_cozinha",
     "p2_sala",
@@ -300,35 +277,18 @@
    "id": "p3_quarto",
    "piso": 3,
    "nome": "Sótão, quarto",
-   "x": 4.7,
-   "y": 4.55,
-   "altura": 1.45,
-   "olhar": [
-    6.5,
-    2.8
-   ],
-   "liga": [
-    "p3_patamar",
-    "p3_trapeira"
-   ],
-   "costura": 305
-  },
-  {
-   "id": "p3_trapeira",
-   "piso": 3,
-   "nome": "Sótão, junto ao terraço",
-   "x": 6.54,
-   "y": 5.9,
+   "x": 5.9,
+   "y": 5.45,
    "altura": 1.45,
    "olhar": [
     6.54,
-    8.0
+    3.0
    ],
    "liga": [
-    "p3_quarto",
+    "p3_patamar",
     "p3_terraco"
    ],
-   "costura": 82
+   "costura": 180
   },
   {
    "id": "p3_terraco",
@@ -342,7 +302,7 @@
     12.0
    ],
    "liga": [
-    "p3_trapeira"
+    "p3_quarto"
    ],
    "exposicao": 0.5,
    "costura": 249,
@@ -351,11 +311,10 @@
  ],
  "percurso": [
   "p0_entrada",
-  "p0_patamar",
+  "p0_is",
   "p1_patamar",
-  "p1_patamar_int",
+  "p1_is",
   "p2_patamar",
-  "p2_entrada",
   "p2_is",
   "p2_porta_quarto",
   "p2_quarto",
@@ -367,19 +326,47 @@
   "p3_patamar",
   "p3_is",
   "p3_quarto",
-  "p3_trapeira",
   "p3_terraco"
  ],
  "conjuntos": [
   {
    "id": "base",
    "nome": "Blender",
-   "curto": "Blender"
+   "curto": "Blender",
+   "largura": 3840,
+   "niveis": {
+    "leve": 2048,
+    "alta": 5760
+   }
   },
   {
    "id": "ia_v6",
    "nome": "IA v6",
-   "curto": "IA v6"
+   "curto": "IA v6",
+   "pontos": [
+    "p0_entrada",
+    "p1_patamar",
+    "p2_patamar",
+    "p2_porta_quarto",
+    "p2_quarto",
+    "p2_cozinha",
+    "p2_varanda_rua",
+    "p2_sala",
+    "p2_varanda_tardoz",
+    "p2_escada",
+    "p3_patamar",
+    "p3_is",
+    "p3_quarto",
+    "p3_terraco",
+    "p0_is",
+    "p1_is",
+    "p2_is"
+   ],
+   "largura": 3840,
+   "niveis": {
+    "leve": 2048,
+    "alta": 7680
+   }
   }
  ],
  "exposicao_noite": 1.4,

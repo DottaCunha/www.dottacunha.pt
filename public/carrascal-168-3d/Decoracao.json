@@ -1,20 +1,70 @@
 {
  "pecas": [
   {
-   "nome": "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2)",
+   "nome": "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 2",
-   "descricao": "Livros de pé e deitados e uma planta pequena em vaso branco nas prateleiras da casa de banho (não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
+    "Toalha de banho — algodão cru",
+    "Livros — capa areia",
+    "Livros — capa antracite",
+    "Papel higiénico — branco",
     "Vaso branco",
     "Planta — folhas"
    ],
    "nos": [
-    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Livros — capas claras",
-    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Vaso branco",
-    "Decoração — Casa de banho — Livros e planta das prateleiras (Piso 2) — Planta — folhas"
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Toalha de banho — algodão cru",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Livros — capa areia",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Livros — capa antracite",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Papel higiénico — branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Vaso branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Toalha de banho — algodão cru",
+    "Livros — capas claras",
+    "Papel higiénico — branco",
+    "Vaso branco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Toalha de banho — algodão cru",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Livros — capas claras",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Papel higiénico — branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Vaso branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Toalha de banho — algodão cru",
+    "Livros — capa verde-sálvia",
+    "Livros — capas claras",
+    "Papel higiénico — branco",
+    "Vaso branco",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Toalha de banho — algodão cru",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Livros — capa verde-sálvia",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Livros — capas claras",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Papel higiénico — branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Vaso branco",
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Planta — folhas"
    ]
   },
   {
@@ -98,7 +148,7 @@
    "nome": "Decoração — Quarto 1 — Cama de casal (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
-   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão; sem almofadas nem roupa de cama (Diogo, 29-11) (não construtivo)",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Cama — base estofada em bouclé creme",
@@ -112,10 +162,29 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto 1 — Roupa de cama (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Roupa de cama em algodão branco (lençol, capa do edredão e duas almofadas 68 x 44), duas almofadas areia 46 x 44 em tecido texturado e manta de malha cinzento-claro dobrada aos pés (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — capa de edredão em algodão branco",
+    "Cama — fronha de algodão branco",
+    "Cama — almofada em tecido texturado areia",
+    "Cama — manta de malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Roupa de cama (Piso 1) — Cama — capa de edredão em algodão branco",
+    "Decoração — Quarto 1 — Roupa de cama (Piso 1) — Cama — fronha de algodão branco",
+    "Decoração — Quarto 1 — Roupa de cama (Piso 1) — Cama — almofada em tecido texturado areia",
+    "Decoração — Quarto 1 — Roupa de cama (Piso 1) — Cama — manta de malha cinzento-claro"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto 2 — Cama de casal (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
-   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão; sem almofadas nem roupa de cama (Diogo, 29-11) (não construtivo)",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos, colchão (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Cama — base estofada em bouclé creme",
@@ -126,6 +195,25 @@
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — base estofada em bouclé creme",
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — soco recuado escuro",
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Roupa de cama (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Roupa de cama em algodão branco (lençol, capa do edredão e duas almofadas 68 x 44), duas almofadas areia 46 x 44 em tecido texturado e manta de malha cinzento-claro dobrada aos pés (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — capa de edredão em algodão branco",
+    "Cama — fronha de algodão branco",
+    "Cama — almofada em tecido texturado areia",
+    "Cama — manta de malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Roupa de cama (Piso 1) — Cama — capa de edredão em algodão branco",
+    "Decoração — Quarto 2 — Roupa de cama (Piso 1) — Cama — fronha de algodão branco",
+    "Decoração — Quarto 2 — Roupa de cama (Piso 1) — Cama — almofada em tecido texturado areia",
+    "Decoração — Quarto 2 — Roupa de cama (Piso 1) — Cama — manta de malha cinzento-claro"
    ]
   },
   {
@@ -164,7 +252,7 @@
    "nome": "Decoração — Quarto — Cama de casal (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos e colchão (Diogo, 29-11: sem almofadas nem roupa de cama) (não construtivo)",
+   "descricao": "Cama de casal tipo sommier 160 x 200 (2,00 m no total), base forrada a tecido creme com pés curtos e colchão (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Cama — base estofada em bouclé creme",
@@ -181,7 +269,7 @@
    "nome": "Decoração — Quarto — Cama de casal (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Cama de casal tipo sommier 160 x 200 com cabeceira estofada de 1,10 m e 5 cm de espessura, de cantos arredondados, base forrada a tecido bege e colchão; sem almofadas nem roupa de cama (renders da decoradora; não construtivo)",
+   "descricao": "Cama de casal tipo sommier 160 x 200 com cabeceira estofada de 1,10 m e 5 cm de espessura, de cantos arredondados, base forrada a tecido bege e colchão (renders da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Cama — base estofada em bouclé creme",
@@ -216,14 +304,24 @@
    "descricao": "Livros, jarra e planta nos nichos do móvel da cama (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa terracota",
     "Livros — capas claras",
+    "Livros — capa areia",
+    "Livros — capa antracite",
     "Vaso branco",
-    "Planta — folhas"
+    "Planta — folhas",
+    "Livros — capa verde-sálvia",
+    "Livros — capa azul acinzentado"
    ],
    "nos": [
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa terracota",
     "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa areia",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa antracite",
     "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Vaso branco",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Planta — folhas"
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Planta — folhas",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa verde-sálvia",
+    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa azul acinzentado"
    ]
   },
   {
@@ -260,13 +358,17 @@
    "especialidade": "Decoração",
    "materiais": [
     "Prateleiras — metal branco",
+    "Livros — capa areia",
     "Livros — capas claras",
+    "Livros — capa azul acinzentado",
     "Vaso branco",
     "Planta — folhas"
    ],
    "nos": [
     "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Prateleiras — metal branco",
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capa areia",
     "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capas claras",
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capa azul acinzentado",
     "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Vaso branco",
     "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Planta — folhas"
    ]
@@ -330,6 +432,44 @@
     "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — papel creme",
     "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — cinzento",
     "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Roupa de cama (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Roupa de cama em algodão branco (lençol, capa do edredão e duas almofadas 68 x 44), duas almofadas areia 46 x 44 em tecido texturado e manta de malha cinzento-claro dobrada aos pés (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — capa de edredão em algodão branco",
+    "Cama — fronha de algodão branco",
+    "Cama — almofada em tecido texturado areia",
+    "Cama — manta de malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Roupa de cama (Piso 2) — Cama — capa de edredão em algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 2) — Cama — fronha de algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 2) — Cama — almofada em tecido texturado areia",
+    "Decoração — Quarto — Roupa de cama (Piso 2) — Cama — manta de malha cinzento-claro"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Roupa de cama (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Roupa de cama em algodão branco (lençol, capa do edredão e duas almofadas 68 x 44), duas almofadas areia 46 x 44 em tecido texturado e manta de malha cinzento-claro dobrada aos pés (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — capa de edredão em algodão branco",
+    "Cama — fronha de algodão branco",
+    "Cama — almofada em tecido texturado areia",
+    "Cama — manta de malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Roupa de cama (Piso 3) — Cama — capa de edredão em algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 3) — Cama — fronha de algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 3) — Cama — almofada em tecido texturado areia",
+    "Decoração — Quarto — Roupa de cama (Piso 3) — Cama — manta de malha cinzento-claro"
    ]
   },
   {
@@ -401,6 +541,25 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Almofadas e manta do sofá (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Três almofadas de linho (cru 52 x 44, areia 52 x 42 e cinzento 50 x 44 cm) deitadas contra as costas do sofá e uma manta de malha cinzento-claro dobrada na chaise, a cair pela frente (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Almofada do sofá — linho cru",
+    "Almofada do sofá — linho areia",
+    "Almofada do sofá — linho cinzento",
+    "Manta do sofá — malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Sala — Almofadas e manta do sofá (Piso 2) — Almofada do sofá — linho cru",
+    "Decoração — Sala — Almofadas e manta do sofá (Piso 2) — Almofada do sofá — linho areia",
+    "Decoração — Sala — Almofadas e manta do sofá (Piso 2) — Almofada do sofá — linho cinzento",
+    "Decoração — Sala — Almofadas e manta do sofá (Piso 2) — Manta do sofá — malha cinzento-claro"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Candeeiro de pé (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -447,17 +606,21 @@
    "nome": "Decoração — Sala — Objetos da mesa de apoio (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Comando da televisão, vela em copo e um livro, em cima da mesa de apoio (não construtivo)",
+   "descricao": "Comando da televisão, vela em copo acesa e um livro, em cima da mesa de apoio (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Comando — plástico preto",
     "Vela — cera creme",
-    "Livros — capas claras"
+    "Vela — pavio",
+    "Vela — chama",
+    "Livros — capa antracite"
    ],
    "nos": [
     "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Comando — plástico preto",
     "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — cera creme",
-    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Livros — capas claras"
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — pavio",
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — chama",
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Livros — capa antracite"
    ]
   },
   {
@@ -486,6 +649,11 @@
    "materiais": [
     "Carvalho",
     "Livros — capas claras",
+    "Livros — capa antracite",
+    "Livros — capa terracota",
+    "Livros — capa areia",
+    "Livros — capa verde-sálvia",
+    "Livros — capa azul acinzentado",
     "Vaso branco",
     "Vaso de pedra bege",
     "Planta — folhas"
@@ -493,6 +661,11 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Carvalho",
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa terracota",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa areia",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa verde-sálvia",
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa azul acinzentado",
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso branco",
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso de pedra bege",
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Planta — folhas"
@@ -570,14 +743,20 @@
    "nome": "Decoração — Sala — Velas e livros do móvel da TV (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Duas velas em copo e dois livros deitados em cima do móvel da TV (não construtivo)",
+   "descricao": "Duas velas em copo, acesas, e dois livros deitados em cima do móvel da TV (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Vela — cera creme",
+    "Vela — pavio",
+    "Vela — chama",
+    "Livros — capa areia",
     "Livros — capas claras"
    ],
    "nos": [
     "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — cera creme",
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — pavio",
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — chama",
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Livros — capa areia",
     "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Livros — capas claras"
    ]
   },
@@ -591,13 +770,13 @@
     "Vaso de barro",
     "Vaso — terra",
     "Planta — tronco",
-    "Planta — folhas"
+    "Planta — folhas de oliveira"
    ],
    "nos": [
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso de barro",
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso — terra",
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — tronco",
-    "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — folhas"
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — folhas de oliveira"
    ]
   },
   {
@@ -664,12 +843,14 @@
    "nome": "Decoração — Zona de refeições — Centro de mesa (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Centro de mesa: jarra de pedra com ramos verdes, duas velas baixas e uma taça branca sobre base de carvalho (não construtivo)",
+   "descricao": "Centro de mesa: jarra de pedra com ramos verdes, duas velas baixas acesas e uma taça branca sobre base de carvalho (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Vaso de pedra bege",
     "Planta — folhas",
     "Vela — cera creme",
+    "Vela — pavio",
+    "Vela — chama",
     "Carvalho",
     "Vaso branco"
    ],
@@ -677,6 +858,8 @@
     "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vaso de pedra bege",
     "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Planta — folhas",
     "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vela — cera creme",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vela — pavio",
+    "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vela — chama",
     "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Carvalho",
     "Decoração — Zona de refeições — Centro de mesa (Piso 2) — Vaso branco"
    ]

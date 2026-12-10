@@ -33,3 +33,17 @@ Desktop.ini
 
 # Local Netlify folder
 .netlify
+
+# (Diogo, 09-12) modelos 3D descarregados nunca entram no git (os .blend do blen3d.net trazem scripts maliciosos).
+# Trava: ferramentas/hooks/pre-commit (ativar uma vez: git config core.hooksPath ferramentas/hooks)
+*.blend
+*.blend1
+Modelos/
+Modelos limpos/
+quarentena/
+*infetado*
+
+# Syncthing (cada computador tem os seus; nunca vão para o git)
+.stversions/
+.stfolder/
+.stignore

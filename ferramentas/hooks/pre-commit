@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+# (Diogo, 09-12-2026) Trava de commit contra os .blend com scripts maliciosos (blen3d.net e semelhantes).
+# Ativar uma vez em cada clone:  git config core.hooksPath ferramentas/hooks
+# 1) recusa .blend novos (só os já versionados podem mudar), salvo PERMITE_BLEND=1 no ambiente;
+# 1b) (10-12) recusa os ficheiros do Syncthing (.stversions/, .stfolder/, .stignore);
+# 2) em todos os ficheiros do commit procura as marcas do script (o nome do texto e o exec cifrado em base64));
+#    os .blend comprimidos (zstd) são abertos com o módulo zstandard ou com o programa zstd; se nenhum existir, o .blend é recusado.
+import os, re, subprocess, sys, gzip, io, shutil
+MARCAS = [re.compile(rb"Badge_[A-Z][a-z]+_[A-Z]\d"), re.compile(rb"exec\(compile\([a-z]+\([a-z]+\.b64decode"), re.compile(rb"import base64 as [a-z]{6,}, hashlib as")]
+def git(*a, inp=None): return subprocess.run(['git', *a], input=inp, capture_output=True).stdout
+def descomprime(d, nome):
+    if d[:4] == b'\x28\xb5\x2f\xfd':
+        try:
+            import zstandard; return zstandard.ZstdDecompressor().stream_reader(io.BytesIO(d)).read()
+        except ImportError: pass
+        if shutil.which('zstd'): return subprocess.run(['zstd', '-dc'], input=d, capture_output=True).stdout
+        return None
+    if d[:2] == b'\x1f\x8b':
+        try: return gzip.decompress(d)
+        except Exception: return d
+    return d
+erros = []
+it = git('diff', '--cached', '--name-status', '-z', '--diff-filter=ACMR').split(b'\0'); i = 0
+while i < len(it) - 1:
+    st = it[i].decode(); i += 1
+    if st.startswith(('R', 'C')): i += 1          # origem; o destino vem a seguir
+    nome = it[i].decode(errors='replace'); i += 1
+    if nome.split('/')[0] in ('.stversions', '.stfolder', '.stignore') or '/.stversions/' in nome:   # (Diogo, 10-12) ficheiros do Syncthing
+        erros.append('%s: ficheiro do Syncthing (cópias antigas e marcas de pasta de cada computador; estão no .gitignore)' % nome); continue
+    if nome.lower().endswith('.blend') and st.startswith(('A', 'C')) and os.environ.get('PERMITE_BLEND') != '1':
+        erros.append('%s: .blend novo no repositório (os modelos descarregados ficam fora do git; para forçar um .blend nosso: PERMITE_BLEND=1 git commit ...)' % nome); continue
+    d = descomprime(git('cat-file', 'blob', ':' + nome), nome)
+    if d is None: erros.append('%s: .blend comprimido e não há zstandard nem zstd para o verificar (brew install zstd)' % nome); continue
+    if any(m.search(d) for m in MARCAS): erros.append('%s: tem as marcas do script malicioso dos .blend do blen3d.net' % nome)
+if erros:
+    sys.stderr.write('COMMIT RECUSADO (ferramentas/hooks/pre-commit):\n  ' + '\n  '.join(erros) + '\n'); sys.exit(1)

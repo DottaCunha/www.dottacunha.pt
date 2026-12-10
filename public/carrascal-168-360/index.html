@@ -763,7 +763,8 @@ select:hover,.bar button:hover{background:#35322d}
     <div id="modo" class="seg ico" role="group" aria-label="Dia ou noite"></div>
     <details id="opcoes" class="opc">
       <summary aria-label="Opções" title="Opções"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
-      <div class="painel"><span class="rot">Imagens</span><div id="conj" class="seg" role="group" aria-label="Versão das imagens"></div></div>
+      <div class="painel"><span class="rot">Imagens</span><div id="conj" class="seg" role="group" aria-label="Versão das imagens"></div>
+        <span class="rot">Qualidade <small id="qinfo"></small></span><div id="qual" class="seg" role="group" aria-label="Qualidade das imagens"></div></div>
     </details>
   </div>
 </header>
@@ -799,6 +800,42 @@ function start(V) {
   let conj = (conjuntos.find(c => c.id === V.predefinido) || conjuntos[0]).id, manter = null;   // manter: ao trocar de versão das imagens, a vista (direção e zoom) fica exatamente onde estava
   // um conjunto pode cobrir só alguns pontos ('pontos' no visita.json); os restantes mostram a imagem base
   const tem = id => { const c = conjuntos.find(c => c.id === conj); return !c || !c.pontos || c.pontos.includes(id); };
+  // ---- (Diogo, 07-12) qualidade adaptativa: cada vista abre logo na imagem leve e, se o dispositivo e a rede derem, passa sozinha para a normal ou a alta.
+  // Níveis por conjunto no visita.json ('niveis': {leve: 2048, alta: 7680}): leve e alta ficam em subpastas (imagens/<conjunto>/leve/<id>.jpg); a normal é a de sempre.
+  const ORDEM = ['leve', 'normal', 'alta'];
+  const niveis = id => { const c = conjuntos.find(c => c.id === conj); const n = (c && tem(id) && c.niveis) || {}; return ORDEM.filter(k => k === 'normal' || n[k]); };
+  const caminho = (id, nv) => 'imagens/' + (tem(id) ? conj : 'base') + modo.sufixo + '/' + (nv && nv !== 'normal' ? nv + '/' : '') + id + '.jpg';
+  const primeiro = id => niveis(id)[0];
+  const larguraDe = (id, nv) => { const c = conjuntos.find(c => c.id === conj) || {}; return nv === 'normal' ? (tem(id) && c.largura) || 2048 : (c.niveis || {})[nv]; };
+  const maxTex = (() => { try { const g = document.createElement('canvas').getContext('webgl'); return g.getParameter(g.MAX_TEXTURE_SIZE); } catch (e) { return 4096; } })();
+  const ecraGrande = matchMedia('(pointer:fine)').matches && Math.min(screen.width, screen.height) >= 700 && (navigator.deviceMemory || 8) >= 4;
+  let mbps = null, escolha = 'auto', nivelAtual = null, vez = 0, blobAtual = null, pedido = null;
+  try { escolha = localStorage.getItem('c168-qualidade') || 'auto'; } catch (e) {}
+  const medir = (bytes, ms) => { if (bytes > 30000 && ms > 20) { const v = bytes * 8 / ms / 1000; mbps = mbps == null ? v : mbps * 0.4 + v * 0.6; } };
+  const alvo = id => { const ns = niveis(id), cabe = nv => larguraDe(id, nv) <= maxTex;
+    if (escolha !== 'auto') { let i = ns.indexOf(escolha); if (i < 0) i = ns.indexOf('normal'); while (i > 0 && !cabe(ns[i])) i--; return ns[i]; }
+    const c = navigator.connection || {};
+    if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')) return ns[0];
+    const v = mbps != null ? mbps : (c.downlink || null);
+    if (v != null && v < 1.2) return ns[0];
+    if (ns.includes('alta') && cabe('alta') && ecraGrande && v != null && v >= 8 && c.effectiveType !== '3g') return 'alta';
+    return cabe('normal') ? 'normal' : ns[0]; };
+  const mostra = () => { const id = tour.getCurrentNode()?.id; if (!id || !$('#qinfo')) return;
+    $('#qinfo').textContent = nivelAtual ? larguraDe(id, nivelAtual) + ' px' + (pedido ? ' · a melhorar…' : '') : ''; };
+  // depois de a vista abrir (na leve): mede a rede pelo que a leve demorou, escolhe o nível e troca a textura sem mexer na direção nem no zoom
+  const melhora = async (id, desde) => { const minha = ++vez; if (pedido) pedido.abort(); pedido = null; nivelAtual = desde || primeiro(id);
+    if (!desde) try { const e = performance.getEntriesByName(new URL(caminho(id, nivelAtual), location.href).href).pop(); if (e && e.transferSize > 0) medir(e.encodedBodySize, e.responseEnd - e.requestStart); } catch (e) {}
+    const nv = alvo(id); mostra(); if (nv === nivelAtual || ORDEM.indexOf(nv) < ORDEM.indexOf(nivelAtual)) return;
+    pedido = new AbortController(); mostra();
+    try { const t0 = performance.now(), r = await fetch(caminho(id, nv), { signal: pedido.signal }); if (!r.ok) throw new Error(r.status);
+      const b = await r.blob(); medir(b.size, performance.now() - t0); if (minha !== vez) return;
+      const u = URL.createObjectURL(b), velho = blobAtual, n = tour.getCurrentNode();
+      await viewer.setPanorama(u, { transition: false, showLoader: false, position: viewer.getPosition(), zoom: viewer.getZoomLevel(), caption: n && n.caption });
+      if (minha !== vez) { URL.revokeObjectURL(u); return; }
+      blobAtual = u; if (velho) URL.revokeObjectURL(velho); nivelAtual = nv;
+      setTimeout(() => { if (minha === vez) melhora(id, nv); }, 0);   // com a rede já medida por esta imagem, pode ainda subir para a alta
+    } catch (e) { if (e.name !== 'AbortError') console.warn('qualidade: fica a imagem ' + nivelAtual, e); }
+    finally { if (minha === vez) { pedido = null; mostra(); } } };
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const azim = (p, x, y) => Math.atan2(x - p.x, y - p.y);            // a partir de +Y, a rodar para +X = yaw do visualizador
   const olhar = p => ({ yaw: p.olhar ? azim(p, p.olhar[0], p.olhar[1]) : 0, pitch: (p.inclina || 0) * Math.PI / 180 });   // 'inclina': graus acima do horizonte
@@ -807,7 +844,7 @@ function start(V) {
   const ZOOM = 36;                                                    // campo de visão de 75° (entre 30° e 100°)
   // nós e ligações do plugin, gerados dos pontos
   const nos = () => V.pontos.map(p => ({
-    id: p.id, name: p.nome, caption: p.nome + ' · piso ' + p.piso, panorama: 'imagens/' + (tem(p.id) ? conj : 'base') + modo.sufixo + '/' + p.id + '.jpg',
+    id: p.id, name: p.nome, caption: p.nome + ' · piso ' + p.piso, panorama: caminho(p.id, primeiro(p.id)),
     links: (p.liga || []).filter(id => P[id]).map(id => { const q = P[id], d = Math.hypot(q.x - p.x, q.y - p.y);
       // o pin fica no chão do destino, visto da altura dos olhos de onde se está: conta com a diferença de cota entre pisos e com o patamar da escada
       // ('chao' = altura do chão do ponto acima do pavimento do piso). Limitado a ±60° para ficar sempre ao alcance da vista.
@@ -837,7 +874,7 @@ function start(V) {
   const ui = id => { const cur = P[id], i = rota.indexOf(id);
     $('#ponto').value = id;   // (Diogo, 03-12) sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
     try { history.replaceState(null, '', '#' + id); } catch (e) {} };
-  tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null; $('#lnk3d').href = '../carrascal-168-3d/#' + node.id;   // o modelo 3D abre no mesmo ponto
+  tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null; melhora(node.id); $('#lnk3d').href = '../carrascal-168-3d/#' + node.id;   // o modelo 3D abre no mesmo ponto
     if (data.fromLink && !calmo && Math.abs(viewer.getZoomLevel() - zU) > 1) viewer.animate({ zoom: zU, speed: 500 }); });
   const go = id => { if (P[id]) tour.setCurrentNode(id); };
   // (Diogo, 03-12) duplo clique (ou duplo toque): avança para o pin que está em frente, isto é, o mais próximo da direção para onde se está a olhar
@@ -860,7 +897,17 @@ function start(V) {
     b.onclick = () => { if (conj === c.id) return; conj = c.id; const id = tour.getCurrentNode().id, pos = viewer.getPosition(), z = viewer.getZoomLevel();
       manter = { pos, zoom: z }; tour.setNodes(nos(), id); botoes(); };
     $('#conj').append(b); }
-  $('#opcoes').hidden = conjuntos.length < 2;
+  // qualidade: automática (pelo dispositivo e pela rede) ou fixa; a alta só aparece se existir e se a placa gráfica aguentar a textura
+  const temNivel = k => conjuntos.some(c => c.niveis && c.niveis[k] && c.niveis[k] <= maxTex);
+  const QUAL = [['auto', 'Auto'], ...(temNivel('leve') ? [['leve', 'Leve']] : []), ['normal', 'Normal'], ...(temNivel('alta') ? [['alta', 'Alta']] : [])];
+  if (!QUAL.some(q => q[0] === escolha)) escolha = 'auto';
+  for (const [k, nome] of QUAL) { const b = document.createElement('button'); b.type = 'button'; b.textContent = nome; b.setAttribute('aria-pressed', k === escolha);
+    b.onclick = () => { escolha = k; try { localStorage.setItem('c168-qualidade', k); } catch (e) {}
+      for (const x of $('#qual').children) x.setAttribute('aria-pressed', x === b);
+      const id = tour.getCurrentNode().id; if (ORDEM.indexOf(alvo(id)) < ORDEM.indexOf(nivelAtual)) { manter = { pos: viewer.getPosition(), zoom: viewer.getZoomLevel() }; tour.setNodes(nos(), id); } else melhora(id); };
+    $('#qual').append(b); }
+  $('#qual').parentElement.querySelectorAll('.rot')[1].hidden = $('#qual').hidden = QUAL.length < 3;
+  $('#opcoes').hidden = conjuntos.length < 2 && QUAL.length < 3;
   addEventListener('pointerdown', e => { if (!$('#opcoes').contains(e.target)) $('#opcoes').open = false; });
   const ICO = { dia: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
     noite: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>' };
