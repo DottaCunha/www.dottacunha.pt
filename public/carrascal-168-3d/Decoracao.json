@@ -395,6 +395,58 @@
    ]
   },
   {
+   "nome": "Decoração — Casa de banho — Tapete (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete de casa de banho — cinzento de pelo alto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Tapete (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Tapete (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete de casa de banho — cinzento de pelo alto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Tapete (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Tapete (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete de casa de banho — cinzento de pelo alto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Tapete (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Tapete (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 57 x 81 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete de casa de banho — cinzento de pelo alto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Tapete (Piso 3)"
+   ]
+  },
+  {
    "nome": "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
@@ -1643,7 +1695,7 @@
    "nome": "Decoração — Quarto — Estante baixa (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Estante baixa metálica cinzenta 118 x 23 x 100 cm, na borda da plataforma, virada para a sala, à frente do cortinado (render da decoradora; não construtivo)",
+   "descricao": "Estante baixa metálica cinzenta 127 x 23 x 100 cm, sem costas, da parede ao pilar, na borda da plataforma, virada para a sala, à frente do cortinado (render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Estante metálica lacada a cinzento"
