@@ -845,11 +845,12 @@ function start(V) {
   // nós e ligações do plugin, gerados dos pontos
   const nos = () => V.pontos.map(p => ({
     id: p.id, name: p.nome, caption: p.nome + ' · piso ' + p.piso, panorama: caminho(p.id, primeiro(p.id)),
-    links: (p.liga || []).filter(id => P[id]).map(id => { const q = P[id], d = Math.hypot(q.x - p.x, q.y - p.y);
+    links: (p.liga || []).filter(id => P[id]).map(id => { const q = P[id], pp = (p.pinos || {})[id], tx = pp ? pp[0] : q.x, ty = pp ? pp[1] : q.y, d = Math.hypot(tx - p.x, ty - p.y);
+      // (Diogo, 15-12) 'pinos' num ponto: {destino: [x, y, h]} põe o pin desse destino a meio de uma porta, h metros acima do chão de onde se está (1/4 da altura da porta), em vez de no chão do destino
       // o pin fica no chão do destino, visto da altura dos olhos de onde se está: conta com a diferença de cota entre pisos e com o patamar da escada
       // ('chao' = altura do chão do ponto acima do pavimento do piso). Limitado a ±60° para ficar sempre ao alcance da vista.
-      const zc = z => (V.pisos ? V.pisos[String(z.piso)] : 0) + (z.chao || 0), dz = zc(q) - (zc(p) - (p.chao || 0) + p.altura);
-      return { nodeId: id, position: { yaw: azim(p, q.x, q.y), pitch: Math.max(-1.05, Math.min(1.05, Math.atan2(dz, Math.max(d, 0.5)))) } }; }),
+      const zc = z => (V.pisos ? V.pisos[String(z.piso)] : 0) + (z.chao || 0), dz = (pp ? zc(p) + (pp[2] || 0) : zc(q)) - (zc(p) - (p.chao || 0) + p.altura);
+      return { nodeId: id, position: { yaw: azim(p, tx, ty), pitch: Math.max(-1.05, Math.min(1.05, Math.atan2(dz, Math.max(d, 0.5)))) } }; }),
   }));
   const seta = link => { const q = P[link.nodeId], cur = P[tour.getCurrentNode()?.id] || q;
     const el = document.createElement('div'); el.className = 'seta'; el.innerHTML = '<i></i><b></b>';
@@ -860,7 +861,7 @@ function start(V) {
     navbar: ['zoom', 'gyroscope', 'caption', 'fullscreen'], loadingTxt: 'A carregar…', touchmoveTwoFingers: false, mousewheelCtrlKey: false,
     lang: { gyroscope: 'Giroscópio', loading: 'A carregar…', zoom: 'Zoom', zoomOut: 'Afastar', zoomIn: 'Aproximar', fullscreen: 'Ecrã inteiro', menu: 'Menu', close: 'Fechar', loadError: 'Falta a imagem deste ponto.' },
     plugins: [...(GyroscopePlugin ? [GyroscopePlugin] : []), VirtualTourPlugin.withConfig({
-      positionMode: 'manual', renderMode: '2d', nodes: nos(), startNodeId: inicio, preload: true,
+      positionMode: 'manual', renderMode: '2d', nodes: nos(), startNodeId: inicio, preload: true, showLinkTooltip: false,   // (Diogo, 10-12) sem popover nas setas
       arrowStyle: { element: seta, size: { width: 130, height: 72 } },
       // Por uma seta: roda para o destino e aproxima (dá a ideia de avançar) enquanto as imagens se fundem; depois o zoom volta ao normal.
       // Pelo percurso ou pelo menu: funde e roda até à vista de abertura do ponto. Com "reduzir movimento" no sistema, troca direta.

@@ -394,13 +394,16 @@ function meshParts(api, m, fm) {   // geometria de um elemento: opaca (o) e vidr
 // no site (pasta carrascal-168-3d) há a visita 360 na pasta ao lado; no artefacto do Claude o botão fica escondido
 if (/carrascal-168-3d/.test(location.pathname)) { const b = document.getElementById('lnk360'); b.hidden = false; b.onclick = () => { location.href = '../carrascal-168-360/' + (PONTO360 ? '#' + PONTO360 : ''); }; }
 const LAYERS = { envolv: { url: './Envolvente.glb', grp: null, loading: null, edge: 25, label: 'a envolvente' },
-                 decor: { url: './Decoracao.glb', meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
+                 decor: { url: './Decoracao.glb', partes: 2, meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
 const gltf = new GLTFLoader();
 async function loadLayer(k) {
   const L = LAYERS[k];
   // o artefacto do Claude não serve .glb: lá o GLB vem em base64 (.b64.txt); no site (dottacunha.pt) carrega-se o .glb diretamente
   const resp = await fetch(L.url);
-  const bin = L.url.endsWith('.txt') ? Uint8Array.from(atob((await resp.text()).trim()), c => c.charCodeAt(0)) : new Uint8Array(await resp.arrayBuffer());
+  let b64 = L.url.endsWith('.txt') ? (await resp.text()).trim() : null;
+  // (14-12) o artefacto aceita 32 MiB por ficheiro: o base64 pode vir partido (…b64.txt, …b64.2.txt, …)
+  for (let i = 2; b64 !== null && i <= (L.partes || 1); i++) b64 += (await (await fetch(L.url.replace(/\.txt$/, '.' + i + '.txt'))).text()).trim();
+  const bin = b64 !== null ? Uint8Array.from(atob(b64), c => c.charCodeAt(0)) : new Uint8Array(await resp.arrayBuffer());
   const meta = L.meta ? await fetch(L.meta).then(r => r.ok ? r.json() : null).catch(() => null) : null;
   const g = await gltf.parseAsync(bin.buffer, '');
   const grp = new THREE.Group(); grp.userData.layer = k; const meshes = [];

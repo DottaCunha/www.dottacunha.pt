@@ -1,26 +1,449 @@
 {
  "pecas": [
   {
+   "nome": "Decoração — Casa de banho — Frasco 01 do duche (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 0) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 01 do duche (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 1) — Livros — capa azul acinzentado",
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 01 do duche (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 2) — Livros — capa azul acinzentado",
+    "Decoração — Casa de banho — Frasco 01 do duche (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 02 do duche (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 02 do duche (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 02 do duche (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 02 do duche (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 02 do duche (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 02 do duche (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 03 do duche (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Aço inox escovado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Aço inox escovado",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 03 do duche (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Aço inox escovado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 1) — Aço inox escovado",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Frasco 03 do duche (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Aço inox escovado",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 2) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 2) — Aço inox escovado",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Jarra com ramos (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Jarra escura com ramos, no tampo à direita do sabonete (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Jarra com ramos (Piso 0) — Planta — tronco",
+    "Decoração — Casa de banho — Jarra com ramos (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Jarra com ramos (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Jarra escura com ramos, no tampo à direita do sabonete (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Jarra com ramos (Piso 1) — Planta — tronco",
+    "Decoração — Casa de banho — Jarra com ramos (Piso 1) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Jarra com ramos (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Jarra escura com ramos, no tampo à direita do sabonete (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Jarra com ramos (Piso 2) — Planta — tronco",
+    "Decoração — Casa de banho — Jarra com ramos (Piso 2) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Jarra com ramos (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Jarra escura com ramos, no tampo à direita do sabonete (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Jarra com ramos (Piso 3) — Planta — tronco",
+    "Decoração — Casa de banho — Jarra com ramos (Piso 3) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Planta da prateleira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Planta pendente em vaso de barro, na prateleira de cima (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Planta — folhas",
+    "Vaso — terra",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Planta da prateleira (Piso 0) — Livros — capa terracota",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 0) — Planta — folhas",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 0) — Vaso — terra",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 0) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Planta da prateleira (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Planta pendente em vaso de barro, na prateleira de cima (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Planta — folhas",
+    "Vaso — terra",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Planta da prateleira (Piso 1) — Livros — capa terracota",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 1) — Planta — folhas",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 1) — Vaso — terra",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Planta da prateleira (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Planta pendente em vaso de barro, na prateleira de cima (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Planta — folhas",
+    "Vaso — terra",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Planta da prateleira (Piso 2) — Livros — capa terracota",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 2) — Planta — folhas",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 2) — Vaso — terra",
+    "Decoração — Casa de banho — Planta da prateleira (Piso 2) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 17 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 0) — Livros — capa antracite",
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 17 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 1) — Livros — capa antracite",
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 14 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 2) — Livros — capas claras",
+    "Decoração — Casa de banho — Prateleiras — Livro 01 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 17 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 0) — Livros — capa antracite",
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 17 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 1) — Livros — capa antracite",
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 17 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 2) — Livros — capa antracite",
+    "Decoração — Casa de banho — Prateleiras — Livro 02 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Sabonete (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Frasco de sabonete líquido castanho com doseador, no tampo do móvel, ao lado do lavatório (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Sabonete (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Sabonete (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Frasco de sabonete líquido castanho com doseador, no tampo do móvel, ao lado do lavatório (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Sabonete (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Sabonete (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Frasco de sabonete líquido castanho com doseador, no tampo do móvel, ao lado do lavatório (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Sabonete (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Sabonete (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Frasco de sabonete líquido castanho com doseador, no tampo, entre os dois lavatórios (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Sabonete (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Três toalhas de banho brancas enroladas, na prateleira de baixo (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Toalha de banho — algodão cru"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Três toalhas de banho brancas enroladas, na prateleira de baixo (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Toalha de banho — algodão cru"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Três toalhas de banho brancas enroladas, na prateleira de baixo (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Toalha de banho — algodão cru"
+   ],
+   "nos": [
+    "Decoração — Casa de banho — Toalhas enroladas 1 (Piso 2)"
+   ]
+  },
+  {
    "nome": "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
    "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Toalha de banho — algodão cru",
-    "Livros — capa areia",
-    "Livros — capa antracite",
-    "Papel higiénico — branco",
-    "Vaso branco",
-    "Planta — folhas"
+    "Papel higiénico — branco"
    ],
    "nos": [
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Toalha de banho — algodão cru",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Livros — capa areia",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Livros — capa antracite",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Papel higiénico — branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Vaso branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0) — Planta — folhas"
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 0)"
    ]
   },
   {
@@ -30,18 +453,10 @@
    "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Toalha de banho — algodão cru",
-    "Livros — capas claras",
-    "Papel higiénico — branco",
-    "Vaso branco",
-    "Planta — folhas"
+    "Papel higiénico — branco"
    ],
    "nos": [
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Toalha de banho — algodão cru",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Livros — capas claras",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Papel higiénico — branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Vaso branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1) — Planta — folhas"
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 1)"
    ]
   },
   {
@@ -51,97 +466,550 @@
    "descricao": "Três toalhas de banho dobradas e dois livros na prateleira de baixo; rolos de papel higiénico e uma planta pequena em vaso branco na de cima (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Toalha de banho — algodão cru",
-    "Livros — capa verde-sálvia",
-    "Livros — capas claras",
-    "Papel higiénico — branco",
-    "Vaso branco",
-    "Planta — folhas"
+    "Papel higiénico — branco"
    ],
    "nos": [
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Toalha de banho — algodão cru",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Livros — capa verde-sálvia",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Livros — capas claras",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Papel higiénico — branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Vaso branco",
-    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2) — Planta — folhas"
+    "Decoração — Casa de banho — Toalhas, papel, livros e planta das prateleiras (Piso 2)"
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Bloco de facas (Piso 2)",
+   "nome": "Decoração — Cozinha — Arco decorativo (Piso 1)",
    "classe": "IfcFurniture",
-   "piso": "Piso 2",
-   "descricao": "Bloco de facas em carvalho com cinco facas de cabo preto, na bancada (não construtivo)",
+   "piso": "Piso 1",
+   "descricao": "Objeto decorativo em arco, cerâmica branca canelada, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Carvalho",
-    "Comando — plástico preto"
+    "Cerâmica branca mate (decoração)"
    ],
    "nos": [
-    "Decoração — Cozinha — Bloco de facas (Piso 2) — Carvalho",
-    "Decoração — Cozinha — Bloco de facas (Piso 2) — Comando — plástico preto"
+    "Decoração — Cozinha — Arco decorativo (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Arco decorativo (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Objeto decorativo em arco, cerâmica branca canelada, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Arco decorativo (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cafeteira de êmbolo (prensa francesa) em vidro e inox, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Aço inox polido",
+    "Pés do sofá (metal escuro)",
+    "Vidro",
+    "Café (cafeteira)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Aço inox polido",
+    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Pés do sofá (metal escuro)",
+    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Vidro",
+    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Café (cafeteira)"
    ]
   },
   {
    "nome": "Decoração — Cozinha — Chaleira (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Chaleira elétrica em inox com base e pega pretas, na bancada (não construtivo)",
+   "descricao": "Chaleira elétrica gooseneck preta com pega de nogueira, na base, a seguir à máquina de café (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Chaleira (Piso 2) — Comando — plástico preto",
+    "Decoração — Cozinha — Chaleira (Piso 2) — Aço inox escovado",
+    "Decoração — Cozinha — Chaleira (Piso 2) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 01 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 01 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 02 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 02 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 03 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 03 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 03 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 03 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 04 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 04 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 04 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 04 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 05 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 05 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 05 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 05 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 06 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 06 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 06 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 06 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 07 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 07 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 08 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 08 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo e livros (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Copo de vidro e dois livros deitados na bancada (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo e livros (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Jarra cilíndrica em cerâmica branca mate com ramos secos, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Ramos secos (jarra da cozinha)",
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Ramos secos (jarra da cozinha)",
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Cerâmica branca mate (decoração)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Jarra cilíndrica em cerâmica branca mate com ramos secos, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Ramos secos (jarra da cozinha)",
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 2) — Ramos secos (jarra da cozinha)",
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 2) — Cerâmica branca mate (decoração)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Livro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 22 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Livro 01 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Livro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 19 x 12 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Livro 02 (Piso 2) — Livros — capa antracite",
+    "Decoração — Cozinha — Livro 02 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Moinho de pimenta (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Moinho de pimenta em madeira escura, 20 cm, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de pimenta (Piso 1) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 1) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 1) — Madeira maciça rústica (mesa)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Moinho de pimenta (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Moinho de pimenta em madeira escura, 20 cm, à frente do galheteiro, em diagonal com o sal (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Madeira maciça rústica (mesa)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Moinho de sal (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Moinho de sal em madeira clara, 20 cm, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de sal (Piso 1) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de sal (Piso 1) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de sal (Piso 1) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Moinho de sal (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Moinho de sal em madeira clara, 20 cm, à frente do galheteiro (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de sal (Piso 2) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de sal (Piso 2) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de sal (Piso 2) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Máquina de café (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Máquina de café expresso com moinho, em inox escovado, junto ao pilar (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Pintura branca",
     "Comando — plástico preto",
     "Aço inox escovado"
    ],
    "nos": [
-    "Decoração — Cozinha — Chaleira (Piso 2) — Comando — plástico preto",
-    "Decoração — Cozinha — Chaleira (Piso 2) — Aço inox escovado"
+    "Decoração — Cozinha — Máquina de café (Piso 2) — Pintura branca",
+    "Decoração — Cozinha — Máquina de café (Piso 2) — Comando — plástico preto",
+    "Decoração — Cozinha — Máquina de café (Piso 2) — Aço inox escovado"
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Jarra com flores (Piso 2)",
+   "nome": "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1)",
    "classe": "IfcFurniture",
-   "piso": "Piso 2",
-   "descricao": "Jarra branca pequena com flores, na bancada (não construtivo)",
+   "piso": "Piso 1",
+   "descricao": "Dois panos de cozinha de linho dobrados, um sobre o outro, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso branco",
-    "Planta — folhas",
-    "Flor — pétalas"
+    "Pano de cozinha — linho branco com risca",
+    "Pano de cozinha — linho cru"
    ],
    "nos": [
-    "Decoração — Cozinha — Jarra com flores (Piso 2) — Vaso branco",
-    "Decoração — Cozinha — Jarra com flores (Piso 2) — Planta — folhas",
-    "Decoração — Cozinha — Jarra com flores (Piso 2) — Flor — pétalas"
+    "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1) — Pano de cozinha — linho branco com risca",
+    "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1) — Pano de cozinha — linho cru"
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Suporte de copos de pé (Piso 2)",
+   "nome": "Decoração — Cozinha — Pote com utensílios de madeira (Piso 1)",
    "classe": "IfcFurniture",
-   "piso": "Piso 2",
-   "descricao": "Suporte de copos em inox fixo por baixo do módulo alto, com seis copos de vinho pendurados de boca para baixo (não construtivo)",
+   "piso": "Piso 1",
+   "descricao": "Pote afunilado em grés creme salpicado com colheres e espátulas de madeira, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
-    "Vidro"
+    "Carvalho",
+    "Cerâmica creme (pote de utensílios)"
    ],
    "nos": [
-    "Decoração — Cozinha — Suporte de copos de pé (Piso 2) — Aço inox escovado",
-    "Decoração — Cozinha — Suporte de copos de pé (Piso 2) — Vidro"
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 1) — Carvalho",
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 1) — Cerâmica creme (pote de utensílios)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Pote com utensílios de madeira (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Pote afunilado em grés creme salpicado com colheres e espátulas de madeira, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Cerâmica creme (pote de utensílios)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 2) — Carvalho",
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 2) — Cerâmica creme (pote de utensílios)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Suporte de copos (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Suporte de copos em arame cromado (barra de fixação e 4 laços em U) aparafusado por baixo do módulo alto (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox polido"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Suporte de copos (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Suporte de copos (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Suporte de copos em arame cromado (barra de fixação e 3 laços em U) aparafusado por baixo do módulo alto (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox polido"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Suporte de copos (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Taça branca (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Taça pequena em cerâmica branca, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Taça branca (Piso 1)"
    ]
   },
   {
    "nome": "Decoração — Cozinha — Torradeira (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Torradeira de duas ranhuras em inox, na bancada (não construtivo)",
+   "descricao": "Torradeira retro de duas ranhuras, creme e inox, junto à fachada, ao centro entre o pilar e o bordo do tampo (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
-    "Comando — plástico preto"
+    "Cerâmica creme (pote de utensílios)",
+    "Pintura branca"
    ],
    "nos": [
-    "Decoração — Cozinha — Torradeira (Piso 2) — Aço inox escovado",
-    "Decoração — Cozinha — Torradeira (Piso 2) — Comando — plástico preto"
+    "Decoração — Cozinha — Torradeira (Piso 2) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Cozinha — Torradeira (Piso 2) — Pintura branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Tábua de cortar (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Tábua de cortar retangular em madeira, sem pega, encostada ao backsplash, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Tábua de cortar (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Tábua de cortar (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Tábua de cortar retangular em madeira, sem pega, encostada ao backsplash, à esquerda da placa (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Tábua de cortar (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Banco da secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Banco Artek Stool 60 (Alvar Aalto), Ø 38 x 44 cm, bétula, arrumado debaixo da secretária (Diogo, 11-12; modelo feito a partir das medidas; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Bétula — envernizada (banco Artek Stool 60)"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Banco da secretária (Piso 1)"
    ]
   },
   {
@@ -159,6 +1027,141 @@
     "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — base estofada em bouclé creme",
     "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — soco recuado escuro",
     "Decoração — Quarto 1 — Cama de casal (Piso 1) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de secretária de braço em madeira com cúpula de metal azul, 41 cm (\"Desk lamp\", BlenderKit, Maxylophaune, royalty free; Diogo, 12-12, 13:51: nas secretárias pequenas, quartos 1 e 2 do piso 1 e ateliê; (15:31) a 150°, como estava, e o portátil rodado 20° para o centro do quarto, para a tampa não esconder a luz no tampo; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Vaso de pedra bege",
+    "Aço inox escovado",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — Livros — capa azul acinzentado",
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — Vaso de pedra bege",
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — Aço inox escovado",
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — Planta — tronco",
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro da secretária (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro de cabeceira 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de mesa com base de madeira torneada e abajur de linho, Ø 27 x 45 cm (\"Table Lamp Kendra\", BlenderKit, Patrik, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira dos quartos 1 e 2 do piso 1; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 01 (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 01 (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro de cabeceira 01 (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 01 (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro de cabeceira 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de mesa com base de madeira torneada e abajur de linho, Ø 27 x 45 cm (\"Table Lamp Kendra\", BlenderKit, Patrik, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira dos quartos 1 e 2 do piso 1; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 02 (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 02 (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Candeeiro de cabeceira 02 (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Candeeiro de cabeceira 02 (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Mesa de cabeceira 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 45 cm em aço escovado, à altura do tampo fixo do outro lado da cama, do lado do pilar (Diogo, 11-12 e 14-12; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço cromado"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Mesa de cabeceira 01 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Portátil (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Portátil MacBook Pro 16\" (35,6 x 24,8 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Portátil (Piso 1) — Vaso de pedra bege",
+    "Decoração — Quarto 1 — Portátil (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Quadro por cima da cama (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Quadro abstrato gestual (tinta espessa sobre tela crua), 126 x 100 cm, na parede por cima da cabeceira, centrado com a cama (\"Abstract Painting Gestural-Inspired\", BlenderKit, Maksymilian Zarychta, royalty free, a 0,862; Diogo, 12-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Cerâmica creme (pote de utensílios)"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Quadro por cima da cama (Piso 1) — Comando — plástico preto",
+    "Decoração — Quarto 1 — Quadro por cima da cama (Piso 1) — Aço inox escovado",
+    "Decoração — Quarto 1 — Quadro por cima da cama (Piso 1) — Cerâmica creme (pote de utensílios)"
    ]
   },
   {
@@ -181,6 +1184,47 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto 1 — Secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Secretária de carvalho 80 x 40 x 75 cm com laterais cheias, portátil e caneca, como a do ateliê do piso 2 (Diogo, 11-12; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Secretária (Piso 1) — Carvalho",
+    "Decoração — Quarto 1 — Secretária (Piso 1) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 1 — Tapete (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Tapete de lã creme 200 x 300 cm atravessado debaixo da cama: 1,55 m debaixo dela e 45 cm para lá dos pés, 70 cm de cada lado (Diogo, 11-12; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Quarto 1 — Tapete (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Banco da secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Banco Artek Stool 60 (Alvar Aalto), Ø 38 x 44 cm, bétula, arrumado debaixo da secretária (Diogo, 11-12; modelo feito a partir das medidas; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Bétula — envernizada (banco Artek Stool 60)"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Banco da secretária (Piso 1)"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto 2 — Cama de casal (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -195,6 +1239,143 @@
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — base estofada em bouclé creme",
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — soco recuado escuro",
     "Decoração — Quarto 2 — Cama de casal (Piso 1) — Cama — roupa de cama branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de secretária de braço em madeira com cúpula de metal azul, 41 cm (\"Desk lamp\", BlenderKit, Maxylophaune, royalty free; Diogo, 12-12, 13:51: nas secretárias pequenas, quartos 1 e 2 do piso 1 e ateliê; (15:31) a 150°, como estava, e o portátil rodado 20° para o centro do quarto, para a tampa não esconder a luz no tampo; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Vaso de pedra bege",
+    "Aço inox escovado",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — Livros — capa azul acinzentado",
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — Vaso de pedra bege",
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — Aço inox escovado",
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — Planta — tronco",
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro da secretária (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro de cabeceira 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de mesa com base de madeira torneada e abajur de linho, Ø 27 x 45 cm (\"Table Lamp Kendra\", BlenderKit, Patrik, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira dos quartos 1 e 2 do piso 1; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 01 (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 01 (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro de cabeceira 01 (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 01 (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro de cabeceira 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de mesa com base de madeira torneada e abajur de linho, Ø 27 x 45 cm (\"Table Lamp Kendra\", BlenderKit, Patrik, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira dos quartos 1 e 2 do piso 1; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 02 (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 02 (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Candeeiro de cabeceira 02 (Piso 1) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Candeeiro de cabeceira 02 (Piso 1) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Espelho de parede (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Espelho de parede em cápsula 45 x 150 cm (de 0,45 a 1,95 m), moldura fina em metal preto, na parede da fachada à direita da porta de sacada (render da decoradora, Quarto.piso1.vista2; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Quadro — preto",
+    "Espelho"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Espelho de parede (Piso 1) — Quadro — preto",
+    "Decoração — Quarto 2 — Espelho de parede (Piso 1) — Espelho"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Portátil (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Portátil MacBook Pro 14\" (31,3 x 22,1 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta; o de 16\" não cabe com o candeeiro nesta secretária de 65 cm (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Portátil (Piso 1) — Vaso de pedra bege",
+    "Decoração — Quarto 2 — Portátil (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Quadro por cima da cama (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Quadro abstrato gestual (pingos de tinta preta, vermelha, ocre e azul sobre tela crua), 126 x 100 cm, na empena por cima da cabeceira, centrado com a cama (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Quadro por cima da cama (Piso 1) — Comando — plástico preto",
+    "Decoração — Quarto 2 — Quadro por cima da cama (Piso 1) — Aço inox escovado",
+    "Decoração — Quarto 2 — Quadro por cima da cama (Piso 1) — Vaso de pedra bege"
    ]
   },
   {
@@ -217,6 +1398,47 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto 2 — Secretária (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Secretária de carvalho 65 x 40 x 75 cm com laterais cheias, portátil e caneca, como a do ateliê do piso 2 (Diogo, 11-12; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Secretária (Piso 1) — Carvalho",
+    "Decoração — Quarto 2 — Secretária (Piso 1) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto 2 — Tapete (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Tapete de lã creme 200 x 300 cm atravessado debaixo da cama: 1,55 m debaixo dela e 45 cm para lá dos pés, 70 cm de cada lado (Diogo, 11-12; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Quarto 2 — Tapete (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Banco do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Banco Artek Stool 60 (Alvar Aalto), Ø 38 x 44 cm, bétula, arrumado debaixo da secretária do ateliê (Diogo, 11-12; modelo feito a partir das medidas; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Bétula — envernizada (banco Artek Stool 60)"
+   ],
+   "nos": [
+    "Decoração — Quarto — Banco do ateliê (Piso 2)"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Cadeira da secretária (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
@@ -234,18 +1456,20 @@
    ]
   },
   {
-   "nome": "Decoração — Quarto — Cadeira do ateliê (Piso 2)",
+   "nome": "Decoração — Quarto — Cama de casal (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 2",
-   "descricao": "Cadeira de tubo cromado com assento e costas em tecido cinzento claro, de frente para a secretária (imagens de referência; não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Cama de casal tipo sommier 160 x 200, a mesma dos outros quartos: base e cabeceira de 1,10 m estofadas em bouclé creme, cabeceira na parede do corredor, centrada no nicho (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira do ateliê — tecido cinzento claro",
-    "Aço cromado"
+    "Cama — base estofada em bouclé creme",
+    "Cama — roupa de cama branca",
+    "Cama — soco recuado escuro"
    ],
    "nos": [
-    "Decoração — Quarto — Cadeira do ateliê (Piso 2) — Cadeira do ateliê — tecido cinzento claro",
-    "Decoração — Quarto — Cadeira do ateliê (Piso 2) — Aço cromado"
+    "Decoração — Quarto — Cama de casal (Piso 0) — Cama — base estofada em bouclé creme",
+    "Decoração — Quarto — Cama de casal (Piso 0) — Cama — roupa de cama branca",
+    "Decoração — Quarto — Cama de casal (Piso 0) — Cama — soco recuado escuro"
    ]
   },
   {
@@ -286,49 +1510,1172 @@
    "nome": "Decoração — Quarto — Candeeiro da secretária (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Candeeiro de secretária de cúpula branca, 44 cm de altura, com luz quente (não construtivo)",
+   "descricao": "Candeeiro de secretária de braço em madeira com cúpula de metal mostarda, 40 cm (\"Table lamp\", BlenderKit, Lerim, royalty free; Diogo, 12-12, 13:51: nas secretárias grandes, debaixo da escada e no sótão; modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso branco",
-    "Tira LED — difusor opalino"
+    "Aço inox escovado",
+    "Livros — capa terracota",
+    "Planta — folhas de oliveira"
    ],
    "nos": [
-    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Vaso branco",
-    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Tira LED — difusor opalino"
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Aço inox escovado",
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Livros — capa terracota",
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — Planta — folhas de oliveira"
    ]
   },
   {
-   "nome": "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3)",
+   "nome": "Decoração — Quarto — Candeeiro da secretária (Piso 3) — lâmpada",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Livros, jarra e planta nos nichos do móvel da cama (não construtivo)",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa terracota",
-    "Livros — capas claras",
-    "Livros — capa areia",
-    "Livros — capa antracite",
-    "Vaso branco",
-    "Planta — folhas",
-    "Livros — capa verde-sálvia",
-    "Livros — capa azul acinzentado"
+    "Tira LED — difusor opalino"
    ],
    "nos": [
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa terracota",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capas claras",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa areia",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa antracite",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Vaso branco",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Planta — folhas",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa verde-sálvia",
-    "Decoração — Quarto — Livros e planta do móvel da cama (Piso 3) — Livros — capa azul acinzentado"
+    "Decoração — Quarto — Candeeiro da secretária (Piso 3) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Candeeiro de secretária de braço em madeira com cúpula de metal azul, 41 cm (\"Desk lamp\", BlenderKit, Maxylophaune, royalty free; Diogo, 12-12, 13:51: nas secretárias pequenas, quartos 1 e 2 do piso 1 e ateliê; (15:31) a 150°, como estava, e o portátil rodado 20° para o centro do quarto, para a tampa não esconder a luz no tampo; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Vaso de pedra bege",
+    "Aço inox escovado",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — Livros — capa azul acinzentado",
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — Vaso de pedra bege",
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — Aço inox escovado",
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — Planta — tronco",
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro da secretária do ateliê (Piso 2) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Candeeiro cogumelo em metal lacado verde-musgo, Ø 22 x 32 cm, luz para baixo (\"Bell Portable Moss Table Lamp\", BlenderKit, Vicky Nguyen, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira do quarto do piso 2; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2) — Planta — tronco",
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Candeeiro cogumelo em metal lacado verde-musgo, Ø 22 x 32 cm, luz para baixo (\"Bell Portable Moss Table Lamp\", BlenderKit, Vicky Nguyen, royalty free; Diogo, 14-12, 16:05: par nas mesas de cabeceira do quarto do piso 2; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Vaso branco"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 2) — Planta — tronco",
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 2) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 2) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 2) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Cortinado (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cortinado em linho cru com pregas, da laje à plataforma, a separar a zona da cama da sala; semi-aberto, recolhido do lado da parede (render da decoradora, cena 02; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cortinado em linho cru"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cortinado (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante baixa (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Estante baixa metálica cinzenta 118 x 23 x 100 cm, na borda da plataforma, virada para a sala, à frente do cortinado (render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Estante metálica lacada a cinzento"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante baixa (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 01 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 02 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 04 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 04 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 05 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 05 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 06 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 06 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 06 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 07 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 07 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 08 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 08 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 09 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 09 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 09 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 10 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 10 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 11 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 11 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 12 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 12 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 13 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 14 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 14 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 14 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 15 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 15 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 15 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 16 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 16 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 17 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 17 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 18 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 19 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 20 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 20 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 21 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 21 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 21 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 22 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 22 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 23 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 24 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 24 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 25 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 26 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 26 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 27 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 27 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 28 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 28 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 29 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 29 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 29 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 30 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 31 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 31 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 32 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 32 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 32 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 33 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 33 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 34 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 34 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 35 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 35 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 36 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 37 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 37 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 38 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 38 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 39 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 39 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 40 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 40 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 40 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 41 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 41 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 41 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 42 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 42 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 42 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 43 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 43 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 44 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 44 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 45 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 45 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 45 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 46 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 46 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 46 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 47 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 47 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 47 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 48 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 48 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 49 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 49 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 50 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 50 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 50 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 51 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 51 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 51 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 52 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 52 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 53 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 53 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 54 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 54 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 54 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 55 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 55 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 56 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 57 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 57 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 58 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 58 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 58 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 59 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 59 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 60 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 60 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 60 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 61 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 61 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 62 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 62 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 62 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 63 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 63 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 63 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 64 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 64 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 64 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 65 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 65 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 66 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 66 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 67 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 68 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 69 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 69 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 69 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 70 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 70 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 71 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 17 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 71 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Estante — Livro 72 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 17 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Estante — Livro 72 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 72 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Mesa de cabeceira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de cabeceira em carvalho 45 x 48 x 45 cm, entre a cama e a parede do átrio (render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Quarto — Mesa de cabeceira (Piso 0)"
    ]
   },
   {
    "nome": "Decoração — Quarto — Mesa de cabeceira 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado, com candeeiro de cúpula cromada (imagens de referência; não construtivo)",
+   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado (imagens de referência; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Aço cromado"
@@ -341,7 +2688,7 @@
    "nome": "Decoração — Quarto — Mesa de cabeceira 02 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado, com candeeiro de cúpula cromada (imagens de referência; não construtivo)",
+   "descricao": "Mesa de cabeceira cilíndrica Ø 40 x 55 cm em aço escovado (imagens de referência; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Aço cromado"
@@ -351,87 +2698,950 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 01 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 01 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 02 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 02 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 02 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 03 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 20 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 03 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 03 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 04 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 04 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 04 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 05 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 05 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 05 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 06 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 21 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 06 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 07 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 07 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 07 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 08 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 25 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 08 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 09 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 09 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 10 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 10 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 11 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 11 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 11 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 12 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 12 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 13 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 13 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 13 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 14 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 17 x 26 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 14 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 14 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 15 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 15 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 15 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 16 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 25 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 16 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 16 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 17 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 20 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 17 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 17 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 18 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 18 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 19 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 19 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 19 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 20 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 20 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 20 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 21 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 21 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 21 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 22 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 22 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 23 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 23 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 24 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 24 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 24 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 25 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 25 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 26 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 26 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 26 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 27 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 27 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 27 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 28 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 28 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 29 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 29 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 30 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 20 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 30 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 30 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 31 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 31 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 31 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 32 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 32 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 32 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 33 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 33 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 33 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 34 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 20 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 34 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 34 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 35 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 35 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 35 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 36 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 36 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 37 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 37 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 37 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 38 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 38 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 39 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 39 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 39 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 40 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 40 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 40 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 41 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 18 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 41 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 41 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 42 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 22 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 42 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 43 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 25 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 43 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 44 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 23 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 44 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 44 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 45 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 20 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 45 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 45 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 46 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 46 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 46 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 47 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro em pé, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 47 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 48 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 17 x 26 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 48 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 48 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 49 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 49 (Piso 3) — Livros — capa antracite",
+    "Decoração — Quarto — Móvel da cama — Livro 49 (Piso 3) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Móvel da cama — Livro 50 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Móvel da cama — Livro 50 (Piso 3) — Livros — capas claras",
+    "Decoração — Quarto — Móvel da cama — Livro 50 (Piso 3) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Planta das prateleiras do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Planta pendente em vaso de barro, na prateleira de cima (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Planta — folhas",
+    "Vaso — terra",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Quarto — Planta das prateleiras do ateliê (Piso 2) — Livros — capa terracota",
+    "Decoração — Quarto — Planta das prateleiras do ateliê (Piso 2) — Planta — folhas",
+    "Decoração — Quarto — Planta das prateleiras do ateliê (Piso 2) — Vaso — terra",
+    "Decoração — Quarto — Planta das prateleiras do ateliê (Piso 2) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Planta do móvel da cama 1 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Planta pequena em vaso, num nicho do móvel da cama (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Quarto — Planta do móvel da cama 1 (Piso 3)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Planta do móvel da cama 2 (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Planta pequena em vaso, num nicho do móvel da cama (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Quarto — Planta do móvel da cama 2 (Piso 3) — Aço inox escovado",
+    "Decoração — Quarto — Planta do móvel da cama 2 (Piso 3) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Portátil (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Portátil MacBook Pro 16\" (35,6 x 24,8 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Portátil (Piso 0) — Vaso de pedra bege",
+    "Decoração — Quarto — Portátil (Piso 0) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Portátil (Piso 3)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 3",
+   "descricao": "Portátil MacBook Pro 16\" (35,6 x 24,8 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Portátil (Piso 3) — Vaso de pedra bege",
+    "Decoração — Quarto — Portátil (Piso 3) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Portátil do ateliê (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Portátil MacBook Pro 16\" (35,6 x 24,8 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Quarto — Portátil do ateliê (Piso 2) — Vaso de pedra bege",
+    "Decoração — Quarto — Portátil do ateliê (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Prateleiras do ateliê (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
    "descricao": "Duas prateleiras de parede em metal branco 45 x 22 cm por cima da secretária, com livros e uma planta pendente (imagens de referência; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Prateleiras — metal branco",
-    "Livros — capa areia",
-    "Livros — capas claras",
-    "Livros — capa azul acinzentado",
-    "Vaso branco",
-    "Planta — folhas"
+    "Prateleiras — metal branco"
    ],
    "nos": [
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Prateleiras — metal branco",
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capa areia",
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capas claras",
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Livros — capa azul acinzentado",
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Vaso branco",
-    "Decoração — Quarto — Prateleiras do ateliê (Piso 2) — Planta — folhas"
+    "Decoração — Quarto — Prateleiras do ateliê (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Prateleiras do ateliê — Livro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 01 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Prateleiras do ateliê — Livro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 02 (Piso 2) — Livros — capas claras",
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 02 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Prateleiras do ateliê — Livro 03 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 25 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 03 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Prateleiras do ateliê — Livro 04 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 04 (Piso 2) — Livros — capa antracite",
+    "Decoração — Quarto — Prateleiras do ateliê — Livro 04 (Piso 2) — Livros — capas claras"
    ]
   },
   {
    "nome": "Decoração — Quarto — Quadro (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Quadro 110 x 110 cm com moldura fina de carvalho, no oitão: composição abstrata (não construtivo)",
+   "descricao": "Quadro abstrato de linhas e manchas (inspirado em Strzemiński), 110 x 110 cm, moldura escura, no oitão (\"Abstract Painting Strzeminski-Inspired\", BlenderKit, Maksymilian Zarychta, royalty free, a 0,873; Diogo, 12-12; modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Carvalho",
-    "Quadro — papel creme",
-    "Quadro — preto",
-    "Tapete do quarto — branco",
-    "Quadro — terracota",
-    "Quadro — cinzento"
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Cerâmica creme (pote de utensílios)"
    ],
    "nos": [
-    "Decoração — Quarto — Quadro (Piso 3) — Carvalho",
-    "Decoração — Quarto — Quadro (Piso 3) — Quadro — papel creme",
-    "Decoração — Quarto — Quadro (Piso 3) — Quadro — preto",
-    "Decoração — Quarto — Quadro (Piso 3) — Tapete do quarto — branco",
-    "Decoração — Quarto — Quadro (Piso 3) — Quadro — terracota",
-    "Decoração — Quarto — Quadro (Piso 3) — Quadro — cinzento"
+    "Decoração — Quarto — Quadro (Piso 3) — Comando — plástico preto",
+    "Decoração — Quarto — Quadro (Piso 3) — Aço inox escovado",
+    "Decoração — Quarto — Quadro (Piso 3) — Cerâmica creme (pote de utensílios)"
    ]
   },
   {
    "nome": "Decoração — Quarto — Quadro 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Quadro 50 x 70 cm com moldura fina de carvalho: composição abstrata (não construtivo)",
+   "descricao": "Quadro vertical 66 x 99 cm com moldura fina de carvalho e passe-partout branco-marfim: arte suprematista recortada ao centro (\"Abstract Painting Suprematism-Inspired\", BlenderKit, Maksymilian Zarychta, royalty free; Diogo, 12-12; modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Carvalho",
-    "Quadro — papel creme",
-    "Quadro — terracota",
-    "Quadro — preto"
+    "Madeira maciça rústica (mesa)",
+    "Planta — folhas de oliveira",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Quadro 01 (Piso 2) — Carvalho",
-    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — papel creme",
-    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — terracota",
-    "Decoração — Quarto — Quadro 01 (Piso 2) — Quadro — preto"
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Madeira maciça rústica (mesa)",
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Planta — folhas de oliveira",
+    "Decoração — Quarto — Quadro 01 (Piso 2) — Livros — capas claras"
    ]
   },
   {
    "nome": "Decoração — Quarto — Quadro 02 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Quadro 50 x 70 cm com moldura fina de carvalho: composição abstrata (não construtivo)",
+   "descricao": "Quadro vertical 66 x 99 cm com moldura fina de carvalho e passe-partout branco-marfim: arte suprematista recortada ao centro (\"Abstract Painting Suprematism-Inspired\", BlenderKit, Maksymilian Zarychta, royalty free; Diogo, 12-12; modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Carvalho",
-    "Quadro — papel creme",
-    "Quadro — cinzento",
-    "Quadro — preto"
+    "Madeira maciça rústica (mesa)",
+    "Vaso de barro",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Quadro 02 (Piso 2) — Carvalho",
-    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — papel creme",
-    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — cinzento",
-    "Decoração — Quarto — Quadro 02 (Piso 2) — Quadro — preto"
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Madeira maciça rústica (mesa)",
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Vaso de barro",
+    "Decoração — Quarto — Quadro 02 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Roupa de cama (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Roupa de cama em algodão branco (lençol, capa do edredão e duas almofadas 68 x 44), duas almofadas areia 46 x 44 em tecido texturado e manta de malha cinzento-claro dobrada aos pés (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cama — capa de edredão em algodão branco",
+    "Cama — fronha de algodão branco",
+    "Cama — almofada em tecido texturado areia",
+    "Cama — manta de malha cinzento-claro"
+   ],
+   "nos": [
+    "Decoração — Quarto — Roupa de cama (Piso 0) — Cama — capa de edredão em algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 0) — Cama — fronha de algodão branco",
+    "Decoração — Quarto — Roupa de cama (Piso 0) — Cama — almofada em tecido texturado areia",
+    "Decoração — Quarto — Roupa de cama (Piso 0) — Cama — manta de malha cinzento-claro"
    ]
   },
   {
@@ -480,15 +3690,11 @@
    "especialidade": "Decoração",
    "materiais": [
     "Carvalho",
-    "Portátil — alumínio",
-    "Portátil — ecrã",
     "Vaso branco",
     "Cama — soco recuado escuro"
    ],
    "nos": [
     "Decoração — Quarto — Secretária (Piso 3) — Carvalho",
-    "Decoração — Quarto — Secretária (Piso 3) — Portátil — alumínio",
-    "Decoração — Quarto — Secretária (Piso 3) — Portátil — ecrã",
     "Decoração — Quarto — Secretária (Piso 3) — Vaso branco",
     "Decoração — Quarto — Secretária (Piso 3) — Cama — soco recuado escuro"
    ]
@@ -497,26 +3703,35 @@
    "nome": "Decoração — Quarto — Secretária do ateliê (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Secretária de carvalho 80 x 50 x 75 cm com laterais cheias, portátil e caneca (imagens de referência; não construtivo)",
+   "descricao": "Secretária de carvalho 80 x 40 x 75 cm com laterais cheias, portátil e caneca (imagens de referência; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Carvalho",
-    "Portátil — alumínio",
-    "Portátil — ecrã",
     "Vaso branco"
    ],
    "nos": [
     "Decoração — Quarto — Secretária do ateliê (Piso 2) — Carvalho",
-    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Portátil — alumínio",
-    "Decoração — Quarto — Secretária do ateliê (Piso 2) — Portátil — ecrã",
     "Decoração — Quarto — Secretária do ateliê (Piso 2) — Vaso branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Tapete (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Tapete areia de pelo curto com riscos em relevo, 205 x 248 cm, por baixo dos dois terços de baixo da cama, a sair 44 cm de cada lado e 77 cm aos pés (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete do quarto — areia com riscos em relevo"
+   ],
+   "nos": [
+    "Decoração — Quarto — Tapete (Piso 0)"
    ]
   },
   {
    "nome": "Decoração — Quarto — Tapete (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Tapete de algodão às riscas pretas e brancas, desfasadas a meio, 210 x 210 cm (imagens de referência; não construtivo)",
+   "descricao": "Tapete de algodão às riscas pretas e brancas, desfasadas a meio, 200 x 300 cm atravessado debaixo da cama: 70 cm de cada lado (Diogo, 11-12; imagens de referência; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete do quarto — branco",
@@ -541,6 +3756,44 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Televisão (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Televisão de 40\" (0,89 x 0,52 m) no nicho do móvel do quarto (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Televisão — moldura preta",
+    "Televisão — ecrã",
+    "Televisão — LED de standby (vermelho)"
+   ],
+   "nos": [
+    "Decoração — Quarto — Televisão (Piso 0) — Televisão — moldura preta",
+    "Decoração — Quarto — Televisão (Piso 0) — Televisão — ecrã",
+    "Decoração — Quarto — Televisão (Piso 0) — Televisão — LED de standby (vermelho)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Adereços do móvel da TV (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Em cima do móvel da TV: jarra de pedra alta com ramos secos, duas velas em copo acesas, livros deitados com uma taça branca e o comando (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vela — cera creme",
+    "Vela — pavio",
+    "Vela — chama",
+    "Vaso branco",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Sala — Adereços do móvel da TV (Piso 1) — Vela — cera creme",
+    "Decoração — Sala — Adereços do móvel da TV (Piso 1) — Vela — pavio",
+    "Decoração — Sala — Adereços do móvel da TV (Piso 1) — Vela — chama",
+    "Decoração — Sala — Adereços do móvel da TV (Piso 1) — Vaso branco",
+    "Decoração — Sala — Adereços do móvel da TV (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Almofadas e manta do sofá (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -560,6 +3813,83 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Banco de apoio (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de apoio torneada, lacada a azul elétrico, Ø 34 x 45 cm, ao lado do sofá, entre o sofá e a fachada do jardim (render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Banco de apoio — lacado azul elétrico"
+   ],
+   "nos": [
+    "Decoração — Sala — Banco de apoio (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Cadeirão (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cadeirão baixo com estrutura de madeira e assento e costas em corda creme entrançada, 62 x 79 x 70 cm, encostado ao canto, virado para a sala (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Candeeiro — abajur de linho",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Sala — Cadeirão (Piso 1) — Candeeiro — abajur de linho",
+    "Decoração — Sala — Cadeirão (Piso 1) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Candeeiro de secretária de braço em madeira com cúpula de metal mostarda, 40 cm (\"Table lamp\", BlenderKit, Lerim, royalty free; Diogo, 12-12, 13:51: nas secretárias grandes, debaixo da escada e no sótão; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Livros — capa terracota",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2) — Aço inox escovado",
+    "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2) — Livros — capa terracota",
+    "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Marca da lâmpada do candeeiro, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Decoração — Sala — Candeeiro da secretária debaixo da escada (Piso 2) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Candeeiro de leitura (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Candeeiro de pé em arco, preto, com abajur de tecido branco Ø 31 cm a ~1,35 m, por cima do cadeirão (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Candeeiro — abajur de linho",
+    "Vaso branco",
+    "Luz (difusor aceso)",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Sala — Candeeiro de leitura (Piso 1) — Candeeiro — abajur de linho",
+    "Decoração — Sala — Candeeiro de leitura (Piso 1) — Vaso branco",
+    "Decoração — Sala — Candeeiro de leitura (Piso 1) — Luz (difusor aceso)",
+    "Decoração — Sala — Candeeiro de leitura (Piso 1) — Comando — plástico preto"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Candeeiro de pé (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -575,6 +3905,49 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Jarra da mesa de apoio (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Jarra de cerâmica branca com ramos secos, em cima da mesa de apoio (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Sala — Jarra da mesa de apoio (Piso 1) — Aço inox escovado",
+    "Decoração — Sala — Jarra da mesa de apoio (Piso 1) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Livro da mesa de apoio (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado em cima da mesa de apoio (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Papel higiénico — branco"
+   ],
+   "nos": [
+    "Decoração — Sala — Livro da mesa de apoio (Piso 1) — Vaso de pedra bege",
+    "Decoração — Sala — Livro da mesa de apoio (Piso 1) — Papel higiénico — branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Mesa de apoio (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Mesa de apoio em madeira maciça, Ø 42,8 x 52 cm, ao lado do sofá, junto à janela (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Sala — Mesa de apoio (Piso 1)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Mesa de apoio (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -585,6 +3958,53 @@
    ],
    "nos": [
     "Decoração — Sala — Mesa de apoio (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Mesa de apoio — Livro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 14 x 12 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Mesa de apoio — Livro 01 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Mesa de apoio — Livro 01 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Móvel da TV baixo, lacado branco, 240 x 35 x 50 cm (comprimento e altura do do piso 1, 35 cm de profundidade), encostado ao painel, sobre pés finos (render da decoradora; modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Móvel da TV — lacado branco",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV (Piso 0) — Móvel da TV — lacado branco",
+    "Decoração — Sala — Móvel da TV (Piso 0) — Pés do sofá (metal escuro)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Móvel de chão em inox escovado 240 x 42 x 50 cm, com portas e as duas pontas arredondadas (como o do piso 2, que é em carvalho), centrado com a TV e o sofá (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Pés do sofá (metal escuro)",
+    "Aço inox escovado",
+    "Caixa de correio — interior preto mate"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV (Piso 1) — Pés do sofá (metal escuro)",
+    "Decoração — Sala — Móvel da TV (Piso 1) — Aço inox escovado",
+    "Decoração — Sala — Móvel da TV (Piso 1) — Caixa de correio — interior preto mate"
    ]
   },
   {
@@ -603,6 +4023,109 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 28 x 31 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 01 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Móvel da TV — Livro 01 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 01 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 01 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Móvel da TV — Livro 01 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 25 x 28 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 02 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Móvel da TV — Livro 02 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 21 x 15 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 02 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Móvel da TV — Livro 02 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 03 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 25 x 22 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 03 (Piso 1) — Livros — capas claras",
+    "Decoração — Sala — Móvel da TV — Livro 03 (Piso 1) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 04 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 24 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 04 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Móvel da TV — Livro 05 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 21 x 14 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Móvel da TV — Livro 05 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Móvel da TV — Livro 05 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Objetos da mesa de apoio (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -612,32 +4135,132 @@
     "Comando — plástico preto",
     "Vela — cera creme",
     "Vela — pavio",
-    "Vela — chama",
-    "Livros — capa antracite"
+    "Vela — chama"
    ],
    "nos": [
     "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Comando — plástico preto",
     "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — cera creme",
     "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — pavio",
-    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — chama",
-    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Livros — capa antracite"
+    "Decoração — Sala — Objetos da mesa de apoio (Piso 2) — Vela — chama"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Planta (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Planta tropical (1,58 m) num vaso de cimento, junto ao painel da TV, do lado do quarto (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Planta — folhas",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta (Piso 0) — Vaso — terra",
+    "Decoração — Sala — Planta (Piso 0) — Planta — folhas",
+    "Decoração — Sala — Planta (Piso 0) — Planta — tronco",
+    "Decoração — Sala — Planta (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Planta (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Planta tropical (1,58 m) num vaso de cimento, no canto da empena com a fachada do jardim, à esquerda da TV (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Planta — folhas",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta (Piso 1) — Vaso — terra",
+    "Decoração — Sala — Planta (Piso 1) — Planta — folhas",
+    "Decoração — Sala — Planta (Piso 1) — Planta — tronco",
+    "Decoração — Sala — Planta (Piso 1) — Planta — folhas de oliveira"
    ]
   },
   {
    "nome": "Decoração — Sala — Planta (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Planta grande (tipo estrelícia) num vaso de pedra Ø 40 cm, junto à empena, do lado direito do móvel da TV (o da mesa de jantar) (modelo de referência, não construtivo)",
+   "descricao": "Planta tropical (1,32 m) num vaso de cimento, junto à empena, do lado direito do móvel da TV (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso de pedra bege",
     "Vaso — terra",
+    "Planta — folhas",
+    "Planta — tronco",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta (Piso 2) — Vaso — terra",
+    "Decoração — Sala — Planta (Piso 2) — Planta — folhas",
+    "Decoração — Sala — Planta (Piso 2) — Planta — tronco",
+    "Decoração — Sala — Planta (Piso 2) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Planta da prateleira por cima da TV (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Planta pendente em vaso pequeno dourado (Diogo, 14-12, 19:20: \"usa o vaso pequeno nas prateleiras das salas\"), na ponta da prateleira do lado do jardim (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Vaso de pedra bege",
     "Planta — folhas"
    ],
    "nos": [
-    "Decoração — Sala — Planta (Piso 2) — Vaso de pedra bege",
-    "Decoração — Sala — Planta (Piso 2) — Vaso — terra",
-    "Decoração — Sala — Planta (Piso 2) — Planta — folhas"
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 2) — Vaso — terra",
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 2) — Vaso de pedra bege",
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 2) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Planta das prateleiras do canto (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Planta pendente em vaso pequeno dourado (Diogo, 14-12, 19:20), na ponta da prateleira de baixo, depois do cilindro branco (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Vaso de pedra bege",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta das prateleiras do canto (Piso 1) — Vaso — terra",
+    "Decoração — Sala — Planta das prateleiras do canto (Piso 1) — Vaso de pedra bege",
+    "Decoração — Sala — Planta das prateleiras do canto (Piso 1) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Portátil da secretária debaixo da escada (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Portátil MacBook Pro 16\" (35,6 x 24,8 cm) com o ecrã desligado (BlenderKit, Jayrenn Reeve, royalty free; limpo; ferramentas_modelos/prep_v165b.py), aberto, virado para quem se senta (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Sala — Portátil da secretária debaixo da escada (Piso 2) — Vaso de pedra bege",
+    "Decoração — Sala — Portátil da secretária debaixo da escada (Piso 2) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Prateleira metálica cinzenta 210 x 20 x 2 cm por cima da televisão (render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Estante metálica lacada a cinzento"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV (Piso 0)"
    ]
   },
   {
@@ -648,48 +4271,643 @@
    "especialidade": "Decoração",
    "materiais": [
     "Carvalho",
-    "Livros — capas claras",
-    "Livros — capa antracite",
-    "Livros — capa terracota",
-    "Livros — capa areia",
-    "Livros — capa verde-sálvia",
-    "Livros — capa azul acinzentado",
     "Vaso branco",
-    "Vaso de pedra bege",
-    "Planta — folhas"
+    "Vaso de pedra bege"
    ],
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Carvalho",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capas claras",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa antracite",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa terracota",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa areia",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa verde-sálvia",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Livros — capa azul acinzentado",
     "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso branco",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso de pedra bege",
-    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Planta — folhas"
+    "Decoração — Sala — Prateleira por cima da TV (Piso 2) — Vaso de pedra bege"
    ]
   },
   {
-   "nome": "Decoração — Sala — Quadro da parede 02 (Piso 2)",
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Quadro 70 x 100 cm com moldura fina de carvalho, centrado no pano de parede entre a porta do quarto e a sala, com o centro a 1,50 m: composição abstrata (não construtivo)",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 02 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 20 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 02 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 02 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 20 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 25 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 07 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 20 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 07 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 07 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 18 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 11 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 11 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 11 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 18 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 18 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 26 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 18 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 19 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 19 (Piso 2) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 19 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 20 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 27 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 20 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 21 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 27 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 21 (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 21 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 22 (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Livro deitado, 27 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 22 (Piso 2) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 22 (Piso 2) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Duas prateleiras flutuantes em carvalho 90 x 22 x 4 cm na empena, por cima do cadeirão, com livros e jarras de cerâmica (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Carvalho",
-    "Quadro — papel creme",
-    "Quadro — terracota",
-    "Quadro — cinzento",
-    "Quadro — preto"
+    "Vaso branco",
+    "Vaso de pedra bege"
    ],
    "nos": [
-    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Carvalho",
-    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — papel creme",
-    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — terracota",
-    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — cinzento",
-    "Decoração — Sala — Quadro da parede 02 (Piso 2) — Quadro — preto"
+    "Decoração — Sala — Prateleiras do canto (Piso 1) — Carvalho",
+    "Decoração — Sala — Prateleiras do canto (Piso 1) — Vaso branco",
+    "Decoração — Sala — Prateleiras do canto (Piso 1) — Vaso de pedra bege"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 01 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 01 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 02 (Piso 1) — Livros — capas claras",
+    "Decoração — Sala — Prateleiras do canto — Livro 02 (Piso 1) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 03 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 03 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 04 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 04 (Piso 1) — Livros — capas claras",
+    "Decoração — Sala — Prateleiras do canto — Livro 04 (Piso 1) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 05 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 05 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 05 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 06 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 06 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 06 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 07 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 07 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 08 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 08 (Piso 1) — Livros — capas claras",
+    "Decoração — Sala — Prateleiras do canto — Livro 08 (Piso 1) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 09 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 09 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 10 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 10 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 10 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 11 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 11 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 11 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 12 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 12 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 13 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 13 (Piso 1) — Livros — capas claras",
+    "Decoração — Sala — Prateleiras do canto — Livro 13 (Piso 1) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleiras do canto — Livro 14 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Livro deitado, 17 x 26 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleiras do canto — Livro 14 (Piso 1) — Livros — capa antracite",
+    "Decoração — Sala — Prateleiras do canto — Livro 14 (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Quadro (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Quadro abstrato gestual \"free form\" (tinta espessa: brancos, cinzento-azulado, amarelo, laranja, vermelho e preto), tela de 90 x 120 cm ao alto, centrado entre as portas dos quartos, centro a 1,45 m (Diogo, 11-12; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Vaso de pedra bege",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Quadro (Piso 1) — Aço inox escovado",
+    "Decoração — Sala — Quadro (Piso 1) — Vaso de pedra bege",
+    "Decoração — Sala — Quadro (Piso 1) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Quadro da parede 02, suprematista (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Quadro abstrato suprematista (blocos azul-marinho, vermelho e laranja sobre creme), 95 x 120 cm, moldura escura (\"Abstract Painting Suprematism-Inspired\", BlenderKit, Maksymilian Zarychta, royalty free, a 0,822; Diogo, 12-12; 13:51: só este, ao centro; modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Vaso de barro"
+   ],
+   "nos": [
+    "Decoração — Sala — Quadro da parede 02, suprematista (Piso 2) — Comando — plástico preto",
+    "Decoração — Sala — Quadro da parede 02, suprematista (Piso 2) — Aço inox escovado",
+    "Decoração — Sala — Quadro da parede 02, suprematista (Piso 2) — Vaso de barro"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Secretária debaixo da escada (Piso 2)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 2",
+   "descricao": "Secretária de 120 x 60 x 75 cm com tampo em madeira, debaixo da escada do sótão, encostada à parede da casa de banho (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Pintura branca",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Sala — Secretária debaixo da escada (Piso 2) — Aço inox escovado",
+    "Decoração — Sala — Secretária debaixo da escada (Piso 2) — Pintura branca",
+    "Decoração — Sala — Secretária debaixo da escada (Piso 2) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Sofá (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Sofá de 3 lugares 220 x 90 x 87 cm em tecido verde-água, com almofadas no mesmo tecido e uma manta crua (o modelo do sofá do piso 1, na cor do render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Sofá MdM — tecido verde-água",
+    "Almofada do sofá — bombazine cru",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Sala — Sofá (Piso 0) — Sofá MdM — tecido verde-água",
+    "Decoração — Sala — Sofá (Piso 0) — Almofada do sofá — bombazine cru",
+    "Decoração — Sala — Sofá (Piso 0) — Pés do sofá (metal escuro)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Sofá (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Sofá de 3 lugares liso 226 x 90 x 87 cm em bombazine verde como os assentos das cadeiras de jantar, com 5 almofadas em cores neutras e uma manta pequena no assento (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Sofá — tecido verde (como os assentos das cadeiras)",
+    "Almofada do sofá — tecido mate camelo",
+    "Almofada do sofá — linho carvão",
+    "Almofada do sofá — bombazine cru",
+    "Manta do sofá — malha cinzento-pedra",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Sala — Sofá (Piso 1) — Sofá — tecido verde (como os assentos das cadeiras)",
+    "Decoração — Sala — Sofá (Piso 1) — Almofada do sofá — tecido mate camelo",
+    "Decoração — Sala — Sofá (Piso 1) — Almofada do sofá — linho carvão",
+    "Decoração — Sala — Sofá (Piso 1) — Almofada do sofá — bombazine cru",
+    "Decoração — Sala — Sofá (Piso 1) — Manta do sofá — malha cinzento-pedra",
+    "Decoração — Sala — Sofá (Piso 1) — Pés do sofá (metal escuro)"
    ]
   },
   {
@@ -710,6 +4928,32 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Tapete (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Tapete creme de pelo curto (14 mm) com linhas onduladas em relevo, 200 x 300 cm (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Sala — Tapete (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Tapete (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Tapete creme de pelo curto (14 mm) com linhas onduladas em relevo, 200 x 300 cm (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tapete creme"
+   ],
+   "nos": [
+    "Decoração — Sala — Tapete (Piso 1)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Tapete (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -720,6 +4964,40 @@
    ],
    "nos": [
     "Decoração — Sala — Tapete (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Televisão (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Televisão de 85\" (1,89 x 1,06 m) fixa ao painel de carvalho, em frente ao sofá, com as dimensões e a altura da do piso 1 (Diogo, 14-12, 23:31; modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Televisão — moldura preta",
+    "Televisão — ecrã",
+    "Televisão — LED de standby (vermelho)"
+   ],
+   "nos": [
+    "Decoração — Sala — Televisão (Piso 0) — Televisão — moldura preta",
+    "Decoração — Sala — Televisão (Piso 0) — Televisão — ecrã",
+    "Decoração — Sala — Televisão (Piso 0) — Televisão — LED de standby (vermelho)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Televisão (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Televisão de 85\" (1,89 x 1,06 m) fixa à empena por cima do móvel, como a do piso 2 (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Televisão — moldura preta",
+    "Televisão — ecrã",
+    "Televisão — LED de standby (vermelho)"
+   ],
+   "nos": [
+    "Decoração — Sala — Televisão (Piso 1) — Televisão — moldura preta",
+    "Decoração — Sala — Televisão (Piso 1) — Televisão — ecrã",
+    "Decoração — Sala — Televisão (Piso 1) — Televisão — LED de standby (vermelho)"
    ]
   },
   {
@@ -748,35 +5026,65 @@
    "materiais": [
     "Vela — cera creme",
     "Vela — pavio",
-    "Vela — chama",
-    "Livros — capa areia",
-    "Livros — capas claras"
+    "Vela — chama"
    ],
    "nos": [
     "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — cera creme",
     "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — pavio",
-    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — chama",
-    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Livros — capa areia",
-    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Livros — capas claras"
+    "Decoração — Sala — Velas e livros do móvel da TV (Piso 2) — Vela — chama"
    ]
   },
   {
    "nome": "Decoração — Terraço — Árvore em vaso (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Vaso de barro com uma oliveira pequena no terraço da trapeira (não construtivo)",
+   "descricao": "Oliveira pequena (1,56 m) num vaso de pedra, no canto do terraço da trapeira (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso de barro",
     "Vaso — terra",
+    "Aço inox escovado",
     "Planta — tronco",
     "Planta — folhas de oliveira"
    ],
    "nos": [
-    "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso de barro",
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Vaso — terra",
+    "Decoração — Terraço — Árvore em vaso (Piso 3) — Aço inox escovado",
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — tronco",
     "Decoração — Terraço — Árvore em vaso (Piso 3) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido azul-claro",
+    "Cadeira de jantar — estrutura preta"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — tecido azul-claro",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — estrutura preta"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 01 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cadeira Cesca: estrutura em tubo cromado fechado por cima das costas, aros na madeira da mesa, assento e costas em palhinha clara; arrumada na mesa (modelo pronto do BlenderKit, alterado; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)",
+    "Palhinha (cadeira Cesca)",
+    "Aço inox escovado",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 1) — Madeira maciça rústica (mesa)",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 1) — Palhinha (cadeira Cesca)",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 1) — Aço inox escovado",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 1) — Pés do sofá (metal escuro)"
    ]
   },
   {
@@ -795,6 +5103,40 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Cadeira 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido azul-claro",
+    "Cadeira de jantar — estrutura preta"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — tecido azul-claro",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — estrutura preta"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 02 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cadeira Cesca: estrutura em tubo cromado fechado por cima das costas, aros na madeira da mesa, assento e costas em palhinha clara; arrumada na mesa (modelo pronto do BlenderKit, alterado; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)",
+    "Palhinha (cadeira Cesca)",
+    "Aço inox escovado",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 1) — Madeira maciça rústica (mesa)",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 1) — Palhinha (cadeira Cesca)",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 1) — Aço inox escovado",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 1) — Pés do sofá (metal escuro)"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Cadeira 02 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -810,6 +5152,40 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Cadeira 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido azul-claro",
+    "Cadeira de jantar — estrutura preta"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — tecido azul-claro",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — estrutura preta"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 03 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cadeira Cesca: estrutura em tubo cromado fechado por cima das costas, aros na madeira da mesa, assento e costas em palhinha clara; arrumada na mesa (modelo pronto do BlenderKit, alterado; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)",
+    "Palhinha (cadeira Cesca)",
+    "Aço inox escovado",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 1) — Madeira maciça rústica (mesa)",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 1) — Palhinha (cadeira Cesca)",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 1) — Aço inox escovado",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 1) — Pés do sofá (metal escuro)"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Cadeira 03 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -822,6 +5198,40 @@
    "nos": [
     "Decoração — Zona de refeições — Cadeira 03 (Piso 2) — Cadeira de jantar — tecido cinzento",
     "Decoração — Zona de refeições — Cadeira 03 (Piso 2) — Cadeira de jantar — estrutura azul"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cadeira de jantar — tecido azul-claro",
+    "Cadeira de jantar — estrutura preta"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — tecido azul-claro",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — estrutura preta"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Cadeira 04 (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Cadeira Cesca: estrutura em tubo cromado fechado por cima das costas, aros na madeira da mesa, assento e costas em palhinha clara; arrumada na mesa (modelo pronto do BlenderKit, alterado; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)",
+    "Palhinha (cadeira Cesca)",
+    "Aço inox escovado",
+    "Pés do sofá (metal escuro)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 1) — Madeira maciça rústica (mesa)",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 1) — Palhinha (cadeira Cesca)",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 1) — Aço inox escovado",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 1) — Pés do sofá (metal escuro)"
    ]
   },
   {
@@ -865,6 +5275,47 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Fruteira (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Fruteira com fruta, no meio da mesa (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Fruta da fruteira",
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Fruteira (Piso 1) — Fruta da fruteira",
+    "Decoração — Zona de refeições — Fruteira (Piso 1) — Aço inox escovado"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de jantar em madeira maciça 140 x 80 x 75 cm, com o topo encostado à fachada do jardim (a mesa do piso 1; render da decoradora; não construtiva)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Mesa de jantar em madeira maciça 140 x 80 x 75 cm: tampo de 6 cm, pernas quadradas de 8,5 cm e travessas (modelada à medida, como a do render da decoradora; não construtiva)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 1)"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -894,6 +5345,19 @@
     "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — azul acinzentado",
     "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — azul escuro",
     "Decoração — Zona de refeições — Tapete (Piso 2) — Tapete de jantar — areia"
+   ]
+  },
+  {
+   "nome": "Iluminação — Casa de banho — Aplique de parede (Piso 0) — lâmpada",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Marca da lâmpada do aplique, para a luz do render (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tira LED — difusor opalino"
+   ],
+   "nos": [
+    "Iluminação — Casa de banho — Aplique de parede (Piso 0) — lâmpada"
    ]
   }
  ]
