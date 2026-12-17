@@ -935,6 +935,36 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Jarra cilíndrica em cerâmica branca mate com ramos secos, entre o arco e a placa, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Ramos secos (jarra da cozinha)",
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 0) — Ramos secos (jarra da cozinha)",
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 0) — Cerâmica branca mate (decoração)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Jarra cilíndrica em cerâmica branca mate com ramos secos, entre o arco e a placa, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Ramos secos (jarra da cozinha)",
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Ramos secos (jarra da cozinha)",
+    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Cerâmica branca mate (decoração)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -1213,15 +1243,13 @@
    "nome": "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Livro deitado, 21 x 27 cm (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Livro deitado, 27 x 21 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0) — Livros — capa antracite",
-    "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0) — Livros — capas claras"
+    "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0)"
    ]
   },
   {
@@ -2572,10 +2600,12 @@
    "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 01 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 01 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 01 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2598,12 +2628,12 @@
    "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capa antracite",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 03 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2613,12 +2643,10 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 04 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 04 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 04 (Piso 0)"
    ]
   },
   {
@@ -2628,10 +2656,12 @@
    "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 05 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 05 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 05 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -2641,12 +2671,10 @@
    "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 06 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 06 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 06 (Piso 0)"
    ]
   },
   {
@@ -2656,10 +2684,12 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 07 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 07 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 07 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2682,12 +2712,10 @@
    "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 09 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 09 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 09 (Piso 0)"
    ]
   },
   {
@@ -2723,10 +2751,12 @@
    "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 12 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 12 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 12 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -2736,12 +2766,12 @@
    "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 13 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -2807,12 +2837,12 @@
    "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capa antracite",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 18 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2822,12 +2852,12 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 19 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -2837,10 +2867,12 @@
    "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 20 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 20 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 20 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2850,12 +2882,10 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 21 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 21 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 21 (Piso 0)"
    ]
   },
   {
@@ -2878,12 +2908,12 @@
    "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capa antracite",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 23 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2893,10 +2923,12 @@
    "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 24 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 24 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 24 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2906,12 +2938,12 @@
    "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 25 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -2934,10 +2966,12 @@
    "descricao": "Livro em pé, 20 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 27 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 27 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 27 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2947,10 +2981,12 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 28 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 28 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 28 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -2975,12 +3011,12 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 30 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3003,12 +3039,10 @@
    "descricao": "Livro em pé, 21 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 32 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 32 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 32 (Piso 0)"
    ]
   },
   {
@@ -3018,10 +3052,12 @@
    "descricao": "Livro em pé, 24 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 33 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 33 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 33 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3031,10 +3067,12 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 34 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 34 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 34 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3044,10 +3082,12 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 35 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 35 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 35 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3057,12 +3097,12 @@
    "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capa antracite",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 36 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -3085,10 +3125,12 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 38 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 38 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 38 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -3126,12 +3168,10 @@
    "descricao": "Livro em pé, 27 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 41 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 41 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 41 (Piso 0)"
    ]
   },
   {
@@ -3227,10 +3267,12 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 48 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 48 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 48 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3253,12 +3295,10 @@
    "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 50 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 50 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 50 (Piso 0)"
    ]
   },
   {
@@ -3283,10 +3323,12 @@
    "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 52 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 52 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 52 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3309,12 +3351,10 @@
    "descricao": "Livro em pé, 22 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 54 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 54 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 54 (Piso 0)"
    ]
   },
   {
@@ -3337,12 +3377,12 @@
    "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 56 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3365,12 +3405,10 @@
    "descricao": "Livro em pé, 26 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 58 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 58 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 58 (Piso 0)"
    ]
   },
   {
@@ -3408,10 +3446,12 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 61 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 61 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 61 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3421,12 +3461,10 @@
    "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 62 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 62 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 62 (Piso 0)"
    ]
   },
   {
@@ -3451,12 +3489,10 @@
    "descricao": "Livro em pé, 25 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 64 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 64 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 64 (Piso 0)"
    ]
   },
   {
@@ -3479,10 +3515,12 @@
    "descricao": "Livro em pé, 23 x 18 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 66 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 66 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 66 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -3492,12 +3530,12 @@
    "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capas claras",
-    "Livros — capa verde-sálvia"
+    "Livros — capa antracite",
+    "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capas claras",
-    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capa verde-sálvia"
+    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 67 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -3507,12 +3545,12 @@
    "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Livros — capa antracite",
-    "Livros — capas claras"
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capa antracite",
-    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capas claras"
+    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capas claras",
+    "Decoração — Quarto — Estante — Livro 68 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -3534,7 +3572,7 @@
    "nome": "Decoração — Quarto — Estante — Livro 70 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Livro deitado, 17 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Livros — capas claras"
@@ -3547,20 +3585,22 @@
    "nome": "Decoração — Quarto — Estante — Livro 71 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Livro deitado, 17 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa antracite",
     "Livros — capas claras"
    ],
    "nos": [
-    "Decoração — Quarto — Estante — Livro 71 (Piso 0)"
+    "Decoração — Quarto — Estante — Livro 71 (Piso 0) — Livros — capa antracite",
+    "Decoração — Quarto — Estante — Livro 71 (Piso 0) — Livros — capas claras"
    ]
   },
   {
    "nome": "Decoração — Quarto — Estante — Livro 72 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Livro deitado, 17 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Livro deitado, 19 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Livros — capas claras",
@@ -4833,6 +4873,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Jarra branca alta em cima dos livros deitados e jarra de pedra baixa, na prateleira por cima da TV (modelo de referência, não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso branco",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0) — Vaso branco",
+    "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0) — Vaso de pedra bege"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Livro da mesa de apoio (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -5117,6 +5172,23 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Planta da prateleira por cima da TV (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Planta pendente em vaso pequeno dourado, na ponta da prateleira do lado do jardim, como nas outras salas (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Vaso de pedra bege",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 0) — Vaso — terra",
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 0) — Vaso de pedra bege",
+    "Decoração — Sala — Planta da prateleira por cima da TV (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Planta da prateleira por cima da TV (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5196,6 +5268,19 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 18 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5208,6 +5293,19 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2) — Livros — capa antracite",
     "Decoração — Sala — Prateleira por cima da TV — Livro 01 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 02 (Piso 0)"
    ]
   },
   {
@@ -5226,6 +5324,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5238,6 +5351,21 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2) — Livros — capa antracite",
     "Decoração — Sala — Prateleira por cima da TV — Livro 03 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 0) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 04 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -5256,6 +5384,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 05 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5271,6 +5414,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 0) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5281,6 +5439,19 @@
    ],
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 06 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 07 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 26 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 07 (Piso 0)"
    ]
   },
   {
@@ -5299,6 +5470,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 18 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 0) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5311,6 +5497,21 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2) — Livros — capa antracite",
     "Decoração — Sala — Prateleira por cima da TV — Livro 08 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 24 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 09 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -5329,6 +5530,19 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 23 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5339,6 +5553,19 @@
    ],
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 10 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 11 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 11 (Piso 0)"
    ]
   },
   {
@@ -5357,6 +5584,19 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 22 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 12 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5372,6 +5612,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 19 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 0) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5382,6 +5637,21 @@
    ],
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 13 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 25 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 0) — Livros — capa antracite",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 14 (Piso 0) — Livros — capas claras"
    ]
   },
   {
@@ -5400,6 +5670,21 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro em pé, 21 x 16 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 0) — Livros — capa verde-sálvia"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5412,6 +5697,21 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2) — Livros — capa antracite",
     "Decoração — Sala — Prateleira por cima da TV — Livro 15 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 16 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {
@@ -5430,6 +5730,19 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -5442,6 +5755,21 @@
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2) — Livros — capa antracite",
     "Decoração — Sala — Prateleira por cima da TV — Livro 17 (Piso 2) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Prateleira por cima da TV — Livro 18 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 26 x 17 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa verde-sálvia"
+   ],
+   "nos": [
+    "Decoração — Sala — Prateleira por cima da TV — Livro 18 (Piso 0) — Livros — capas claras",
+    "Decoração — Sala — Prateleira por cima da TV — Livro 18 (Piso 0) — Livros — capa verde-sálvia"
    ]
   },
   {

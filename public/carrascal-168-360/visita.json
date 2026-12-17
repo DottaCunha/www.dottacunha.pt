@@ -30,20 +30,31 @@
      4.49,
      0.51
     ]
+   },
+   "exposicao": 2.0,
+   "chegadas": {
+    "p0_corredor": [
+     0.201,
+     1.261
+    ],
+    "p1_patamar": [
+     0.201,
+     1.261
+    ]
    }
   },
   {
    "id": "p0_corredor",
    "piso": 0,
    "nome": "Entrada e corredor",
-   "x": 2.65,
-   "y": 5.2,
+   "x": 3.7,
+   "y": 5.25,
    "altura": 1.5,
    "olhar": [
     5.3,
     7.0
    ],
-   "costura": 180,
+   "costura": 0,
    "liga": [
     "p0_entrada",
     "p0_is",
@@ -61,6 +72,21 @@
      1.64,
      5.79,
      0.51
+    ]
+   },
+   "exposicao": 2.1,
+   "chegadas": {
+    "p0_entrada": [
+     6.298,
+     6.75
+    ],
+    "p0_cozinha": [
+     6.654,
+     4.729
+    ],
+    "p0_quarto": [
+     6.298,
+     6.75
     ]
    }
   },
@@ -85,7 +111,8 @@
      5.79,
      0.51
     ]
-   }
+   },
+   "exposicao": 1.8
   },
   {
    "id": "p0_cozinha",
@@ -95,8 +122,8 @@
    "y": 7.0,
    "altura": 1.5,
    "olhar": [
-    2.124,
-    7.3
+    3.163,
+    9.989
    ],
    "costura": 180,
    "liga": [
@@ -109,6 +136,17 @@
      3.46,
      9.08,
      0.69
+    ]
+   },
+   "exposicao": 1.0,
+   "chegadas": {
+    "p0_sala": [
+     3.163,
+     9.989
+    ],
+    "p0_jardim_deck": [
+     6.022,
+     5.5
     ]
    }
   },
@@ -136,6 +174,17 @@
      9.08,
      0.69
     ]
+   },
+   "exposicao": 1.0,
+   "chegadas": {
+    "p0_corredor": [
+     8.126,
+     9.569
+    ],
+    "p0_cozinha": [
+     8.126,
+     3.931
+    ]
    }
   },
   {
@@ -154,14 +203,21 @@
    "liga": [
     "p0_sala",
     "p0_corredor"
-   ]
+   ],
+   "exposicao": 2.3,
+   "chegadas": {
+    "p0_corredor": [
+     6.85,
+     -0.1
+    ]
+   }
   },
   {
    "id": "p0_jardim_deck",
    "piso": 0,
    "nome": "Jardim, deck",
-   "x": 5.0,
-   "y": 9.85,
+   "x": 6.5,
+   "y": 10.0,
    "altura": 1.48,
    "chao": -0.02,
    "olhar": [
@@ -208,7 +264,13 @@
    ],
    "exposicao": -2.5,
    "exposicao_noite": 3.6,
-   "exterior": true
+   "exterior": true,
+   "chegadas": {
+    "p0_jardim_deck": [
+     2.405,
+     14.868
+    ]
+   }
   },
   {
    "id": "p1_patamar",
@@ -218,8 +280,8 @@
    "y": 3.95,
    "altura": 1.5,
    "olhar": [
-    1.55,
-    4.6
+    -0.571,
+    1.829
    ],
    "liga": [
     "p0_entrada",
@@ -232,6 +294,17 @@
      1.54,
      4.49,
      0.51
+    ]
+   },
+   "exposicao": 2.0,
+   "chegadas": {
+    "p0_entrada": [
+     -0.171,
+     1.493
+    ],
+    "p2_patamar": [
+     2.326,
+     1.052
     ]
    }
   },
@@ -256,7 +329,8 @@
      5.79,
      0.51
     ]
-   }
+   },
+   "exposicao": 1.8
   },
   {
    "id": "p1_entrada",
@@ -299,6 +373,25 @@
      4.64,
      0.51
     ]
+   },
+   "exposicao": 1.8,
+   "chegadas": {
+    "p1_is": [
+     5.369,
+     6.218
+    ],
+    "p1_cozinha": [
+     5.469,
+     5.976
+    ],
+    "p1_sala": [
+     5.369,
+     3.682
+    ],
+    "p1_quarto_1": [
+     4.948,
+     6.878
+    ]
    }
   },
   {
@@ -309,8 +402,8 @@
    "y": 7.0,
    "altura": 1.5,
    "olhar": [
-    2.124,
-    7.3
+    3.424,
+    10.0
    ],
    "costura": 180,
    "liga": [
@@ -323,6 +416,13 @@
      6.12,
      4.64,
      0.51
+    ]
+   },
+   "exposicao": 1.0,
+   "chegadas": {
+    "p1_sala": [
+     3.424,
+     10.0
     ]
    }
   },
@@ -355,6 +455,21 @@
      4.64,
      0.51
     ]
+   },
+   "exposicao": 1.0,
+   "chegadas": {
+    "p1_entrada": [
+     7.976,
+     9.519
+    ],
+    "p1_cozinha": [
+     8.218,
+     3.981
+    ],
+    "p1_quarto_1": [
+     7.976,
+     9.519
+    ]
    }
   },
   {
@@ -383,6 +498,13 @@
      3.22,
      4.64,
      0.51
+    ]
+   },
+   "exposicao": 2.3,
+   "chegadas": {
+    "p1_sala": [
+     4.05,
+     0.731
     ]
    }
   },
@@ -413,6 +535,13 @@
      4.64,
      0.51
     ]
+   },
+   "exposicao": 2.3,
+   "chegadas": {
+    "p1_sala": [
+     6.87,
+     0.731
+    ]
    }
   },
   {
@@ -423,8 +552,8 @@
    "y": 3.95,
    "altura": 1.5,
    "olhar": [
-    1.55,
-    4.6
+    -0.571,
+    1.829
    ],
    "liga": [
     "p1_patamar",
@@ -436,6 +565,13 @@
      1.54,
      4.49,
      0.51
+    ]
+   },
+   "exposicao": 2.0,
+   "chegadas": {
+    "p1_patamar": [
+     2.326,
+     1.052
     ]
    }
   },
@@ -460,7 +596,8 @@
      5.79,
      0.51
     ]
-   }
+   },
+   "exposicao": 1.8
   },
   {
    "id": "p2_porta_quarto",
@@ -498,6 +635,21 @@
      4.64,
      0.51
     ]
+   },
+   "exposicao": 1.4,
+   "chegadas": {
+    "p2_is": [
+     5.469,
+     5.976
+    ],
+    "p2_sala": [
+     3.171,
+     7.904
+    ],
+    "p2_escada": [
+     5.469,
+     5.976
+    ]
    }
   },
   {
@@ -520,6 +672,13 @@
      3.21,
      4.64,
      0.51
+    ]
+   },
+   "exposicao": 2.3,
+   "chegadas": {
+    "p2_sala": [
+     3.821,
+     0.496
     ]
    }
   },
@@ -552,6 +711,13 @@
      9.08,
      0.54
     ]
+   },
+   "exposicao": 2.3,
+   "chegadas": {
+    "p2_porta_quarto": [
+     7.926,
+     -0.519
+    ]
    }
   },
   {
@@ -569,7 +735,7 @@
     "p2_cozinha"
    ],
    "costura": 270,
-   "exposicao": -1.4,
+   "exposicao": -2.6,
    "exposicao_noite": 3.6,
    "exterior": true,
    "pinos": {
@@ -610,7 +776,8 @@
      4.64,
      0.51
     ]
-   }
+   },
+   "exposicao": 0.8
   },
   {
    "id": "p2_varanda_tardoz",
@@ -627,7 +794,7 @@
     "p2_sala"
    ],
    "costura": 90,
-   "exposicao": -0.9,
+   "exposicao": -3.0,
    "exposicao_noite": 3.6,
    "exterior": true,
    "pinos": {
@@ -665,6 +832,21 @@
      4.64,
      0.51
     ]
+   },
+   "exposicao": 0.8,
+   "chegadas": {
+    "p2_porta_quarto": [
+     5.208,
+     6.89
+    ],
+    "p2_sala": [
+     3.636,
+     5.571
+    ],
+    "p3_patamar": [
+     5.208,
+     6.89
+    ]
    }
   },
   {
@@ -690,7 +872,8 @@
      4.62,
      0.51
     ]
-   }
+   },
+   "exposicao": 1.0
   },
   {
    "id": "p3_is",
@@ -706,7 +889,14 @@
    "liga": [
     "p3_patamar"
    ],
-   "costura": 127
+   "costura": 127,
+   "exposicao": 1.0,
+   "chegadas": {
+    "p3_patamar": [
+     0.082,
+     7.319
+    ]
+   }
   },
   {
    "id": "p3_quarto",
@@ -735,7 +925,8 @@
      6.94,
      0.53
     ]
-   }
+   },
+   "exposicao": 0.8
   },
   {
    "id": "p3_terraco",
@@ -751,7 +942,7 @@
    "liga": [
     "p3_quarto"
    ],
-   "exposicao": 0.5,
+   "exposicao": -1.8,
    "costura": 249,
    "exposicao_noite": 3.8,
    "exterior": true,
@@ -798,20 +989,30 @@
   {
    "id": "base",
    "nome": "Blender",
-   "curto": "Blender",
-   "largura": 3840,
-   "niveis": {
-    "leve": 2048,
-    "alta": 5760
-   }
+   "curto": "Blender"
   },
   {
    "id": "ia_v6",
    "nome": "IA v6",
    "curto": "IA v6",
    "pontos": [
+    "p0_entrada",
     "p1_patamar",
-    "p2_patamar"
+    "p2_patamar",
+    "p2_porta_quarto",
+    "p2_quarto",
+    "p2_cozinha",
+    "p2_varanda_rua",
+    "p2_sala",
+    "p2_varanda_tardoz",
+    "p2_escada",
+    "p3_patamar",
+    "p3_is",
+    "p3_quarto",
+    "p3_terraco",
+    "p0_is",
+    "p1_is",
+    "p2_is"
    ],
    "largura": 3840,
    "niveis": {
@@ -820,8 +1021,8 @@
    }
   }
  ],
- "exposicao_noite": 1.4,
- "fundo_noite": 1.0,
+ "exposicao_noite": 3.4,
+ "fundo_noite": 0.25,
  "modos": [
   {
    "id": "dia",
@@ -834,5 +1035,12 @@
    "sufixo": "_noite"
   }
  ],
- "predefinido": "ia_v6"
+ "predefinido": "ia_v6",
+ "reflexo_vidro_interior": 0.33,
+ "reflexo_vidro_interior_noite": 0.6,
+ "ceu_noite": 0.25,
+ "nota_luz": "(11-12, estudo de iluminação) luzes na escala real (IFC/luminarias.json): exposição de noite de 1,4 para 3,4 (exteriores +2); a foto da vista e o céu da cidade descem para 0,25, para a rua ficar com o mesmo aspeto. De dia não muda.",
+ "nota_exposicao_dia": "(Diogo, 15-12, 19:40) sol de dia a 15 de julho às 11:00 (atualiza_render.py) e exposição de dia por ponto ('exposicao' em cada ponto): ~1,0 nas salas e cozinhas do tardoz (onde o sol entra), 2,3 nos quartos e na cozinha do lado da rua, 1,8 a 2,1 em corredores, patamares e casas de banho, 0,8 a 1,0 no sótão; exteriores entre -1,8 e -3,0. Calibrado em baixa resolução (out/cal). A 'exposicao' da visita (1,5) fica só como valor por omissão. (Diogo, 15-12, 03:24) de dia, exposição 1,5 em todos os pontos de interior (era 0,8); os de exterior mantêm a sua. (Diogo, 11-12) de dia, exposição 2,0 nos pontos do piso 1 (pouca luz natural); os outros ficam com a da visita (1,2)",
+ "balanco_brancos_noite": 4000,
+ "nota_chegadas": "(Diogo, 17-12) 'chegadas': para cada ponto de origem, o ponto [x, y] para onde se fica a olhar ao chegar por essa ligação (em vez da direção da viagem), quando a direção da viagem dava para uma parede; calculado com raios no modelo (logs/scripts/analisa_vistas_parede.py). Sem entrada, mantém-se a direção da viagem."
 }

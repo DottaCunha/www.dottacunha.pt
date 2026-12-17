@@ -764,7 +764,8 @@ select:hover,.bar button:hover{background:#35322d}
     <details id="opcoes" class="opc">
       <summary aria-label="Opções" title="Opções"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
       <div class="painel"><span class="rot">Imagens</span><div id="conj" class="seg" role="group" aria-label="Versão das imagens"></div>
-        <span class="rot">Qualidade <small id="qinfo"></small></span><div id="qual" class="seg" role="group" aria-label="Qualidade das imagens"></div></div>
+        <span class="rot">Qualidade <small id="qinfo"></small></span><div id="qual" class="seg" role="group" aria-label="Qualidade das imagens"></div>
+        <span class="rot">Projeção</span><div id="proj" class="seg" role="group" aria-label="Projeção"></div></div>
     </details>
   </div>
 </header>
@@ -783,8 +784,9 @@ select:hover,.bar button:hover{background:#35322d}
 <script type="module">
 const $ = s => document.querySelector(s);
 const report = m => { $('#status').textContent = m; $('#status').hidden = !m; };
-let Viewer, VirtualTourPlugin, GyroscopePlugin;
+let Viewer, VirtualTourPlugin, GyroscopePlugin, THREE;
 try {
+  THREE = await import('three');
   ({ Viewer } = await import('@photo-sphere-viewer/core'));
   ({ VirtualTourPlugin } = await import('@photo-sphere-viewer/virtual-tour-plugin'));
   // giroscópio: o botão só aparece onde o navegador dá acesso aos sensores (no artefacto do Claude estão bloqueados; no site funciona)
@@ -839,6 +841,8 @@ function start(V) {
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const azim = (p, x, y) => Math.atan2(x - p.x, y - p.y);            // a partir de +Y, a rodar para +X = yaw do visualizador
   const olhar = p => ({ yaw: p.olhar ? azim(p, p.olhar[0], p.olhar[1]) : 0, pitch: (p.inclina || 0) * Math.PI / 180 });   // 'inclina': graus acima do horizonte
+  // (Diogo, 17-12) ao chegar por uma ligação olha-se na direção da viagem, a não ser que o ponto tenha em 'chegadas' um alvo para essa origem (onde a direção da viagem dava para uma parede)
+  const chegar = (de, para) => { const q = P[para], c = q.chegadas && q.chegadas[de]; return c ? { yaw: azim(q, c[0], c[1]), pitch: 0 } : q.chegada === 'olhar' ? olhar(q) : { yaw: azim(P[de], q.x, q.y), pitch: 0 }; };
   // (Diogo, 04-12) o zoom mantém-se entre vistas: zU guarda o zoom de quem está a ver, antes de cada transição
   let zU = 36;
   const ZOOM = 36;                                                    // campo de visão de 75° (entre 30° e 100°)
@@ -866,12 +870,62 @@ function start(V) {
       // Por uma seta: roda para o destino e aproxima (dá a ideia de avançar) enquanto as imagens se fundem; depois o zoom volta ao normal.
       // Pelo percurso ou pelo menu: funde e roda até à vista de abertura do ponto. Com "reduzir movimento" no sistema, troca direta.
       transitionOptions: (to, from, link) => (zU = viewer.getZoomLevel(), manter) ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? undefined : olhar(P[to.id]), zoomTo: zU }
-        : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: P[to.id].chegada === 'olhar' ? olhar(P[to.id]) : { yaw: azim(P[from.id], P[to.id].x, P[to.id].y), pitch: 0 }, zoomTo: Math.min(90, zU + 28) }
+        : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: chegar(from.id, to.id), zoomTo: Math.min(90, zU + 28) }
         : { showLoader: false, effect: 'fade', rotation: true, speed: 1100, rotateTo: olhar(P[to.id]), zoomTo: zU },
     })],
   });
   const tour = viewer.getPlugin(VirtualTourPlugin);
   window.__psv = { viewer, tour };
+  // ---- (Diogo, 17-12, experiência) projeção Panini: com o campo largo, as bordas comprimem-se em vez de esticar e as verticais ficam direitas.
+  // A esfera é capturada num cubo e cada pixel do ecrã é lido pela fórmula Panini geral (d = 0 é a perspetiva normal, d = 1 é a Panini clássica).
+  // d sobe suavemente com o campo horizontal: 0 até 60°, 1 a partir de 100°. As setas e os cliques usam a mesma fórmula.
+  let proj = 'panini'; try { proj = localStorage.getItem('c168-projecao') || 'panini'; } catch (e) {}
+  const R = viewer.renderer, cam = () => R.camera;
+  const estado = () => { if (proj !== 'panini') return null; const c = cam(), W = viewer.state.size.width, H = viewer.state.size.height; if (!W || !H) return null;
+    const asp = W / H, h = Math.atan(Math.tan(THREE.MathUtils.degToRad(c.fov) / 2) * asp), d = Math.min(1, Math.max(0, (2 * h - Math.PI / 3) / (Math.PI * 2 / 9)));
+    if (d < 0.001) return null; const xm = (d + 1) / (d + Math.cos(h)) * Math.sin(h); return { d, h, xm, ym: xm / asp, W, H }; };
+  class Panini {
+    constructor(r) { this.r = r; const lado = Math.min(r.capabilities.maxCubemapSize || 2048, matchMedia('(pointer:fine)').matches ? 2048 : 1024);
+      this.rt = new THREE.WebGLCubeRenderTarget(lado, { colorSpace: THREE.SRGBColorSpace, generateMipmaps: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter });
+      this.cc = new THREE.CubeCamera(0.01, 1000, this.rt);
+      this.mat = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false,
+        uniforms: { cubo: { value: this.rt.texture }, rot: { value: new THREE.Matrix3() }, xm: { value: 1 }, ym: { value: 1 }, d: { value: 0 } },
+        vertexShader: 'varying vec2 v; void main(){ v = position.xy; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+        fragmentShader: `uniform samplerCube cubo; uniform mat3 rot; uniform float xm, ym, d; varying vec2 v;
+          void main(){ float X = v.x * xm, Y = v.y * ym; float k = X * X / ((d + 1.0) * (d + 1.0));
+            float ds = k * k * d * d - (k + 1.0) * (k * d * d - 1.0); float cl = (-k * d + sqrt(max(ds, 0.0))) / (k + 1.0);
+            float S = (d + 1.0) / (d + cl); float lon = atan(X, S * cl); float lat = atan(Y / S);
+            vec3 dir = rot * vec3(cos(lat) * sin(lon), sin(lat), -cos(lat) * cos(lon));
+            gl_FragColor = textureCube(cubo, dir);
+            #include <colorspace_fragment>
+          }` });
+      this.qs = new THREE.Scene(); this.qs.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.mat)); this.qc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1); }
+    setSize(w, h) { this.r.setSize(w, h); }
+    render(scene, camera) { const st = estado(); if (!st) { this.r.render(scene, camera); return; }
+      camera.updateMatrixWorld(); this.cc.position.setFromMatrixPosition(camera.matrixWorld); this.cc.update(this.r, scene);
+      const u = this.mat.uniforms; u.d.value = st.d; u.xm.value = st.xm; u.ym.value = st.ym; u.rot.value.setFromMatrix4(camera.matrixWorld);
+      this.r.setRenderTarget(null); this.r.render(this.qs, this.qc); }
+  }
+  try { R.setCustomRenderer(r => new Panini(r)); } catch (e) { console.warn('Panini: sem setCustomRenderer', e); proj = 'normal'; }
+  const dh = viewer.dataHelper, v2c0 = dh.vector3ToViewerCoords.bind(dh), c2v0 = dh.viewerCoordsToVector3.bind(dh);
+  dh.vector3ToViewerCoords = vec => { const st = estado(); if (!st) return v2c0(vec); const c = cam(); c.updateMatrixWorld();
+    const p = vec.clone().applyMatrix4(c.matrixWorldInverse), lon = Math.atan2(p.x, -p.z), lat = Math.atan2(p.y, Math.hypot(p.x, p.z));
+    if (Math.abs(lon) > Math.min(st.h * 1.15, Math.PI * 0.6)) return { x: -1e5, y: -1e5 };
+    const S = (st.d + 1) / (st.d + Math.cos(lon)), X = S * Math.sin(lon), Y = S * Math.tan(lat);
+    return { x: (X / st.xm + 1) / 2 * st.W, y: (1 - Y / st.ym) / 2 * st.H }; };
+  dh.viewerCoordsToVector3 = pt => { const st = estado(), base = c2v0(pt); if (!st) return base; const c = cam(); c.updateMatrixWorld();
+    const X = (pt.x / st.W * 2 - 1) * st.xm, Y = (1 - pt.y / st.H * 2) * st.ym, d = st.d, k = X * X / ((d + 1) * (d + 1));
+    const cl = (-k * d + Math.sqrt(Math.max(k * k * d * d - (k + 1) * (k * d * d - 1), 0))) / (k + 1), S = (d + 1) / (d + cl), lon = Math.atan2(X, S * cl), lat = Math.atan(Y / S);
+    const r = base ? base.length() : 10, v = new THREE.Vector3(Math.cos(lat) * Math.sin(lon), Math.sin(lat), -Math.cos(lat) * Math.cos(lon)).applyMatrix3(new THREE.Matrix3().setFromMatrix4(c.matrixWorld));
+    return v.multiplyScalar(r); };
+  // as setas da visita são desenhadas pelo plugin em perspetiva: depois de cada desenho, são repostas na posição Panini
+  const AR = tour.arrowsRenderer;
+  if (AR && AR.render) { const r0 = AR.render.bind(AR); AR.render = () => { r0(); if (!estado() || !AR.scene) return;
+    AR.scene.children.forEach(o => { const el = o.element; if (!el) return; o.updateMatrixWorld(); const p = dh.vector3ToViewerCoords(new THREE.Vector3().setFromMatrixPosition(o.matrixWorld));
+      if (p.x < -1e4) { el.style.display = 'none'; return; } el.style.display = ''; el.style.transform = `translate(-50%, -50%) translate(${p.x}px, ${p.y}px)`; }); }; }
+  for (const [k, nome] of [['panini', 'Panini'], ['normal', 'Normal']]) { const b = document.createElement('button'); b.type = 'button'; b.textContent = nome; b.setAttribute('aria-pressed', k === proj);
+    b.onclick = () => { proj = k; try { localStorage.setItem('c168-projecao', k); } catch (e) {} for (const x of $('#proj').children) x.setAttribute('aria-pressed', x === b); viewer.needsUpdate(); };
+    $('#proj').append(b); }
   const ui = id => { const cur = P[id], i = rota.indexOf(id);
     $('#ponto').value = id;   // (Diogo, 03-12) sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
     try { history.replaceState(null, '', '#' + id); } catch (e) {} };
@@ -908,7 +962,7 @@ function start(V) {
       const id = tour.getCurrentNode().id; if (ORDEM.indexOf(alvo(id)) < ORDEM.indexOf(nivelAtual)) { manter = { pos: viewer.getPosition(), zoom: viewer.getZoomLevel() }; tour.setNodes(nos(), id); } else melhora(id); };
     $('#qual').append(b); }
   $('#qual').parentElement.querySelectorAll('.rot')[1].hidden = $('#qual').hidden = QUAL.length < 3;
-  $('#opcoes').hidden = conjuntos.length < 2 && QUAL.length < 3;
+  $('#opcoes').hidden = false;   // (17-12) há sempre a opção de projeção
   addEventListener('pointerdown', e => { if (!$('#opcoes').contains(e.target)) $('#opcoes').open = false; });
   const ICO = { dia: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
     noite: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>' };
