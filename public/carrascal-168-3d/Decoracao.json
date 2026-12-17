@@ -398,7 +398,7 @@
    "nome": "Decoração — Casa de banho — Tapete (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, centrado com o lavatório e com a abertura da guarda do duche (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete de casa de banho — cinzento de pelo alto"
@@ -411,7 +411,7 @@
    "nome": "Decoração — Casa de banho — Tapete (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
-   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, centrado com o lavatório e com a abertura da guarda do duche (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete de casa de banho — cinzento de pelo alto"
@@ -424,7 +424,7 @@
    "nome": "Decoração — Casa de banho — Tapete (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
-   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 63 x 90 cm, centrado com o lavatório e com a abertura da guarda do duche (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete de casa de banho — cinzento de pelo alto"
@@ -437,7 +437,7 @@
    "nome": "Decoração — Casa de banho — Tapete (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
-   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 57 x 81 cm, em frente e centrado com o lavatório (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
+   "descricao": "Tapete de casa de banho cinzento, de pelo alto, 57 x 81 cm, centrado com o lavatório e com a abertura da guarda do duche (\"Grey bath mat\", BlenderKit, royalty free; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Tapete de casa de banho — cinzento de pelo alto"
@@ -525,10 +525,23 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Arco decorativo (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Objeto decorativo em arco, cerâmica branca canelada, à frente da tábua, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica branca mate (decoração)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Arco decorativo (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Arco decorativo (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
-   "descricao": "Objeto decorativo em arco, cerâmica branca canelada, na bancada (modelo pronto; não construtivo)",
+   "descricao": "Objeto decorativo em arco, cerâmica branca canelada, à frente da tábua, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Cerâmica branca mate (decoração)"
@@ -551,24 +564,37 @@
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1)",
+   "nome": "Decoração — Cozinha — Chaleira (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 1",
-   "descricao": "Cafeteira de êmbolo (prensa francesa) em vidro e inox, na bancada (modelo pronto; não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Chaleira elétrica gooseneck preta com pega de nogueira, na base, no canto da bancada, com o bico para a parede e a pega virada para fora (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cerâmica creme (pote de utensílios)",
-    "Aço inox polido",
-    "Pés do sofá (metal escuro)",
-    "Vidro",
-    "Café (cafeteira)"
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Carvalho"
    ],
    "nos": [
-    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Cerâmica creme (pote de utensílios)",
-    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Aço inox polido",
-    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Pés do sofá (metal escuro)",
-    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Vidro",
-    "Decoração — Cozinha — Cafeteira de êmbolo (Piso 1) — Café (cafeteira)"
+    "Decoração — Cozinha — Chaleira (Piso 0) — Comando — plástico preto",
+    "Decoração — Cozinha — Chaleira (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Chaleira (Piso 0) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Chaleira (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Chaleira elétrica gooseneck preta com pega de nogueira, na base, no canto da bancada, com o bico para a parede e a pega virada para fora (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Comando — plástico preto",
+    "Aço inox escovado",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Chaleira (Piso 1) — Comando — plástico preto",
+    "Decoração — Cozinha — Chaleira (Piso 1) — Aço inox escovado",
+    "Decoração — Cozinha — Chaleira (Piso 1) — Carvalho"
    ]
   },
   {
@@ -586,6 +612,19 @@
     "Decoração — Cozinha — Chaleira (Piso 2) — Comando — plástico preto",
     "Decoração — Cozinha — Chaleira (Piso 2) — Aço inox escovado",
     "Decoração — Cozinha — Chaleira (Piso 2) — Carvalho"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 01 (Piso 0)"
    ]
   },
   {
@@ -615,6 +654,19 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Copo de vinho 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 02 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Copo de vinho 02 (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -638,6 +690,19 @@
    ],
    "nos": [
     "Decoração — Cozinha — Copo de vinho 02 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 03 (Piso 0)"
    ]
   },
   {
@@ -667,6 +732,19 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Copo de vinho 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 04 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Copo de vinho 04 (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -690,6 +768,19 @@
    ],
    "nos": [
     "Decoração — Cozinha — Copo de vinho 04 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 05 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 05 (Piso 0)"
    ]
   },
   {
@@ -719,6 +810,19 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Copo de vinho 06 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 06 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Copo de vinho 06 (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -745,6 +849,19 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Copo de vinho 07 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 07 (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Copo de vinho 07 (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -755,6 +872,19 @@
    ],
    "nos": [
     "Decoração — Cozinha — Copo de vinho 07 (Piso 1)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Copo de vinho 08 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de vinho fino (25 cm), pendurado de boca para baixo no suporte de copos (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vidro"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Copo de vinho 08 (Piso 0)"
    ]
   },
   {
@@ -784,18 +914,24 @@
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 1)",
+   "nome": "Decoração — Cozinha — Frascos de conserva (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 1",
-   "descricao": "Jarra cilíndrica em cerâmica branca mate com ramos secos, na bancada (modelo pronto; não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Três frascos de vidro com tampa de madeira (compota, azeitonas, grão), na prateleira do meio, do lado da cozinha (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Ramos secos (jarra da cozinha)",
-    "Cerâmica branca mate (decoração)"
+    "Vidro",
+    "Fruta da fruteira",
+    "Madeira maciça rústica (mesa)",
+    "Planta — folhas",
+    "Cerâmica creme (pote de utensílios)"
    ],
    "nos": [
-    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Ramos secos (jarra da cozinha)",
-    "Decoração — Cozinha — Jarra branca com ramos (Piso 1) — Cerâmica branca mate (decoração)"
+    "Decoração — Cozinha — Frascos de conserva (Piso 0) — Vidro",
+    "Decoração — Cozinha — Frascos de conserva (Piso 0) — Fruta da fruteira",
+    "Decoração — Cozinha — Frascos de conserva (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Cozinha — Frascos de conserva (Piso 0) — Planta — folhas",
+    "Decoração — Cozinha — Frascos de conserva (Piso 0) — Cerâmica creme (pote de utensílios)"
    ]
   },
   {
@@ -842,6 +978,23 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Moinho de pimenta (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Moinho de pimenta em madeira escura, 20 cm, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Madeira maciça rústica (mesa)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Moinho de pimenta (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -873,6 +1026,23 @@
     "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Aço inox escovado",
     "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Comando — plástico preto",
     "Decoração — Cozinha — Moinho de pimenta (Piso 2) — Madeira maciça rústica (mesa)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Moinho de sal (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Moinho de sal em madeira clara, 20 cm, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Comando — plástico preto",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Moinho de sal (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de sal (Piso 0) — Comando — plástico preto",
+    "Decoração — Cozinha — Moinho de sal (Piso 0) — Carvalho"
    ]
   },
   {
@@ -910,6 +1080,40 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Máquina de café (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Máquina de café expresso com moinho, em inox escovado, a seguir à chaleira (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Pintura branca",
+    "Comando — plástico preto",
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Máquina de café (Piso 0) — Pintura branca",
+    "Decoração — Cozinha — Máquina de café (Piso 0) — Comando — plástico preto",
+    "Decoração — Cozinha — Máquina de café (Piso 0) — Aço inox escovado"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Máquina de café (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Máquina de café expresso com moinho, em inox escovado, a seguir à chaleira (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Pintura branca",
+    "Comando — plástico preto",
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Máquina de café (Piso 1) — Pintura branca",
+    "Decoração — Cozinha — Máquina de café (Piso 1) — Comando — plástico preto",
+    "Decoração — Cozinha — Máquina de café (Piso 1) — Aço inox escovado"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Máquina de café (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -927,18 +1131,37 @@
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1)",
+   "nome": "Decoração — Cozinha — Planta das prateleiras (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 1",
-   "descricao": "Dois panos de cozinha de linho dobrados, um sobre o outro, na bancada (modelo pronto; não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Planta pendente em vaso de barro, na prateleira de cima, do lado do lava-loiça (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Pano de cozinha — linho branco com risca",
-    "Pano de cozinha — linho cru"
+    "Livros — capa terracota",
+    "Planta — folhas",
+    "Vaso — terra",
+    "Planta — tronco"
    ],
    "nos": [
-    "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1) — Pano de cozinha — linho branco com risca",
-    "Decoração — Cozinha — Panos de cozinha dobrados (Piso 1) — Pano de cozinha — linho cru"
+    "Decoração — Cozinha — Planta das prateleiras (Piso 0) — Livros — capa terracota",
+    "Decoração — Cozinha — Planta das prateleiras (Piso 0) — Planta — folhas",
+    "Decoração — Cozinha — Planta das prateleiras (Piso 0) — Vaso — terra",
+    "Decoração — Cozinha — Planta das prateleiras (Piso 0) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Pote com utensílios de madeira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Pote afunilado em grés creme salpicado com colheres e espátulas de madeira, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Cerâmica creme (pote de utensílios)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 0) — Carvalho",
+    "Decoração — Cozinha — Pote com utensílios de madeira (Piso 0) — Cerâmica creme (pote de utensílios)"
    ]
   },
   {
@@ -972,6 +1195,79 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Prateleiras — Livro 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 29 x 23 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Prateleiras — Livro 01 (Piso 0) — Livros — capa antracite",
+    "Decoração — Cozinha — Prateleiras — Livro 01 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 21 x 27 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa antracite",
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0) — Livros — capa antracite",
+    "Decoração — Cozinha — Prateleiras — Livro 02 (Piso 0) — Livros — capas claras"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Prateleiras — Livro 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 25 x 20 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Prateleiras — Livro 03 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Prateleiras — Livro 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro deitado, 23 x 19 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capas claras",
+    "Livros — capa areia",
+    "Livros — capa terracota"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Prateleiras — Livro 04 (Piso 0) — Livros — capas claras",
+    "Decoração — Cozinha — Prateleiras — Livro 04 (Piso 0) — Livros — capa areia",
+    "Decoração — Cozinha — Prateleiras — Livro 04 (Piso 0) — Livros — capa terracota"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Suporte de copos (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Suporte de copos em arame cromado (barra de fixação e 4 laços em U) aparafusado por baixo do módulo alto (não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox polido"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Suporte de copos (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Suporte de copos (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -998,16 +1294,33 @@
    ]
   },
   {
-   "nome": "Decoração — Cozinha — Taça branca (Piso 1)",
+   "nome": "Decoração — Cozinha — Torradeira (Piso 0)",
    "classe": "IfcFurniture",
-   "piso": "Piso 1",
-   "descricao": "Taça pequena em cerâmica branca, na bancada (modelo pronto; não construtivo)",
+   "piso": "Piso 0",
+   "descricao": "Torradeira retro de duas ranhuras, creme e inox, de topo para o backsplash, encostada à coluna do frigorífico, com a alavanca para fora (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cerâmica branca mate (decoração)"
+    "Cerâmica creme (pote de utensílios)",
+    "Pintura branca"
    ],
    "nos": [
-    "Decoração — Cozinha — Taça branca (Piso 1)"
+    "Decoração — Cozinha — Torradeira (Piso 0) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Cozinha — Torradeira (Piso 0) — Pintura branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Torradeira (Piso 1)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 1",
+   "descricao": "Torradeira retro de duas ranhuras, creme e inox, de topo para o backsplash, encostada à coluna do frigorífico, com a alavanca para fora (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Cerâmica creme (pote de utensílios)",
+    "Pintura branca"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Torradeira (Piso 1) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Cozinha — Torradeira (Piso 1) — Pintura branca"
    ]
   },
   {
@@ -1023,6 +1336,19 @@
    "nos": [
     "Decoração — Cozinha — Torradeira (Piso 2) — Cerâmica creme (pote de utensílios)",
     "Decoração — Cozinha — Torradeira (Piso 2) — Pintura branca"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Tábua de cortar (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Tábua de cortar retangular em madeira, sem pega, encostada ao backsplash, na bancada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Tábua de cortar (Piso 0)"
    ]
   },
   {
@@ -1049,6 +1375,541 @@
    ],
    "nos": [
     "Decoração — Cozinha — Tábua de cortar (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Cozinha — Tábua redonda das prateleiras (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Tábua de madeira com pega, encostada ao fundo da prateleira de baixo, do lado do lava-loiça (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Pintura branca"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Tábua redonda das prateleiras (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Arrumo (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Arrumo de jardim em resina, 124 x 72 x 109 cm, com duas portas (modelo pronto do BlenderKit, reduzido à escala 0,88; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Aço inox escovado"
+   ],
+   "nos": [
+    "Decoração — Jardim — Arrumo (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Arrumo (Piso 0) — Aço inox escovado"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Cadeirão 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeirão de jardim Umomoku em teca com almofadas, 80 x 92 x 84 cm, na relva (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Candeeiro — abajur de linho",
+    "Comando — plástico preto",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Cadeirão 01 (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Cadeirão 01 (Piso 0) — Candeeiro — abajur de linho",
+    "Decoração — Jardim — Cadeirão 01 (Piso 0) — Comando — plástico preto",
+    "Decoração — Jardim — Cadeirão 01 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Cadeirão 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeirão de jardim Umomoku em teca com almofadas, 80 x 92 x 84 cm, na relva (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Candeeiro — abajur de linho",
+    "Comando — plástico preto",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Cadeirão 02 (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Cadeirão 02 (Piso 0) — Candeeiro — abajur de linho",
+    "Decoração — Jardim — Cadeirão 02 (Piso 0) — Comando — plástico preto",
+    "Decoração — Jardim — Cadeirão 02 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Cadeirão 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeirão de jardim Umomoku em teca com almofadas, 80 x 92 x 84 cm, na relva (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Candeeiro — abajur de linho",
+    "Comando — plástico preto",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Cadeirão 03 (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Cadeirão 03 (Piso 0) — Candeeiro — abajur de linho",
+    "Decoração — Jardim — Cadeirão 03 (Piso 0) — Comando — plástico preto",
+    "Decoração — Jardim — Cadeirão 03 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Grelha kamado (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Grelha kamado verde em cerâmica com base de rodas e duas tábuas laterais, 156 x 103 x 148 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado",
+    "Vaso branco",
+    "Vaso de barro",
+    "Comando — plástico preto",
+    "Cerâmica creme (pote de utensílios)",
+    "Livros — capa terracota",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Aço inox escovado",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Vaso branco",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Vaso de barro",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Comando — plástico preto",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Cerâmica creme (pote de utensílios)",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Horta na parede (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Horta de parede: suporte metálico com 3 floreiras de teca com ervas aromáticas (modelo feito para o projeto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Comando — plástico preto",
+    "Planta — folhas",
+    "Madeira maciça rústica (mesa)",
+    "Planta — folhas de oliveira",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Jardim — Horta na parede (Piso 0) — Planta — tronco",
+    "Decoração — Jardim — Horta na parede (Piso 0) — Comando — plástico preto",
+    "Decoração — Jardim — Horta na parede (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Horta na parede (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Jardim — Horta na parede (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Horta na parede (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Limoeiro (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Limoeiro num vaso de barro grande (62 x 52 cm), na relva, no canto do fundo à direita (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Livros — capa azul acinzentado",
+    "Vaso branco",
+    "Vaso — terra"
+   ],
+   "nos": [
+    "Decoração — Jardim — Limoeiro (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Limoeiro (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Jardim — Limoeiro (Piso 0) — Vaso branco",
+    "Decoração — Jardim — Limoeiro (Piso 0) — Vaso — terra"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Mangueira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mangueira de jardim verde enrolada no suporte de parede, 47 x 26 x 56 cm (modelo pronto do BlenderKit, CC0; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Jardim — Mangueira (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Mesa de apoio (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de apoio Umomoku em teca, 54 x 54 x 30 cm, entre os três cadeirões (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Comando — plástico preto"
+   ],
+   "nos": [
+    "Decoração — Jardim — Mesa de apoio (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Mesa de apoio (Piso 0) — Comando — plástico preto"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Mesa de refeições com cadeirões (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Conjunto de refeições de exterior Mallorca: mesa redonda de 152 cm e quatro cadeirões, 207 x 207 x 85 cm (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Livros — capa azul acinzentado",
+    "Candeeiro — abajur de linho"
+   ],
+   "nos": [
+    "Decoração — Jardim — Mesa de refeições com cadeirões (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Mesa de refeições com cadeirões (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Jardim — Mesa de refeições com cadeirões (Piso 0) — Candeeiro — abajur de linho"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Oliveira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Oliveira velha num vaso de barro grande (62 x 52 cm), em cima do deck, no lado direito (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — tronco",
+    "Vaso — terra",
+    "Planta — folhas de oliveira",
+    "Livros — capa terracota"
+   ],
+   "nos": [
+    "Decoração — Jardim — Oliveira (Piso 0) — Planta — tronco",
+    "Decoração — Jardim — Oliveira (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Oliveira (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Oliveira (Piso 0) — Livros — capa terracota"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Trepadeiras do canto (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Trepadeiras (Schisandra) com caules lenhosos em 4 floreiras de cimento (1,60 m), no canto esquerdo do jardim (modelo feito a partir do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso de pedra bege",
+    "Vaso — terra",
+    "Planta — folhas",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Jardim — Trepadeiras do canto (Piso 0) — Vaso de pedra bege",
+    "Decoração — Jardim — Trepadeiras do canto (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Trepadeiras do canto (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Trepadeiras do canto (Piso 0) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Hosta num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 01 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 01 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 01 (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Azálea numa floreira de terracota (79 x 30 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas de oliveira",
+    "Vaso — terra",
+    "Madeira maciça rústica (mesa)",
+    "Planta — tronco",
+    "Planta — folhas",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Planta — tronco",
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 02 (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 03 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Feto num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 03 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 03 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 03 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 04 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Sardinheiras brancas numa floreira de terracota (42 x 20 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Planta — folhas",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 04 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 04 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 04 (Piso 0) — Vaso de pedra bege"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 05 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Rododendro numa floreira de terracota (79 x 30 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas de oliveira",
+    "Vaso — terra",
+    "Madeira maciça rústica (mesa)",
+    "Planta — folhas",
+    "Vaso de barro",
+    "Livros — capa terracota",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Vaso de barro",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 05 (Piso 0) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 06 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Feto num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 06 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 06 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 06 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 07 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Hosta num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 07 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 07 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 07 (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 08 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Feto num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 08 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 08 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 08 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 09 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Hosta num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 09 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 09 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 09 (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 10 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Rododendro numa floreira de terracota (79 x 30 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas de oliveira",
+    "Vaso — terra",
+    "Madeira maciça rústica (mesa)",
+    "Planta — folhas",
+    "Vaso de barro",
+    "Livros — capa terracota",
+    "Planta — tronco"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Vaso de barro",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 10 (Piso 0) — Planta — tronco"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 11 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Feto num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 11 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 11 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 11 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 12 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Sardinheiras brancas numa floreira de terracota (42 x 20 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Planta — folhas",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 12 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 12 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 12 (Piso 0) — Vaso de pedra bege"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 13 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Hosta num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 13 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 13 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 13 (Piso 0) — Planta — folhas"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 14 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Azálea numa floreira de terracota (79 x 30 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Planta — folhas de oliveira",
+    "Vaso — terra",
+    "Madeira maciça rústica (mesa)",
+    "Planta — tronco",
+    "Planta — folhas",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Planta — tronco",
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 14 (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 15 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Feto num vaso de barro (28 x 24 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa terracota",
+    "Vaso — terra",
+    "Planta — folhas de oliveira"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 15 (Piso 0) — Livros — capa terracota",
+    "Decoração — Jardim — Vaso 15 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 15 (Piso 0) — Planta — folhas de oliveira"
+   ]
+  },
+  {
+   "nome": "Decoração — Jardim — Vaso 16 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Sardinheiras brancas numa floreira de terracota (42 x 20 cm), pousado na floreira (modelo pronto do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Vaso — terra",
+    "Planta — folhas",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Jardim — Vaso 16 (Piso 0) — Vaso — terra",
+    "Decoração — Jardim — Vaso 16 (Piso 0) — Planta — folhas",
+    "Decoração — Jardim — Vaso 16 (Piso 0) — Vaso de pedra bege"
    ]
   },
   {
@@ -4031,14 +4892,16 @@
    "nome": "Decoração — Sala — Móvel da TV (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Móvel da TV baixo, lacado branco, 240 x 35 x 50 cm (comprimento e altura do do piso 1, 35 cm de profundidade), encostado ao painel, sobre pés finos (render da decoradora; modelo de referência, não construtivo)",
+   "descricao": "Móvel TV Paoline (Sklum) em aço inox escovado e vidro canelado, 180 x 40 x 55 cm, duas portas de correr, seis pernas tubulares de 16 cm, encostado ao painel e centrado com a TV (lista da decoradora; modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Móvel da TV — lacado branco",
+    "Aço inox escovado",
+    "Vidro canelado translúcido (móvel da TV)",
     "Pés do sofá (metal escuro)"
    ],
    "nos": [
-    "Decoração — Sala — Móvel da TV (Piso 0) — Móvel da TV — lacado branco",
+    "Decoração — Sala — Móvel da TV (Piso 0) — Aço inox escovado",
+    "Decoração — Sala — Móvel da TV (Piso 0) — Vidro canelado translúcido (móvel da TV)",
     "Decoração — Sala — Móvel da TV (Piso 0) — Pés do sofá (metal escuro)"
    ]
   },
@@ -4200,19 +5063,19 @@
    "nome": "Decoração — Sala — Planta (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Planta tropical (1,58 m) num vaso de cimento, junto ao painel da TV, do lado do quarto (modelo pronto; não construtivo)",
+   "descricao": "Figueira-lira (2,25 m) num vaso branco sobre suporte de madeira, junto ao painel da TV, do lado do quarto (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Vaso — terra",
-    "Planta — folhas",
-    "Planta — tronco",
-    "Planta — folhas de oliveira"
+    "Vaso de pedra bege",
+    "Aço inox escovado",
+    "Planta — folhas"
    ],
    "nos": [
     "Decoração — Sala — Planta (Piso 0) — Vaso — terra",
-    "Decoração — Sala — Planta (Piso 0) — Planta — folhas",
-    "Decoração — Sala — Planta (Piso 0) — Planta — tronco",
-    "Decoração — Sala — Planta (Piso 0) — Planta — folhas de oliveira"
+    "Decoração — Sala — Planta (Piso 0) — Vaso de pedra bege",
+    "Decoração — Sala — Planta (Piso 0) — Aço inox escovado",
+    "Decoração — Sala — Planta (Piso 0) — Planta — folhas"
    ]
   },
   {
@@ -5022,7 +5885,7 @@
    "nome": "Decoração — Sala — Televisão (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Televisão de 85\" (1,89 x 1,06 m) fixa ao painel de carvalho, em frente ao sofá, com as dimensões e a altura da do piso 1 (Diogo, 14-12, 23:31; modelo de referência, não construtivo)",
+   "descricao": "Televisão de 75\" (1,66 x 0,96 m) fixa ao painel de carvalho, em frente ao sofá, centrada com o sofá, o móvel e o tapete (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
     "Televisão — moldura preta",
@@ -5109,15 +5972,15 @@
    "nome": "Decoração — Zona de refeições — Cadeira 01 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — tecido azul-claro",
-    "Cadeira de jantar — estrutura preta"
+    "Cadeira de jantar — estrutura preta",
+    "Cadeira de jantar — tecido azul-claro"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — tecido azul-claro",
-    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — estrutura preta"
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — estrutura preta",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — tecido azul-claro"
    ]
   },
   {
@@ -5158,15 +6021,15 @@
    "nome": "Decoração — Zona de refeições — Cadeira 02 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — tecido azul-claro",
-    "Cadeira de jantar — estrutura preta"
+    "Cadeira de jantar — estrutura preta",
+    "Cadeira de jantar — tecido azul-claro"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — tecido azul-claro",
-    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — estrutura preta"
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — estrutura preta",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — tecido azul-claro"
    ]
   },
   {
@@ -5207,15 +6070,15 @@
    "nome": "Decoração — Zona de refeições — Cadeira 03 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — tecido azul-claro",
-    "Cadeira de jantar — estrutura preta"
+    "Cadeira de jantar — estrutura preta",
+    "Cadeira de jantar — tecido azul-claro"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — tecido azul-claro",
-    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — estrutura preta"
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — estrutura preta",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — tecido azul-claro"
    ]
   },
   {
@@ -5256,15 +6119,15 @@
    "nome": "Decoração — Zona de refeições — Cadeira 04 (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Cadeira estofada de costas em rolo, 53 x 55 x 73 cm, em tecido azul-claro com estrutura preta (o modelo das cadeiras do piso 2, nas cores do render da decoradora; não construtivo)",
+   "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — tecido azul-claro",
-    "Cadeira de jantar — estrutura preta"
+    "Cadeira de jantar — estrutura preta",
+    "Cadeira de jantar — tecido azul-claro"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — tecido azul-claro",
-    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — estrutura preta"
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — estrutura preta",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — tecido azul-claro"
    ]
   },
   {
@@ -5327,31 +6190,56 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Fruteira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Taça baixa de madeira com fruta variada (maçãs, laranja, peras, uvas), no meio da mesa (montada com modelos do BlenderKit; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Madeira maciça rústica (mesa)",
+    "Fruta da fruteira",
+    "Ramos secos (jarra da cozinha)",
+    "Uvas escuras"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Fruteira (Piso 0) — Madeira maciça rústica (mesa)",
+    "Decoração — Zona de refeições — Fruteira (Piso 0) — Fruta da fruteira",
+    "Decoração — Zona de refeições — Fruteira (Piso 0) — Ramos secos (jarra da cozinha)",
+    "Decoração — Zona de refeições — Fruteira (Piso 0) — Uvas escuras"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Fruteira (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
-   "descricao": "Fruteira com fruta, no meio da mesa (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Taça baixa de madeira com fruta variada (maçãs, laranja, peras, uvas), no meio da mesa (montada com modelos do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Madeira maciça rústica (mesa)",
     "Fruta da fruteira",
-    "Aço inox escovado"
+    "Ramos secos (jarra da cozinha)",
+    "Uvas escuras"
    ],
    "nos": [
+    "Decoração — Zona de refeições — Fruteira (Piso 1) — Madeira maciça rústica (mesa)",
     "Decoração — Zona de refeições — Fruteira (Piso 1) — Fruta da fruteira",
-    "Decoração — Zona de refeições — Fruteira (Piso 1) — Aço inox escovado"
+    "Decoração — Zona de refeições — Fruteira (Piso 1) — Ramos secos (jarra da cozinha)",
+    "Decoração — Zona de refeições — Fruteira (Piso 1) — Uvas escuras"
    ]
   },
   {
    "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Mesa de jantar em madeira maciça 140 x 80 x 75 cm, com o topo encostado à fachada do jardim (a mesa do piso 1; render da decoradora; não construtiva)",
+   "descricao": "Mesa de jantar em carvalho 140 x 82 x 75 cm (o modelo de 122 alongado a meio, sem esticar as pernas), de pernas redondas inclinadas, com o topo encostado à fachada do jardim (modelo pronto do BlenderKit; render da decoradora; não construtiva)",
    "especialidade": "Decoração",
    "materiais": [
-    "Madeira maciça rústica (mesa)"
+    "Vaso de barro",
+    "Comando — plástico preto"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Mesa de jantar (Piso 0)"
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Vaso de barro",
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Comando — plástico preto"
    ]
   },
   {

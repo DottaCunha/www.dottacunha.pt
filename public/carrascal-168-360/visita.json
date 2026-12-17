@@ -186,7 +186,7 @@
      0.69
     ]
    },
-   "exposicao": -1.5,
+   "exposicao": -2.5,
    "exposicao_noite": 3.6,
    "exterior": true
   },
@@ -194,19 +194,19 @@
    "id": "p0_jardim_fundo",
    "piso": 0,
    "nome": "Jardim, fundo",
-   "x": 4.225,
-   "y": 13.9,
+   "x": 5.124,
+   "y": 13.6,
    "altura": 1.43,
    "chao": -0.07,
    "olhar": [
-    4.225,
+    5.124,
     9.0
    ],
    "costura": 0,
    "liga": [
     "p0_jardim_deck"
    ],
-   "exposicao": -1.5,
+   "exposicao": -2.5,
    "exposicao_noite": 3.6,
    "exterior": true
   },
