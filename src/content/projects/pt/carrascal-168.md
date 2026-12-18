@@ -12,8 +12,7 @@ area: 250
 totalUnits: 3
 description: "Um edifício construído de raiz na Calçada do Carrascal, com três apartamentos: um por piso, todos com espaço exterior. Jardim privativo no rés-do-chão, varandas nos pisos superiores."
 seoDescription: "Três apartamentos novos no Beato, Lisboa: um T1 com jardim, um T2 e um T2 duplex com vista de rio. Construção de raiz, conclusão no final de 2027."
-image: /images/uploads/carrascal-168/fachada.jpg
-brochure: /downloads/carrascal-168-brochura.pdf
+image: /images/uploads/carrascal-01.jpg
 visible: true
 featured: true
 order: 2
@@ -26,22 +25,16 @@ sections:
     items:
       - label: "Pavimentos"
         body: "Microcimento"
-        image: /images/uploads/carrascal-168/material-pavimentos.jpg
       - label: "Tectos"
         body: "Betão à vista"
-        image: /images/uploads/carrascal-168/material-tectos.jpg
       - label: "Caixilharias"
         body: "Alumínio branco"
-        image: /images/uploads/carrascal-168/material-caixilharias.jpg
       - label: "Cozinha"
         body: "Bancada RMC Lioz, detalhes em inox"
-        image: /images/uploads/carrascal-168/material-cozinha.jpg
       - label: "Casas de banho"
         body: "Pavimento em microcimento"
-        image: /images/uploads/carrascal-168/material-casas-de-banho.jpg
       - label: "Roupeiros"
         body: "Acabamento em carvalho"
-        image: /images/uploads/carrascal-168/material-roupeiros.jpg
     listHeading: Conforto
     list:
       - "Cozinha equipada"
@@ -202,13 +195,6 @@ units:
       - "Jardim privativo com deck"
       - "Sala aberta para o jardim"
       - "Um quarto em open space"
-    finishes:
-      - label: "Cozinha"
-        body: "Frentes em madeira branca"
-        image: /images/uploads/carrascal-168/acabamento-a-cozinha.jpg
-      - label: "Casa de banho"
-        body: "Paredes em tom areia"
-        image: /images/uploads/carrascal-168/acabamento-a-casa-de-banho.jpg
     plans:
       - image: /images/uploads/carrascal-168/planta-a.png
         rooms:
@@ -236,24 +222,6 @@ units:
             area: 39.74
             x: 76.68
             y: 54.09
-    photos:
-      - /images/uploads/carrascal-168/a-01.jpg
-      - /images/uploads/carrascal-168/a-02.jpg
-      - /images/uploads/carrascal-168/a-03.jpg
-      - /images/uploads/carrascal-168/a-04.jpg
-      - /images/uploads/carrascal-168/a-05.jpg
-      - /images/uploads/carrascal-168/jardim-01.jpg
-      - /images/uploads/carrascal-168/jardim-02.jpg
-      - /images/uploads/carrascal-168/tardoz.jpg
-    photoCaptions:
-      - "Sala e cozinha"
-      - "Sala e quarto"
-      - "Sala"
-      - "Quarto"
-      - "Casa de banho"
-      - "Jardim e deck"
-      - "Jardim e deck"
-      - "Fachada do lado do jardim"
   - id: b
     letter: B
     area: 74.23
@@ -270,13 +238,6 @@ units:
     features:
       - "Duas varandas"
       - "Luz natural dos dois lados da casa"
-    finishes:
-      - label: "Cozinha"
-        body: "Frentes brancas e inox"
-        image: /images/uploads/carrascal-168/acabamento-b-cozinha.jpg
-      - label: "Casa de banho"
-        body: "Paredes claras, painel em carvalho"
-        image: /images/uploads/carrascal-168/acabamento-b-casa-de-banho.jpg
     plans:
       - image: /images/uploads/carrascal-168/planta-b.png
         rooms:
@@ -312,30 +273,6 @@ units:
             area: 5.36
             x: 81.76
             y: 41.49
-    photos:
-      - /images/uploads/carrascal-168/b-01.jpg
-      - /images/uploads/carrascal-168/b-02.jpg
-      - /images/uploads/carrascal-168/b-03.jpg
-      - /images/uploads/carrascal-168/b-04.jpg
-      - /images/uploads/carrascal-168/b-05.jpg
-      - /images/uploads/carrascal-168/b-06.jpg
-      - /images/uploads/carrascal-168/b-07.jpg
-      - /images/uploads/carrascal-168/b-08.jpg
-      - /images/uploads/carrascal-168/b-09.jpg
-      - /images/uploads/carrascal-168/b-10.jpg
-      - /images/uploads/carrascal-168/b-11.jpg
-    photoCaptions:
-      - "Sala e cozinha"
-      - "Sala e cozinha"
-      - "Sala"
-      - "Sala"
-      - "Cozinha e refeições"
-      - "Cozinha"
-      - "Sala e refeições"
-      - "Quarto"
-      - "Quarto"
-      - "Quarto"
-      - "Casa de banho"
   - id: c
     letter: C
     area: 96.48
@@ -353,13 +290,6 @@ units:
       - "Vista de rio"
       - "Três varandas"
       - "Suite no piso superior"
-    finishes:
-      - label: "Cozinha"
-        body: "Frentes em carvalho"
-        image: /images/uploads/carrascal-168/acabamento-c-cozinha.jpg
-      - label: "Casas de banho"
-        body: "Azulejo branco, painel em carvalho"
-        image: /images/uploads/carrascal-168/c-09.jpg
     plans:
       - label: "Piso 2"
         image: /images/uploads/carrascal-168/planta-c-piso-2.png
@@ -415,24 +345,4 @@ units:
             area: 1.8
             x: 64.06
             y: 76.64
-    photos:
-      - /images/uploads/carrascal-168/c-01.jpg
-      - /images/uploads/carrascal-168/c-02.jpg
-      - /images/uploads/carrascal-168/c-03.jpg
-      - /images/uploads/carrascal-168/c-04.jpg
-      - /images/uploads/carrascal-168/c-05.jpg
-      - /images/uploads/carrascal-168/c-06.jpg
-      - /images/uploads/carrascal-168/c-07.jpg
-      - /images/uploads/carrascal-168/c-08.jpg
-      - /images/uploads/carrascal-168/c-09.jpg
-    photoCaptions:
-      - "Sala"
-      - "Sala e cozinha"
-      - "Refeições e cozinha"
-      - "Cozinha"
-      - "Quarto, piso 3"
-      - "Quarto, piso 3"
-      - "Quarto, piso 3"
-      - "Quarto, piso 3"
-      - "Casa de banho, piso 3"
 ---

@@ -12,8 +12,7 @@ area: 250
 totalUnits: 3
 description: "A new-build on Calçada do Carrascal with three apartments: one per floor, each with outdoor space. A private garden on the ground floor, balconies on the upper floors."
 seoDescription: "Three new apartments in Beato, Lisbon: a 1-bedroom with a garden, a 2-bedroom and a 2-bedroom duplex with a river view. Completion in late 2027."
-image: /images/uploads/carrascal-168/fachada.jpg
-brochure: /downloads/carrascal-168-brochura.pdf
+image: /images/uploads/carrascal-01.jpg
 visible: true
 featured: true
 order: 2
@@ -26,22 +25,16 @@ sections:
     items:
       - label: "Flooring"
         body: "Microcement"
-        image: /images/uploads/carrascal-168/material-pavimentos.jpg
       - label: "Ceilings"
         body: "Exposed concrete"
-        image: /images/uploads/carrascal-168/material-tectos.jpg
       - label: "Window frames"
         body: "White aluminium"
-        image: /images/uploads/carrascal-168/material-caixilharias.jpg
       - label: "Kitchen"
         body: "RMC Lioz worktop, stainless steel details"
-        image: /images/uploads/carrascal-168/material-cozinha.jpg
       - label: "Bathrooms"
         body: "Microcement floor"
-        image: /images/uploads/carrascal-168/material-casas-de-banho.jpg
       - label: "Wardrobes"
         body: "Oak finish"
-        image: /images/uploads/carrascal-168/material-roupeiros.jpg
     listHeading: Comfort
     list:
       - "Fitted kitchen"
@@ -202,13 +195,6 @@ units:
       - "Private garden with deck"
       - "Living room opening onto the garden"
       - "Open-plan bedroom"
-    finishes:
-      - label: "Kitchen"
-        body: "White wood fronts"
-        image: /images/uploads/carrascal-168/acabamento-a-cozinha.jpg
-      - label: "Bathroom"
-        body: "Sand-coloured walls"
-        image: /images/uploads/carrascal-168/acabamento-a-casa-de-banho.jpg
     plans:
       - image: /images/uploads/carrascal-168/planta-a.png
         rooms:
@@ -236,24 +222,6 @@ units:
             area: 39.74
             x: 76.68
             y: 54.09
-    photos:
-      - /images/uploads/carrascal-168/a-01.jpg
-      - /images/uploads/carrascal-168/a-02.jpg
-      - /images/uploads/carrascal-168/a-03.jpg
-      - /images/uploads/carrascal-168/a-04.jpg
-      - /images/uploads/carrascal-168/a-05.jpg
-      - /images/uploads/carrascal-168/jardim-01.jpg
-      - /images/uploads/carrascal-168/jardim-02.jpg
-      - /images/uploads/carrascal-168/tardoz.jpg
-    photoCaptions:
-      - "Living room and kitchen"
-      - "Living room and bedroom"
-      - "Living room"
-      - "Bedroom"
-      - "Bathroom"
-      - "Garden and deck"
-      - "Garden and deck"
-      - "Garden-side façade"
   - id: b
     letter: B
     area: 74.23
@@ -270,13 +238,6 @@ units:
     features:
       - "Two balconies"
       - "Natural light on both sides"
-    finishes:
-      - label: "Kitchen"
-        body: "White fronts and stainless steel"
-        image: /images/uploads/carrascal-168/acabamento-b-cozinha.jpg
-      - label: "Bathroom"
-        body: "Light walls, oak panel"
-        image: /images/uploads/carrascal-168/acabamento-b-casa-de-banho.jpg
     plans:
       - image: /images/uploads/carrascal-168/planta-b.png
         rooms:
@@ -312,30 +273,6 @@ units:
             area: 5.36
             x: 81.76
             y: 41.49
-    photos:
-      - /images/uploads/carrascal-168/b-01.jpg
-      - /images/uploads/carrascal-168/b-02.jpg
-      - /images/uploads/carrascal-168/b-03.jpg
-      - /images/uploads/carrascal-168/b-04.jpg
-      - /images/uploads/carrascal-168/b-05.jpg
-      - /images/uploads/carrascal-168/b-06.jpg
-      - /images/uploads/carrascal-168/b-07.jpg
-      - /images/uploads/carrascal-168/b-08.jpg
-      - /images/uploads/carrascal-168/b-09.jpg
-      - /images/uploads/carrascal-168/b-10.jpg
-      - /images/uploads/carrascal-168/b-11.jpg
-    photoCaptions:
-      - "Living room and kitchen"
-      - "Living room and kitchen"
-      - "Living room"
-      - "Living room"
-      - "Kitchen and dining area"
-      - "Kitchen"
-      - "Living and dining area"
-      - "Bedroom"
-      - "Bedroom"
-      - "Bedroom"
-      - "Bathroom"
   - id: c
     letter: C
     area: 96.48
@@ -353,13 +290,6 @@ units:
       - "River view"
       - "Three balconies"
       - "En-suite bedroom on the top floor"
-    finishes:
-      - label: "Kitchen"
-        body: "Oak fronts"
-        image: /images/uploads/carrascal-168/acabamento-c-cozinha.jpg
-      - label: "Bathrooms"
-        body: "White tiles, oak panel"
-        image: /images/uploads/carrascal-168/c-09.jpg
     plans:
       - label: "Floor 2"
         image: /images/uploads/carrascal-168/planta-c-piso-2.png
@@ -415,24 +345,4 @@ units:
             area: 1.8
             x: 64.06
             y: 76.64
-    photos:
-      - /images/uploads/carrascal-168/c-01.jpg
-      - /images/uploads/carrascal-168/c-02.jpg
-      - /images/uploads/carrascal-168/c-03.jpg
-      - /images/uploads/carrascal-168/c-04.jpg
-      - /images/uploads/carrascal-168/c-05.jpg
-      - /images/uploads/carrascal-168/c-06.jpg
-      - /images/uploads/carrascal-168/c-07.jpg
-      - /images/uploads/carrascal-168/c-08.jpg
-      - /images/uploads/carrascal-168/c-09.jpg
-    photoCaptions:
-      - "Living room"
-      - "Living room and kitchen"
-      - "Dining area and kitchen"
-      - "Kitchen"
-      - "Bedroom, floor 3"
-      - "Bedroom, floor 3"
-      - "Bedroom, floor 3"
-      - "Bedroom, floor 3"
-      - "Bathroom, floor 3"
 ---
