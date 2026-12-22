@@ -52,7 +52,7 @@
    "descricao": "Frasco de banho no rasgo do duche (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado"
+    "Aço inox escovado acetinado"
    ],
    "nos": [
     "Decoração — Casa de banho — Frasco 02 do duche (Piso 0)"
@@ -92,12 +92,12 @@
    "especialidade": "Decoração",
    "materiais": [
     "Cerâmica creme (pote de utensílios)",
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Comando — plástico preto"
    ],
    "nos": [
     "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Cerâmica creme (pote de utensílios)",
-    "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Aço inox escovado",
+    "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Casa de banho — Frasco 03 do duche (Piso 0) — Comando — plástico preto"
    ]
   },
@@ -571,12 +571,12 @@
    "especialidade": "Decoração",
    "materiais": [
     "Comando — plástico preto",
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Carvalho"
    ],
    "nos": [
     "Decoração — Cozinha — Chaleira (Piso 0) — Comando — plástico preto",
-    "Decoração — Cozinha — Chaleira (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Chaleira (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Cozinha — Chaleira (Piso 0) — Carvalho"
    ]
   },
@@ -935,6 +935,19 @@
    ]
   },
   {
+   "nome": "Decoração — Cozinha — Garrafão nas prateleiras (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Garrafão de vidro com espigas secas (28 cm de vidro, 46 cm com as espigas), na prateleira de baixo das prateleiras abertas da ilha, na ponta virada para a sala, onde estavam os livros (19-12, 01:59): a memória dos armazéns de vinho da zona oriental (Diogo, 18-12, 21:02; 19-12, 00:22: \"ficava melhor nas prateleiras da cozinha\"); \"Demijohn Vase\" (BlenderKit, royalty free; limpo) (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Cozinha — Garrafão nas prateleiras (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Cozinha — Jarra branca com ramos (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
@@ -1014,12 +1027,12 @@
    "descricao": "Moinho de pimenta em madeira escura, 20 cm, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Comando — plástico preto",
     "Madeira maciça rústica (mesa)"
    ],
    "nos": [
-    "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Comando — plástico preto",
     "Decoração — Cozinha — Moinho de pimenta (Piso 0) — Madeira maciça rústica (mesa)"
    ]
@@ -1065,12 +1078,12 @@
    "descricao": "Moinho de sal em madeira clara, 20 cm, na bancada (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Comando — plástico preto",
     "Carvalho"
    ],
    "nos": [
-    "Decoração — Cozinha — Moinho de sal (Piso 0) — Aço inox escovado",
+    "Decoração — Cozinha — Moinho de sal (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Cozinha — Moinho de sal (Piso 0) — Comando — plástico preto",
     "Decoração — Cozinha — Moinho de sal (Piso 0) — Carvalho"
    ]
@@ -1118,12 +1131,12 @@
    "materiais": [
     "Pintura branca",
     "Comando — plástico preto",
-    "Aço inox escovado"
+    "Aço inox escovado acetinado"
    ],
    "nos": [
     "Decoração — Cozinha — Máquina de café (Piso 0) — Pintura branca",
     "Decoração — Cozinha — Máquina de café (Piso 0) — Comando — plástico preto",
-    "Decoração — Cozinha — Máquina de café (Piso 0) — Aço inox escovado"
+    "Decoração — Cozinha — Máquina de café (Piso 0) — Aço inox escovado acetinado"
    ]
   },
   {
@@ -1426,11 +1439,11 @@
    "especialidade": "Decoração",
    "materiais": [
     "Vaso — terra",
-    "Aço inox escovado"
+    "Aço inox escovado acetinado"
    ],
    "nos": [
     "Decoração — Jardim — Arrumo (Piso 0) — Vaso — terra",
-    "Decoração — Jardim — Arrumo (Piso 0) — Aço inox escovado"
+    "Decoração — Jardim — Arrumo (Piso 0) — Aço inox escovado acetinado"
    ]
   },
   {
@@ -1497,7 +1510,7 @@
    "descricao": "Grelha kamado verde em cerâmica com base de rodas e duas tábuas laterais, 156 x 103 x 148 cm (modelo pronto do BlenderKit; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Vaso branco",
     "Vaso de barro",
     "Comando — plástico preto",
@@ -1506,7 +1519,7 @@
     "Planta — folhas de oliveira"
    ],
    "nos": [
-    "Decoração — Jardim — Grelha kamado (Piso 0) — Aço inox escovado",
+    "Decoração — Jardim — Grelha kamado (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Jardim — Grelha kamado (Piso 0) — Vaso branco",
     "Decoração — Jardim — Grelha kamado (Piso 0) — Vaso de barro",
     "Decoração — Jardim — Grelha kamado (Piso 0) — Comando — plástico preto",
@@ -2380,6 +2393,32 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Bloco de notas (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Bloco de notas A5 de capa kraft com um lápis em cima, na secretária, entre o candeeiro e o portátil, a 9 cm do copo dos lápis e a 9 cm da borda da frente (Diogo, 21-12, 22:41: estava à borda) (Diogo, 21-12, 22:00, disposição como nas imagens da IA) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Bloco de notas (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Cadeira da secretária (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Cadeira de trabalho giratória com rodas, de costas baixas caneladas em pele marfim, com base de cinco pontas e braços em alumínio polido, 64,5 x 64 x 84 cm, à secretária do quarto, centrada com o portátil, na plataforma (+0,35), com a frente do assento 10 cm debaixo do tampo e ligeiramente rodada (Diogo, 21-12, 17:17: cadeira de escritório com rodas, não uma cadeira fixa tipo cadeira de jantar; 17:33: a secretária é um posto de trabalho a sério, não serve um banco; 17:45: \"usa 6 então, vamos ver como é que fica\"); da família das cadeiras de jantar nos materiais (metal claro e estofo creme), com outro desenho; rodas e mecanismo em cinzento claro (nada em preto); \"Ribbed Leather Manager Chair Ivory\" (BlenderKit, royalty free; limpo) (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Tecido creme fino (cadeiras)"
+   ],
+   "nos": [
+    "Decoração — Quarto — Cadeira da secretária (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Cadeira da secretária (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
@@ -2448,6 +2487,21 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Candeeiro da secretária (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro de secretária de braço fino em inox escovado: base Ø 18 cm, haste de 52 cm e braço de 46 cm a subir ligeiramente, com campânula cónica Ø 12 cm virada para o tampo; base a 28 cm da parede do átrio e braço rodado 18° para o portátil, com a campânula sobre a zona de trabalho, 24 cm à frente do plano das portadas abertas (Diogo, 21-12, 22:00: a base estava muito encostada à parede; disposição como nas imagens da IA) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro da secretária (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Quarto — Candeeiro da secretária (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Candeeiro da secretária (Piso 3)",
    "classe": "IfcFurniture",
    "piso": "Piso 3",
@@ -2512,6 +2566,23 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro de mesa de 31 cm, base Ø 11 cm e pé em inox escovado, cúpula Ø 19 cm em esmalte branco como a dos suspensos e do candeeiro de pé; ao centro do tampo da mesa de cabeceira, longe da borda (Diogo, 21-12, 19:23) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
+    "Esmalte branco brilhante (candeeiros)",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 0) — Esmalte branco brilhante (candeeiros)",
+    "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -2537,6 +2608,23 @@
    ],
    "nos": [
     "Decoração — Quarto — Candeeiro de cabeceira 01 (Piso 2) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro de mesa de 31 cm, base Ø 11 cm e pé em inox escovado, cúpula Ø 19 cm em esmalte branco como a dos suspensos e do candeeiro de pé; ao centro do tampo da mesa de cabeceira, longe da borda (Diogo, 21-12, 19:23) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
+    "Esmalte branco brilhante (candeeiros)",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 0) — Esmalte branco brilhante (candeeiros)",
+    "Decoração — Quarto — Candeeiro de cabeceira 02 (Piso 0) — Livros — capa azul acinzentado"
    ]
   },
   {
@@ -2568,6 +2656,21 @@
    ]
   },
   {
+   "nome": "Decoração — Quarto — Copo com lápis (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Copo de inox Ø 7 x 9,5 cm com cinco lápis, na secretária, atrás, entre o candeeiro e o portátil (Diogo, 21-12, 22:00, disposição como nas imagens da IA) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Aço inox escovado acetinado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Copo com lápis (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Quarto — Copo com lápis (Piso 0) — Aço inox escovado acetinado"
+   ]
+  },
+  {
    "nome": "Decoração — Quarto — Cortinado (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
@@ -2587,7 +2690,7 @@
    "descricao": "Estante baixa metálica cinzenta 127 x 23 x 100 cm, sem costas, da parede ao pilar, na borda da plataforma, virada para a sala, à frente do cortinado (render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Estante metálica lacada a cinzento"
+    "Aço inox escovado acetinado"
    ],
    "nos": [
     "Decoração — Quarto — Estante baixa (Piso 0)"
@@ -3612,16 +3715,85 @@
    ]
   },
   {
-   "nome": "Decoração — Quarto — Mesa de cabeceira (Piso 0)",
+   "nome": "Decoração — Quarto — Fotografia do cais por cima da cama (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Mesa de cabeceira em carvalho 45 x 48 x 45 cm, entre a cama e a parede do átrio (render da decoradora; não construtivo)",
+   "descricao": "Fotografia panorâmica a preto e branco dos armazéns do cais com um guindaste (gerada por nós, sem direitos de terceiros), 130 x 52 cm, moldura fina de carvalho natural com passe-partout branco como a da fotografia da sala; centrada com a cama, base 17 cm acima da cabeceira (Diogo, 21-12, 19:23: uma só fotografia no quarto, panorâmica, no lugar do quadro abstrato) (modelo; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Fotografia do cais por cima da cama (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Jarra da mesa de cabeceira (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Jarra pequena de cerâmica branca mate com ramos secos (27 cm), no tampo da mesa de cabeceira do lado da secretária, atrás do candeeiro e do lado de fora, junto à parede e longe da cama (Diogo, 21-12, 22:00: estava muito próxima do candeeiro, à frente dele; 22:41: a meio entre a base do candeeiro e a borda do tampo, 4 cm de cada, para não parecer que vai cair) (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Ramos secos (jarra da cozinha)",
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Jarra da mesa de cabeceira (Piso 0) — Ramos secos (jarra da cozinha)",
+    "Decoração — Quarto — Jarra da mesa de cabeceira (Piso 0) — Livros — capa azul acinzentado"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Livro no tampo da mesa de cabeceira 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Livro pequeno (16 x 11 x 2 cm) de capa areia pousado no tampo da mesa de cabeceira do lado da estante, à frente do candeeiro, do lado da cama: o livro que se está a ler (Diogo, 21-12, 22:02: só numa das mesas) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Livro no tampo da mesa de cabeceira 02 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Livros da mesa de cabeceira 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Três livros pequenos deitados, de capas neutras (creme, areia e ferrugem), na prateleira de baixo da mesa de cabeceira (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Livros da mesa de cabeceira 01 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Livros da mesa de cabeceira 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Três livros pequenos deitados, de capas neutras (creme, areia e ferrugem), na prateleira de baixo da mesa de cabeceira (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Quarto — Livros da mesa de cabeceira 02 (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Mesa de cabeceira 01 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de cabeceira redonda Ø 42 x 50 cm, do lado da secretária: tampo de carvalho natural de 2,5 cm sobre aro e quatro pernas finas em inox escovado (21-12, 20:30: eram três e de frente só se viam duas), com prateleira de carvalho Ø 35 cm a 18 cm do chão; desenhada por nós a partir das imagens da IA só com o conceito, como peça que se compra numa loja (Diogo, 21-12, 19:09 e 19:23: duas mesas de cabeceira, em carvalho natural como a mesa de jantar) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
     "Carvalho"
    ],
    "nos": [
-    "Decoração — Quarto — Mesa de cabeceira (Piso 0)"
+    "Decoração — Quarto — Mesa de cabeceira 01 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Quarto — Mesa de cabeceira 01 (Piso 0) — Carvalho"
    ]
   },
   {
@@ -3635,6 +3807,21 @@
    ],
    "nos": [
     "Decoração — Quarto — Mesa de cabeceira 01 (Piso 2)"
+   ]
+  },
+  {
+   "nome": "Decoração — Quarto — Mesa de cabeceira 02 (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Mesa de cabeceira redonda Ø 42 x 50 cm, do lado da sala: tampo de carvalho natural de 2,5 cm sobre aro e quatro pernas finas em inox escovado (21-12, 20:30: eram três e de frente só se viam duas), com prateleira de carvalho Ø 35 cm a 18 cm do chão; desenhada por nós a partir das imagens da IA só com o conceito, como peça que se compra numa loja (Diogo, 21-12, 19:09 e 19:23: duas mesas de cabeceira, em carvalho natural como a mesa de jantar) (modelo; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
+    "Carvalho"
+   ],
+   "nos": [
+    "Decoração — Quarto — Mesa de cabeceira 02 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Quarto — Mesa de cabeceira 02 (Piso 0) — Carvalho"
    ]
   },
   {
@@ -4674,7 +4861,7 @@
    "descricao": "Tapete areia de pelo curto com riscos em relevo, 205 x 248 cm, por baixo dos dois terços de baixo da cama, a sair 44 cm de cada lado e 77 cm aos pés (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Tapete do quarto — areia com riscos em relevo"
+    "Juta (tapete do quarto)"
    ],
    "nos": [
     "Decoração — Quarto — Tapete (Piso 0)"
@@ -4766,16 +4953,18 @@
    ]
   },
   {
-   "nome": "Decoração — Sala — Banco de apoio (Piso 0)",
+   "nome": "Decoração — Sala — Cadeirão (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Mesa de apoio torneada, lacada a azul elétrico, Ø 34 x 45 cm, ao lado do sofá, entre o sofá e a fachada do jardim (render da decoradora; não construtivo)",
+   "descricao": "Cadeirão concha em tecido azul de cal (azul acinzentado, como nas imagens do conceito), 93 x 87 x 71 cm, encostado ao canto entre a parede e o degrau do quarto, virado para o sofá (0,83 m de passagem até ao sofá); \"Fabric Arm Chair\" (BlenderKit, royalty free) (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Banco de apoio — lacado azul elétrico"
+    "Tecido azul de cal (cadeirão)",
+    "Aço inox escovado acetinado"
    ],
    "nos": [
-    "Decoração — Sala — Banco de apoio (Piso 0)"
+    "Decoração — Sala — Cadeirão (Piso 0) — Tecido azul de cal (cadeirão)",
+    "Decoração — Sala — Cadeirão (Piso 0) — Aço inox escovado acetinado"
    ]
   },
   {
@@ -4824,6 +5013,23 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Candeeiro de leitura (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro de pé industrial de braço articulado, cúpula de fábrica em esmalte branco brilhante (por fora e por dentro), haste, braço e contrapeso em inox acetinado, como os pendentes da mesa; ao lado do cadeirão, no canto da empena com o móvel da TV, com a cúpula por cima do ombro direito de quem lê (Diogo, 18-12, 18:08); \"Macbeth Floor Lamp Industrial Style\" (BlenderKit, royalty free) com o braço corrido 12 cm no pivô (modelo pronto; não construtivo) (19-12, 00:24-00:33) cúpula e peça de topo iguais às das suspensões da mesa (a mesma gama), à escala 0,8 (Ø 32 cm), com a articulação do braço em cima da peça de topo; (19-12, 11:08) a articulação da haste na interseção das duas hastes; (12:12-12:15) haste curta entre a articulação e a cúpula, como no original",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Aço inox escovado acetinado",
+    "Livros — capa azul acinzentado",
+    "Esmalte branco brilhante (candeeiros)"
+   ],
+   "nos": [
+    "Decoração — Sala — Candeeiro de leitura (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Sala — Candeeiro de leitura (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Sala — Candeeiro de leitura (Piso 0) — Esmalte branco brilhante (candeeiros)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Candeeiro de leitura (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -4858,6 +5064,32 @@
    ]
   },
   {
+   "nome": "Decoração — Sala — Fotografia do armazém de Marvila (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Fotografia a preto e branco de um armazém de vinho da zona oriental nos anos 30 (gerada por nós, sem direitos de terceiros), moldura fina de carvalho natural com passe-partout branco, 60 x 48 cm (19-12, 00:22: \"um bocadinho maior\"); na parede da TV do lado do quarto, centrada entre o pilar e a prateleira (19-12, 01:59), por cima do candeeiro de leitura, centro a 1,70 m (Diogo, 18-12, 21:07: \"Lugar da TV\") (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Sala — Fotografia do armazém de Marvila (Piso 0)"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Garrafão verde na prateleira da TV (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Garrafão de vidro verde-água (Ø 19,5 cm, 28 cm de altura), na prateleira por cima da TV entre a jarra de pedra e a planta pendente: a memória dos armazéns de vinho da zona oriental, como nas imagens da IA só com o conceito (Diogo, 21-12, 00:49: \"Mete o 3 na prateleira por cima da tv\"); \"Carboy\" (BlenderKit, royalty free; limpo) (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Sala — Garrafão verde na prateleira da TV (Piso 0)"
+   ]
+  },
+  {
    "nome": "Decoração — Sala — Jarra da mesa de apoio (Piso 1)",
    "classe": "IfcFurniture",
    "piso": "Piso 1",
@@ -4879,11 +5111,11 @@
    "descricao": "Jarra branca alta em cima dos livros deitados e jarra de pedra baixa, na prateleira por cima da TV (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso branco",
+    "Cerâmica azul de cal",
     "Vaso de pedra bege"
    ],
    "nos": [
-    "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0) — Vaso branco",
+    "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0) — Cerâmica azul de cal",
     "Decoração — Sala — Jarras da prateleira por cima da TV (Piso 0) — Vaso de pedra bege"
    ]
   },
@@ -4900,6 +5132,19 @@
    "nos": [
     "Decoração — Sala — Livro da mesa de apoio (Piso 1) — Vaso de pedra bege",
     "Decoração — Sala — Livro da mesa de apoio (Piso 1) — Papel higiénico — branco"
+   ]
+  },
+  {
+   "nome": "Decoração — Sala — Manta no assento do sofá (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Manta de linho cru com duas riscas ferrugem perto da ponta e franja, como nas imagens da IA só com o conceito, dobrada em 2 camadas numa faixa de 30 cm (17:33), em linho grosso com a trama à vista (17:34) e pousada no assento do sofá do lado do quarto, ao lado da almofada ferrugem, com a ponta da franja a cair pela frente (Diogo, 19-12, 12:39-14:02); feita por geometria sobre o próprio sofá (ferramentas_modelos/cria_manta_sofa.py), por isso tem a mesma posição e rotação do sofá (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado"
+   ],
+   "nos": [
+    "Decoração — Sala — Manta no assento do sofá (Piso 0)"
    ]
   },
   {
@@ -4950,12 +5195,12 @@
    "descricao": "Móvel TV Paoline (Sklum) em aço inox escovado e vidro canelado, 180 x 40 x 55 cm, duas portas de correr, seis pernas tubulares de 16 cm, encostado ao painel e centrado com a TV (lista da decoradora; modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Aço inox escovado",
+    "Aço inox escovado acetinado",
     "Vidro canelado translúcido (móvel da TV)",
     "Pés do sofá (metal escuro)"
    ],
    "nos": [
-    "Decoração — Sala — Móvel da TV (Piso 0) — Aço inox escovado",
+    "Decoração — Sala — Móvel da TV (Piso 0) — Aço inox escovado acetinado",
     "Decoração — Sala — Móvel da TV (Piso 0) — Vidro canelado translúcido (móvel da TV)",
     "Decoração — Sala — Móvel da TV (Piso 0) — Pés do sofá (metal escuro)"
    ]
@@ -5115,22 +5360,24 @@
    ]
   },
   {
-   "nome": "Decoração — Sala — Planta (Piso 0)",
+   "nome": "Decoração — Sala — Oliveira em vaso de barro (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Figueira-lira (2,25 m) num vaso branco sobre suporte de madeira, junto ao painel da TV, do lado do quarto (modelo pronto do BlenderKit; não construtivo)",
+   "descricao": "Oliveira (1,8 m com o vaso) no vaso de barro de 46 cm que fizemos para a figueira-lira (Diogo, 18-12: cilíndrico em cima e arredondado na base, terracota envelhecida com manchas de cal), no canto entre o móvel da TV e a porta de sacada, no lugar da figueira-lira (Diogo, 21-12, conceito fechado do piso 0; 16:25: o vaso é o de barro que decidimos, não o de pedra do modelo da oliveira); \"Olive tree\" (BlenderKit, royalty free), vaso e material próprios (modelo pronto; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
+    "Planta — tronco",
+    "Planta — folhas de oliveira",
+    "Livros — capa azul acinzentado",
     "Vaso — terra",
-    "Vaso de pedra bege",
-    "Aço inox escovado",
-    "Planta — folhas"
+    "Vaso de barro"
    ],
    "nos": [
-    "Decoração — Sala — Planta (Piso 0) — Vaso — terra",
-    "Decoração — Sala — Planta (Piso 0) — Vaso de pedra bege",
-    "Decoração — Sala — Planta (Piso 0) — Aço inox escovado",
-    "Decoração — Sala — Planta (Piso 0) — Planta — folhas"
+    "Decoração — Sala — Oliveira em vaso de barro (Piso 0) — Planta — tronco",
+    "Decoração — Sala — Oliveira em vaso de barro (Piso 0) — Planta — folhas de oliveira",
+    "Decoração — Sala — Oliveira em vaso de barro (Piso 0) — Livros — capa azul acinzentado",
+    "Decoração — Sala — Oliveira em vaso de barro (Piso 0) — Vaso — terra",
+    "Decoração — Sala — Oliveira em vaso de barro (Piso 0) — Vaso de barro"
    ]
   },
   {
@@ -5244,7 +5491,7 @@
    "descricao": "Prateleira metálica cinzenta 210 x 20 x 2 cm por cima da televisão (render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Estante metálica lacada a cinzento"
+    "Aço inox escovado acetinado"
    ],
    "nos": [
     "Decoração — Sala — Prateleira por cima da TV (Piso 0)"
@@ -6117,17 +6364,19 @@
    "nome": "Decoração — Sala — Sofá (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Sofá de 3 lugares 220 x 90 x 87 cm em tecido verde-água, com almofadas no mesmo tecido e uma manta crua (o modelo do sofá do piso 1, na cor do render da decoradora; não construtivo)",
+   "descricao": "Sofá baixo e fundo em bouclé bege-acinzentado, braços largos em bloco, almofadas soltas (uma ferrugem lisa e uma em linho cru com riscas ferrugem, como nas imagens da IA só com o conceito), 207 x 104 x 87 cm; 0,80 m da borda da mesa de jantar (espaço para recuar a cadeira e levantar); 1,15 m até ao degrau do quarto e 3 cm até à folha da porta do jardim aberta; \"Hangover Loveseat Cream\" (BlenderKit, royalty free; sem a mesa de centro) (modelo pronto; não construtivo); (19-12, 11:24) o cordão das almofadas soltas no tecido de cada almofada (estava no bouclé cinzento do sofá)",
    "especialidade": "Decoração",
    "materiais": [
-    "Sofá MdM — tecido verde-água",
-    "Almofada do sofá — bombazine cru",
-    "Pés do sofá (metal escuro)"
+    "Linho ferrugem (almofadas)",
+    "Linho cru com riscas ferrugem (almofadas)",
+    "Bouclé creme (sofá)",
+    "Carvalho fumado"
    ],
    "nos": [
-    "Decoração — Sala — Sofá (Piso 0) — Sofá MdM — tecido verde-água",
-    "Decoração — Sala — Sofá (Piso 0) — Almofada do sofá — bombazine cru",
-    "Decoração — Sala — Sofá (Piso 0) — Pés do sofá (metal escuro)"
+    "Decoração — Sala — Sofá (Piso 0) — Linho ferrugem (almofadas)",
+    "Decoração — Sala — Sofá (Piso 0) — Linho cru com riscas ferrugem (almofadas)",
+    "Decoração — Sala — Sofá (Piso 0) — Bouclé creme (sofá)",
+    "Decoração — Sala — Sofá (Piso 0) — Carvalho fumado"
    ]
   },
   {
@@ -6177,7 +6426,7 @@
    "descricao": "Tapete creme de pelo curto (14 mm) com linhas onduladas em relevo, 200 x 300 cm (modelo de referência, não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Tapete creme"
+    "Sisal natural (tapete)"
    ],
    "nos": [
     "Decoração — Sala — Tapete (Piso 0)"
@@ -6303,12 +6552,12 @@
    "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — estrutura preta",
-    "Cadeira de jantar — tecido azul-claro"
+    "Aço inox escovado acetinado",
+    "Tecido creme fino (cadeiras)"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — estrutura preta",
-    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Cadeira de jantar — tecido azul-claro"
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Zona de refeições — Cadeira 01 (Piso 0) — Tecido creme fino (cadeiras)"
    ]
   },
   {
@@ -6352,12 +6601,12 @@
    "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — estrutura preta",
-    "Cadeira de jantar — tecido azul-claro"
+    "Aço inox escovado acetinado",
+    "Tecido creme fino (cadeiras)"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — estrutura preta",
-    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Cadeira de jantar — tecido azul-claro"
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Zona de refeições — Cadeira 02 (Piso 0) — Tecido creme fino (cadeiras)"
    ]
   },
   {
@@ -6401,12 +6650,12 @@
    "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — estrutura preta",
-    "Cadeira de jantar — tecido azul-claro"
+    "Aço inox escovado acetinado",
+    "Tecido creme fino (cadeiras)"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — estrutura preta",
-    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Cadeira de jantar — tecido azul-claro"
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Zona de refeições — Cadeira 03 (Piso 0) — Tecido creme fino (cadeiras)"
    ]
   },
   {
@@ -6450,12 +6699,12 @@
    "descricao": "Cadeira estofada de assento e costas arredondados, 59 x 52 x 84 cm, em tecido azul-claro com estrutura preta (modelo pronto do BlenderKit, nas cores do render da decoradora; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Cadeira de jantar — estrutura preta",
-    "Cadeira de jantar — tecido azul-claro"
+    "Aço inox escovado acetinado",
+    "Tecido creme fino (cadeiras)"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — estrutura preta",
-    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Cadeira de jantar — tecido azul-claro"
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Zona de refeições — Cadeira 04 (Piso 0) — Tecido creme fino (cadeiras)"
    ]
   },
   {
@@ -6559,15 +6808,15 @@
    "nome": "Decoração — Zona de refeições — Mesa de jantar (Piso 0)",
    "classe": "IfcFurniture",
    "piso": "Piso 0",
-   "descricao": "Mesa de jantar em carvalho 140 x 82 x 75 cm (o modelo de 122 alongado a meio, sem esticar as pernas), de pernas redondas inclinadas, com o topo encostado à fachada do jardim (modelo pronto do BlenderKit; render da decoradora; não construtiva)",
+   "descricao": "Mesa de jantar desenhada por nós, 140 x 82 x 75 cm: tampo de carvalho natural com 3 cm (Diogo, 21-12, 16:26: uma mesa de compra nunca teria um tampo igual ao fumado da carpintaria; os móveis soltos ficam em carvalho natural, a carpintaria fixa em fumado), aro fino em inox escovado (6 x 2 cm) recuado 4 cm e quatro pernas quadradas de 4 x 4 cm em inox escovado (Diogo, 21-12, 01:23 e 15:13: tampo de madeira com estrutura e pernas metálicas, como nas imagens da IA; modelada por nós); no mesmo sítio da anterior, centrada com os suspensos e a fruteira (modelo; não construtivo)",
    "especialidade": "Decoração",
    "materiais": [
-    "Vaso de barro",
-    "Comando — plástico preto"
+    "Aço inox escovado acetinado",
+    "Carvalho"
    ],
    "nos": [
-    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Vaso de barro",
-    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Comando — plástico preto"
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Aço inox escovado acetinado",
+    "Decoração — Zona de refeições — Mesa de jantar (Piso 0) — Carvalho"
    ]
   },
   {
@@ -6599,6 +6848,23 @@
    ]
   },
   {
+   "nome": "Decoração — Zona de refeições — Quadro (Piso 0)",
+   "classe": "IfcFurniture",
+   "piso": "Piso 0",
+   "descricao": "Quadro grande de campos de cor, ao alto (93 x 117 cm; Diogo, 18-12, 17:56), centrado na parede entre as duas portas de sacada, com o centro a 1,55 m e a base a 0,97 m, por cima da ponta da mesa; (blocos de ferrugem, creme, areia e cinzento-pedra, um pequeno azul de cal), pintura de pincel sobre tela, como nos quadros das imagens do conceito; tela original gerada por código, na moldura do quadro gestural D, passada a carvalho natural como a da fotografia da sala (Diogo, 21-12, 16:59: molduras em tom claro) (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Carvalho",
+    "Aço inox escovado",
+    "Vaso de pedra bege"
+   ],
+   "nos": [
+    "Decoração — Zona de refeições — Quadro (Piso 0) — Carvalho",
+    "Decoração — Zona de refeições — Quadro (Piso 0) — Aço inox escovado",
+    "Decoração — Zona de refeições — Quadro (Piso 0) — Vaso de pedra bege"
+   ]
+  },
+  {
    "nome": "Decoração — Zona de refeições — Tapete (Piso 2)",
    "classe": "IfcFurniture",
    "piso": "Piso 2",
@@ -6626,6 +6892,40 @@
    ],
    "nos": [
     "Iluminação — Casa de banho — Aplique de parede (Piso 0) — lâmpada"
+   ]
+  },
+  {
+   "nome": "Iluminação — Zona de refeições — Candeeiro suspenso 01 (Piso 0)",
+   "classe": "IfcLightFixture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro suspenso industrial de cúpula esmaltada branca Ø 40 cm, casquilho e haste rígida em inox acetinado, boca a 1,55 m (80 cm acima da mesa); \"725P12 Pendant Lamp\" (BlenderKit) com a cúpula em esmalte, sem o aro da boca nem o suporte do casquilho, e a haste alongada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Aço inox escovado acetinado",
+    "Esmalte branco brilhante (candeeiros)"
+   ],
+   "nos": [
+    "Iluminação — Zona de refeições — Candeeiro suspenso 01 (Piso 0) — Livros — capa azul acinzentado",
+    "Iluminação — Zona de refeições — Candeeiro suspenso 01 (Piso 0) — Aço inox escovado acetinado",
+    "Iluminação — Zona de refeições — Candeeiro suspenso 01 (Piso 0) — Esmalte branco brilhante (candeeiros)"
+   ]
+  },
+  {
+   "nome": "Iluminação — Zona de refeições — Candeeiro suspenso 02 (Piso 0)",
+   "classe": "IfcLightFixture",
+   "piso": "Piso 0",
+   "descricao": "Candeeiro suspenso industrial de cúpula esmaltada branca Ø 40 cm, casquilho e haste rígida em inox acetinado, boca a 1,55 m (80 cm acima da mesa); \"725P12 Pendant Lamp\" (BlenderKit) com a cúpula em esmalte, sem o aro da boca nem o suporte do casquilho, e a haste alongada (modelo pronto; não construtivo)",
+   "especialidade": "Decoração",
+   "materiais": [
+    "Livros — capa azul acinzentado",
+    "Aço inox escovado acetinado",
+    "Esmalte branco brilhante (candeeiros)"
+   ],
+   "nos": [
+    "Iluminação — Zona de refeições — Candeeiro suspenso 02 (Piso 0) — Livros — capa azul acinzentado",
+    "Iluminação — Zona de refeições — Candeeiro suspenso 02 (Piso 0) — Aço inox escovado acetinado",
+    "Iluminação — Zona de refeições — Candeeiro suspenso 02 (Piso 0) — Esmalte branco brilhante (candeeiros)"
    ]
   }
  ]
