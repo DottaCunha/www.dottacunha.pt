@@ -26,7 +26,7 @@ main { flex:1 1 auto; display:grid; grid-template-columns:minmax(0,1fr) 360px; m
 #stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; }
 .tools { position:absolute; left:10px; top:10px; right:10px; display:flex; flex-wrap:wrap; gap:6px; pointer-events:none; }
 .tools > * { pointer-events:auto; }
-/* (Diogo, 02-12) andar pelo modelo com o teclado (WASD, Q/E): só em computador (fica de fora em ecrãs táteis) */
+/* andar pelo modelo com o teclado (WASD, Q/E): só em computador (fica de fora em ecrãs táteis) */
 .walkhint { position:absolute; left:10px; bottom:10px; font-size:11px; color:var(--muted); background:rgba(255,255,255,.85); border:1px solid var(--rule); border-radius:6px; padding:3px 8px; pointer-events:none; }
 @media (hover:none), (max-width:800px) { .walkhint { display:none; } }
 .cut { position:absolute; right:10px; bottom:10px; display:flex; flex-direction:column; gap:6px; background:rgba(255,255,255,.92); border:1px solid var(--rule); border-radius:8px; padding:8px 10px; }
@@ -52,7 +52,7 @@ aside { border-left:1px solid var(--rule); display:flex; flex-direction:column; 
 .quick .chips button { border-radius:6px; }
 .quick .chips button:not(.on) { text-decoration:none; color:var(--ink); background:#fff; }
 .quick .chips button.on { background:var(--azul-deep); border-color:var(--azul-deep); color:#fff; }
-/* (Diogo, 02-12) painéis da barra lateral colapsáveis: o título é um botão com chevron; as Câmaras vêm fechadas */
+/* painéis da barra lateral colapsáveis: o título é um botão com chevron; as Câmaras vêm fechadas */
 .ptitle { padding:0; }
 .ptitle button { display:flex; align-items:center; width:100%; min-height:0; padding:10px 14px 8px; border:0; border-radius:0; background:none; font:inherit; color:inherit; letter-spacing:inherit; text-align:left; }
 .ptitle button:hover { background:#f1f5f7; }
@@ -62,7 +62,7 @@ aside { border-left:1px solid var(--rule); display:flex; flex-direction:column; 
 aside .pclosed { display:none !important; }
 aside.tree-closed #props { flex:1 1 auto; }
 aside.tree-closed #psplit, aside.props-closed #psplit { display:none; }
-/* (Diogo, 02-12) um nível por linha, com a letra da hierarquia (12px) */
+/* um nível por linha, com a letra da hierarquia (12px) */
 #levels { padding:4px 8px; border-bottom:1px solid var(--rule); display:grid; grid-template-columns:1fr; gap:0; font-size:12px; }
 #levels .row { padding-left:0; }
 #levels .lab_ { flex:1 1 auto; padding:3px 4px; font-size:12px; font-weight:400; cursor:pointer; border-radius:4px; }
@@ -92,7 +92,7 @@ aside.tree-closed #psplit, aside.props-closed #psplit { display:none; }
 .eye.some .part { display:block; }
 summary { display:flex; align-items:center; gap:2px; }
 summary .t { flex:1 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-/* (Diogo, 01-12) grupos e peças com o mesmo tamanho de letra (12px); o chevron é que marca o grupo */
+/* grupos e peças com o mesmo tamanho de letra (12px); o chevron é que marca o grupo */
 summary::before { content:''; flex:0 0 5px; width:5px; height:5px; margin:0 6px 0 1px; border-right:1.5px solid var(--muted); border-bottom:1.5px solid var(--muted); transform:rotate(-45deg); transition:transform .12s; }
 details[open] > summary::before { transform:rotate(45deg) translate(-1px,-1px); }
 @media (prefers-reduced-motion:reduce) { summary::before { transition:none; } }
@@ -164,9 +164,9 @@ summary small { color:var(--muted); font-weight:400; }
       <button id="edges" class="on">Arestas</button>
       <button id="cotas" aria-pressed="false">Cotas</button>
       <button id="envolv" aria-pressed="false" title="Edifícios vizinhos e ruas em volta (camada à parte, Envolvente.glb)">Envolvente</button>
-      <button id="decor" class="on" aria-pressed="true" title="Mobiliário solto e decoração, só para os renders (camada à parte, Decoracao.glb)">Decoração</button>
+      <button id="decor" class="on" aria-pressed="true" title="Mostrar ou ocultar o mobiliário solto e a decoração">Decoração</button>
       <button id="showall">Mostrar tudo</button>
-      <button id="lnk360" hidden title="Visita 360° ao piso 2 e ao sótão">Visita 360°</button>
+      <button id="lnk360" hidden title="Ver esta divisão na visita 360°">Visita 360°</button>
       <button id="exitIso" class="on">Sair do isolamento</button>
     </div>
     <div class="cut">
@@ -199,7 +199,7 @@ import { readInfo } from './info.js';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const status = t => { $('#status').textContent = t; };
-// (Diogo, 02-12) painéis da barra lateral colapsáveis
+// painéis da barra lateral colapsáveis
 for (const h of document.querySelectorAll('.ptitle[data-p]')) {
   const k = h.dataset.p, body = $('#' + k), b = document.createElement('button');
   b.type = 'button'; b.textContent = h.textContent; b.setAttribute('aria-controls', k); h.textContent = ''; h.append(b);
@@ -211,7 +211,7 @@ const fail = e => { console.error(e); const b = $('#err'); b.style.display = 'bl
 const ORDEM = ['Estrutura','Fachada da rua','Fachada do jardim','Empenas','Caixilharia exterior','Cantarias','Varandas',
   'Paredes interiores','Portas interiores','Tetos falsos','Cobertura','Escadas','Acabamentos interiores',
   'Equipamento das casas de banho','Cozinhas','Móveis fixos','Rua','Jardim'];
-// (Diogo, 01-12) hierarquia por elemento construtivo (propriedade ElementoConstrutivo do IFC), não por piso nem por especialidade
+// hierarquia por elemento construtivo (propriedade ElementoConstrutivo do IFC), não por piso nem por especialidade
 const ELEMS = ['Fachada da rua','Fachada do jardim','Empenas','Estrutura','Cobertura','Escadas','Paredes interiores','Portas interiores',
   'Pavimentos e tetos','Casas de banho','Cozinhas','Mobiliário fixo','Instalações','Jardim','Decoração'];
 const POR_PISO = new Set(['Paredes interiores','Portas interiores','Pavimentos e tetos','Casas de banho','Cozinhas','Mobiliário fixo','Decoração']);   // dentro destes, as peças arrumam-se por piso
@@ -281,7 +281,7 @@ const ro = new ResizeObserver(resize); ro.observe(stage);
 let CAMS = [], PONTO360 = '', MODELO_OK = false;
 function camDoEndereco() { const i = CAMS.findIndex(c => c.id && c.id === decodeURIComponent(location.hash.slice(1))); if (i >= 0 && MODELO_OK) goCam(i); }
 let tween = null;
-// (Diogo, 02-12) andar pelo modelo com o teclado: W/S avançam e recuam na horizontal, A/D andam de lado, Q sobe e E desce; as setas esquerda/direita
+// andar pelo modelo com o teclado: W/S avançam e recuam na horizontal, A/D andam de lado, Q sobe e E desce; as setas esquerda/direita
 // rodam o olhar; Shift anda mais depressa. Usa a posição física das teclas (ev.code), por isso funciona em qualquer teclado.
 // Não se aplica quando o foco está na barra lateral ou num campo de texto ou cursor. Só em computador.
 const WALK = { v: 1.6, w: 1.1, keys: new Set(), t: 0 };   // m/s e rad/s
@@ -298,7 +298,7 @@ function walk(now) {
   const on = c => WALK.keys.has(c) ? 1 : 0, f = on('KeyW') - on('KeyS'), l = on('KeyA') - on('KeyD'), u = on('KeyQ') - on('KeyE'), r = on('ArrowLeft') - on('ArrowRight'), p = on('ArrowUp') - on('ArrowDown');
   const look = controls.target.clone().sub(camera.position), Y = new THREE.Vector3(0, 1, 0);
   if (r) { look.applyAxisAngle(Y, r * WALK.w * dt); controls.target.copy(camera.position).add(look); }
-  if (p) {   // (Diogo, 03-12) setas para cima e para baixo: olhar para cima e para baixo, até 80° da horizontal
+  if (p) {   // setas para cima e para baixo: olhar para cima e para baixo, até 80° da horizontal
     const h = Math.hypot(look.x, look.z), L = look.length(), a0 = Math.atan2(look.y, h), a1 = Math.max(-1.4, Math.min(1.4, a0 + p * WALK.w * dt));
     if (h > 1e-6) { const k = L * Math.cos(a1) / h; look.set(look.x * k, L * Math.sin(a1), look.z * k); controls.target.copy(camera.position).add(look); }
   }
@@ -337,10 +337,10 @@ function buildCams() {
   $('#cams').innerHTML = h || '<div class="cr"><span>Sem câmaras</span></div>';
   $('#cams').addEventListener('click', ev => { const b = ev.target.closest('[data-cam]'); if (b) goCam(+b.dataset.cam); });
 }
-// (Diogo, 03-12) além das câmaras do render, os pontos da visita 360 (visita360.json, feito pelo exporta_cameras_3d.py): botão "360" em cada divisão.
+// além das câmaras do render, os pontos da visita 360 (visita360.json, feito pelo exporta_cameras_3d.py): botão "360" em cada divisão.
 // O endereço com #id (ex.: …/carrascal-168-3d/#p2_sala) abre o modelo já nesse ponto; é assim que a visita 360 manda para aqui.
 const lê = u => fetch(u).then(r => r.ok ? r.json() : []).catch(() => []);
-Promise.all([lê('./cameras.json'), lê('./visita360.json')]).then(([a, b]) => { CAMS = [...a, ...b]; buildCams();
+Promise.all([lê('./cameras.json'), lê('./visita360.json?v=0cf1fb182c28')]).then(([a, b]) => { CAMS = [...a, ...b]; buildCams();
   camDoEndereco(); });
 
 // ---------- estado ----------
@@ -353,7 +353,7 @@ const lvOff = new Set();      // níveis desligados (Piso 0–3, Cobertura, Jard
 let isolated = null;
 const layerOn = k => $('#' + k).getAttribute('aria-pressed') === 'true';
 const inTree = e => e.layer !== 'envolv' && (e.layer !== 'decor' || layerOn('decor'));   // a rua vai com a envolvente (fora da hierarquia); a decoração só com a camada ligada
-// regra de visibilidade (Diogo, 01-12): camada ligada E elemento/conjunto ligado E nível ligado E não isolado.
+// regra de visibilidade : camada ligada E elemento/conjunto ligado E nível ligado E não isolado.
 // Os tetos falsos de um piso escondem-se quando o nível de cima está desligado, para se ver o piso por dentro (como faziam os botões dos pisos)
 const visible = e => (!e.layer || layerOn(e.layer)) && !hidden.has(e.info.id) && !(e.nivel && lvOff.has(e.nivel)) && !(e.sys === 'Tetos falsos' && lvOff.has(ACIMA[e.nivel])) && (!isolated || isolated.has(e.info.id));
 const applyVis = () => {
@@ -388,27 +388,30 @@ function meshParts(api, m, fm) {   // geometria de um elemento: opaca (o) e vidr
   }
   return parts;
 }
-// camadas à parte (Diogo, 01-12): o IFC só tem os elementos construtivos; a envolvente e a decoração vêm em GLB (y para cima, nas coordenadas do IFC)
+// camadas à parte: o IFC só tem os elementos construtivos; a envolvente e a decoração vêm em GLB (y para cima, nas coordenadas do IFC)
 // e juntam-se à cena no fim. A envolvente não entra na hierarquia nem na seleção. A decoração entra na hierarquia enquanto a camada está ligada:
 // cada peça (Decoracao.json: nome, piso, materiais, descrição e nós do GLB) seleciona-se e esconde-se como as do IFC.
-// no site (pasta carrascal-168-3d) há a visita 360 na pasta ao lado; no artefacto do Claude o botão fica escondido
+
 if (/carrascal-168-3d/.test(location.pathname)) { const b = document.getElementById('lnk360'); b.hidden = false; b.onclick = () => { location.href = '../carrascal-168-360/' + (PONTO360 ? '#' + PONTO360 : ''); }; }
-const LAYERS = { envolv: { url: './Envolvente.glb', grp: null, loading: null, edge: 25, label: 'a envolvente' },
-                 decor: { url: './Decoracao.glb', partes: 2, meta: './Decoracao.json', grp: null, loading: null, edge: 35, label: 'a decoração' } };
+const LAYERS = { envolv: { urls: ['./Envolvente.glb'], grp: null, loading: null, edge: 25, label: 'a envolvente' },
+                 decor: { urls: ['./Decoracao-A.glb?v=2241d7145eeb', './Decoracao-B.glb?v=f18226c5c5a7', './Decoracao-C.glb?v=e88bcc8f3d6d'], meta: './Decoracao.json?v=2f1c762524e4', grp: null, loading: null, edge: 35, label: 'a decoração' } };
 const gltf = new GLTFLoader();
 async function loadLayer(k) {
   const L = LAYERS[k];
-  // o artefacto do Claude não serve .glb: lá o GLB vem em base64 (.b64.txt); no site (dottacunha.pt) carrega-se o .glb diretamente
-  const resp = await fetch(L.url);
-  let b64 = L.url.endsWith('.txt') ? (await resp.text()).trim() : null;
-  // (14-12) o artefacto aceita 32 MiB por ficheiro: o base64 pode vir partido (…b64.txt, …b64.2.txt, …)
-  for (let i = 2; b64 !== null && i <= (L.partes || 1); i++) b64 += (await (await fetch(L.url.replace(/\.txt$/, '.' + i + '.txt'))).text()).trim();
-  const bin = b64 !== null ? Uint8Array.from(atob(b64), c => c.charCodeAt(0)) : new Uint8Array(await resp.arrayBuffer());
-  const meta = L.meta ? await fetch(L.meta).then(r => r.ok ? r.json() : null).catch(() => null) : null;
-  const g = await gltf.parseAsync(bin.buffer, '');
+  // Os três ficheiros de decoração partilham a hierarquia e a seleção.
+  const [meta, modelos] = await Promise.all([
+    L.meta ? fetch(L.meta).then(r => r.ok ? r.json() : null).catch(() => null) : null,
+    Promise.all(L.urls.map(async url => {
+      const resp = await fetch(url);
+      if (!resp.ok) throw new Error('GLB ' + resp.status + ' · ' + url);
+      return gltf.parseAsync(await resp.arrayBuffer(), '');
+    }))
+  ]);
   const grp = new THREE.Group(); grp.userData.layer = k; const meshes = [];
-  g.scene.updateMatrixWorld(true);
-  g.scene.traverse(o => { if (o.isMesh) meshes.push(o); });
+  for (const {scene} of modelos) {
+    scene.updateMatrixWorld(true);
+    scene.traverse(o => { if (o.isMesh) meshes.push(o); });
+  }
   // o GLTFLoader troca os espaços dos nomes por _ : os nós de cada peça procuram-se com a mesma regra
   const san = n => THREE.PropertyBinding.sanitizeNodeName(n || ''), dono = new Map(), pecas = [];
   (meta?.pecas || []).forEach((p, i) => { const id = -(i + 1), holder = new THREE.Group(); holder.userData.id = id; grp.add(holder);
@@ -458,7 +461,7 @@ async function load() {
   status('A iniciar o leitor IFC…');
   await api.Init(undefined, true);
   status('A ler Carrascal168.ifc…');
-  const buf = await (await fetch('./Carrascal168.ifc')).arrayBuffer();
+  const buf = await (await fetch('./Carrascal168.ifc?v=bb73d4e940f4')).arrayBuffer();
   const m = api.OpenModel(new Uint8Array(buf), { COORDINATE_TO_ORIGIN: false });
   const info = readInfo(api, WEBIFC, m);
   status('A gerar geometria…');
@@ -562,7 +565,7 @@ function buildTree() {   // elemento construtivo > (grupo ou piso) > conjunto ou
   const ecs = [...ELEMS, ...new Set(all.map(e => e.ec).filter(k => !ELEMS.includes(k)))];
   $('#tree').innerHTML = ecs.map(ec => {
     const es = all.filter(e => e.ec === ec).sort(porLinha); if (!es.length) return '';
-    // (Diogo, 01-12) um grupo com uma só linha não vale a pena: a peça (ou o conjunto) fica no nível de cima
+    // um grupo com uma só linha não vale a pena: a peça (ou o conjunto) fica no nível de cima
     if (nlinhas(es) === 1) return leaves(es, null);
     const soltos = es.filter(e => subDe(e) == null), subs = ordem([...new Set(es.map(subDe).filter(k => k != null))]);
     return det(ec, ec, es, leaves(soltos, null) + subs.map(k => { const ek = es.filter(e => subDe(e) === k); return nlinhas(ek) === 1 ? leaves(ek, null) : det(ec + '/' + k, k, ek, leaves(ek, k)); }).join(''));

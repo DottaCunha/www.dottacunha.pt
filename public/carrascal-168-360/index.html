@@ -3,10 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visita 360° · Carrascal 168</title>
-<!-- Visita 360 com o Photo Sphere Viewer 5.15.1 e o plugin de visita virtual (02-12-2026). Substituiu o visualizador próprio (decisão do Diogo, 02-12-2026; o antigo fica no histórico do git).
-     Lê o mesmo visita.json e as mesmas imagens (imagens/<conjunto>/<id>.jpg): os nós e as ligações do plugin são gerados aqui, nada é acertado à mão.
-     Cada imagem é equiretangular 2:1 com o centro virado para +Y do modelo e a rodar para +X, por isso o "yaw" do visualizador é atan2(dx, dy).
-     As folhas de estilo da biblioteca estão embutidas (o artefacto do Claude não carrega CSS de fora); o código vem do jsDelivr, com versões fixas. -->
+<!-- Photo Sphere Viewer 5.15.1 · Centro das imagens em +Y do modelo · yaw = atan2(dx, dy) -->
 <style>
 /*! Photo Sphere Viewer 5.15.1 (MIT): core + virtual-tour-plugin */
 /*!
@@ -751,6 +748,10 @@ select:hover,.bar button:hover{background:#35322d}
 .seta i::after{content:'';position:absolute;left:50%;top:56%;width:11px;height:11px;border-left:2px solid #fff;border-top:2px solid #fff;transform:translate(-50%,-50%) rotate(45deg)}
 .seta b{font:500 12px/1.2 system-ui,sans-serif;color:#fff;background:rgba(20,19,17,.5);padding:2px 8px;border-radius:999px;white-space:nowrap}
 .seta:hover,.seta:active{opacity:1}
+.lnk .lg{margin-right:.25em}
+.seta.duplex.psv-virtual-tour-link{pointer-events:none!important}
+.seta.duplex i,.seta.duplex b{pointer-events:auto}
+.seta.cima b{position:absolute;bottom:calc(100% + 5px)}
 @media (max-width:640px){header,.bar{padding:8px 10px}#onde{min-width:8em}
   /* telemóvel: os controlos ficam sempre numa só linha; o menu dos pontos encolhe e o link do modelo fica só "3D" */
   .sel{flex-wrap:nowrap;width:100%;gap:6px}.sel select{flex:1 1 auto;min-width:0}.sel>*:not(select){flex:0 0 auto}.lnk .lg{display:none}.lnk{padding:7px 10px}}
@@ -789,26 +790,32 @@ try {
   THREE = await import('three');
   ({ Viewer } = await import('@photo-sphere-viewer/core'));
   ({ VirtualTourPlugin } = await import('@photo-sphere-viewer/virtual-tour-plugin'));
-  // giroscópio: o botão só aparece onde o navegador dá acesso aos sensores (no artefacto do Claude estão bloqueados; no site funciona)
+
   try { ({ GyroscopePlugin } = await import('@photo-sphere-viewer/gyroscope-plugin')); } catch (e) {}
-  start(await (await fetch('./visita.json')).json());
+  start(await (await fetch('./visita.json?v=c265')).json());
 } catch (e) { console.error(e); report('Não foi possível carregar a visita (biblioteca ou visita.json).'); }
 
 function start(V) {
   const P = Object.fromEntries(V.pontos.map(p => [p.id, p])), rota = V.percurso.filter(id => P[id]);
   const conjuntos = V.conjuntos && V.conjuntos.length ? V.conjuntos : [{ id: 'base', nome: 'Blender' }];
-  if (/carrascal-168-360/.test(location.pathname)) $('#lnk3d').hidden = false;   // no site há o modelo 3D na pasta ao lado; no artefacto do Claude o link fica escondido
+  if (/carrascal-168-360/.test(location.pathname)) $('#lnk3d').hidden = false;
   const modos = V.modos || [{ id: 'dia', nome: 'Dia', sufixo: '' }]; let modo = modos[0];   // dia / noite: a pasta das imagens leva o sufixo do modo
   let conj = (conjuntos.find(c => c.id === V.predefinido) || conjuntos[0]).id, manter = null;   // manter: ao trocar de versão das imagens, a vista (direção e zoom) fica exatamente onde estava
   // um conjunto pode cobrir só alguns pontos ('pontos' no visita.json); os restantes mostram a imagem base
-  const tem = id => { const c = conjuntos.find(c => c.id === conj); return !c || !c.pontos || c.pontos.includes(id); };
-  // ---- (Diogo, 07-12) qualidade adaptativa: cada vista abre logo na imagem leve e, se o dispositivo e a rede derem, passa sozinha para a normal ou a alta.
+  const naC = id => P[id].piso === 2 || P[id].piso === 3;
+  const base = conjuntos.find(c => c.id === 'base');
+  // A escolha para os pisos 0 e 1 permanece guardada durante a visita ao duplex.
+  // Resolver também os destinos pré-carregados antes de atravessar a escada.
+  const versao = id => naC(id) ? base : conjuntos.find(c => c.id === conj && (!c.pontos || c.pontos.includes(id))) || base;
+  const perfil = id => naC(id) ? base.pisos23 : versao(id);
+  // ---- qualidade adaptativa: cada vista abre logo na imagem leve e, se o dispositivo e a rede derem, passa sozinha para a normal ou a alta.
   // Níveis por conjunto no visita.json ('niveis': {leve: 2048, alta: 7680}): leve e alta ficam em subpastas (imagens/<conjunto>/leve/<id>.jpg); a normal é a de sempre.
   const ORDEM = ['leve', 'normal', 'alta'];
-  const niveis = id => { const c = conjuntos.find(c => c.id === conj); const n = (c && tem(id) && c.niveis) || {}; return ORDEM.filter(k => k === 'normal' || n[k]); };
-  const caminho = (id, nv) => 'imagens/' + (tem(id) ? conj : 'base') + modo.sufixo + '/' + (nv && nv !== 'normal' ? nv + '/' : '') + id + '.jpg';
+  const niveis = id => ORDEM.filter(k => k === 'normal' || perfil(id).niveis?.[k]);
+  const caminho = (id, nv) => 'imagens/' + versao(id).id + modo.sufixo + '/' +
+    (nv && nv !== 'normal' ? nv + '/' : '') + id + '.jpg' + (naC(id) ? '?v=c265' : '');
   const primeiro = id => niveis(id)[0];
-  const larguraDe = (id, nv) => { const c = conjuntos.find(c => c.id === conj) || {}; return nv === 'normal' ? (tem(id) && c.largura) || 2048 : (c.niveis || {})[nv]; };
+  const larguraDe = (id, nv) => nv === 'normal' ? perfil(id).largura : perfil(id).niveis[nv];
   const maxTex = (() => { try { const g = document.createElement('canvas').getContext('webgl'); return g.getParameter(g.MAX_TEXTURE_SIZE); } catch (e) { return 4096; } })();
   const ecraGrande = matchMedia('(pointer:fine)').matches && Math.min(screen.width, screen.height) >= 700 && (navigator.deviceMemory || 8) >= 4;
   let mbps = null, escolha = 'auto', nivelAtual = null, vez = 0, blobAtual = null, pedido = null;
@@ -830,7 +837,8 @@ function start(V) {
     const nv = alvo(id); mostra(); if (nv === nivelAtual || ORDEM.indexOf(nv) < ORDEM.indexOf(nivelAtual)) return;
     pedido = new AbortController(); mostra();
     try { const t0 = performance.now(), r = await fetch(caminho(id, nv), { signal: pedido.signal }); if (!r.ok) throw new Error(r.status);
-      const b = await r.blob(); medir(b.size, performance.now() - t0); if (minha !== vez) return;
+      const b = await r.blob(); medir(b.size, performance.now() - t0);
+      if (minha !== vez || tour.getCurrentNode()?.id !== id) return;
       const u = URL.createObjectURL(b), velho = blobAtual, n = tour.getCurrentNode();
       await viewer.setPanorama(u, { transition: false, showLoader: false, position: viewer.getPosition(), zoom: viewer.getZoomLevel(), caption: n && n.caption });
       if (minha !== vez) { URL.revokeObjectURL(u); return; }
@@ -838,26 +846,36 @@ function start(V) {
       setTimeout(() => { if (minha === vez) melhora(id, nv); }, 0);   // com a rede já medida por esta imagem, pode ainda subir para a alta
     } catch (e) { if (e.name !== 'AbortError') console.warn('qualidade: fica a imagem ' + nivelAtual, e); }
     finally { if (minha === vez) { pedido = null; mostra(); } } };
+  const cancelarMelhoria = () => { ++vez; if (pedido) pedido.abort(); pedido = null; };
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const azim = (p, x, y) => Math.atan2(x - p.x, y - p.y);            // a partir de +Y, a rodar para +X = yaw do visualizador
   const olhar = p => ({ yaw: p.olhar ? azim(p, p.olhar[0], p.olhar[1]) : 0, pitch: (p.inclina || 0) * Math.PI / 180 });   // 'inclina': graus acima do horizonte
-  // (Diogo, 17-12) ao chegar por uma ligação olha-se na direção da viagem, a não ser que o ponto tenha em 'chegadas' um alvo para essa origem (onde a direção da viagem dava para uma parede)
-  const chegar = (de, para) => { const q = P[para], c = q.chegadas && q.chegadas[de]; return c ? { yaw: azim(q, c[0], c[1]), pitch: 0 } : q.chegada === 'olhar' ? olhar(q) : { yaw: azim(P[de], q.x, q.y), pitch: 0 }; };
-  // (Diogo, 04-12) o zoom mantém-se entre vistas: zU guarda o zoom de quem está a ver, antes de cada transição
+  // ao chegar por uma ligação olha-se na direção da viagem, a não ser que o ponto tenha em 'chegadas' um alvo para essa origem (onde a direção da viagem dava para uma parede)
+  const chegar = (de, para) => {
+    const ang = P[para].angulosChegada?.[de];
+    if (ang) return { yaw: ang[0]*Math.PI/180, pitch: ang[1]*Math.PI/180 };
+    const q = P[para], c = q.chegadas && q.chegadas[de]; return c ? { yaw: azim(q, c[0], c[1]), pitch: 0 } : q.chegada === 'olhar' ? olhar(q) : { yaw: azim(P[de], q.x, q.y), pitch: 0 }; };
+  // o zoom mantém-se entre vistas: zU guarda o zoom de quem está a ver, antes de cada transição
   let zU = 36;
   const ZOOM = 36;                                                    // campo de visão de 75° (entre 30° e 100°)
   // nós e ligações do plugin, gerados dos pontos
   const nos = () => V.pontos.map(p => ({
     id: p.id, name: p.nome, caption: p.nome + ' · piso ' + p.piso, panorama: caminho(p.id, primeiro(p.id)),
     links: (p.liga || []).filter(id => P[id]).map(id => { const q = P[id], pp = (p.pinos || {})[id], tx = pp ? pp[0] : q.x, ty = pp ? pp[1] : q.y, d = Math.hypot(tx - p.x, ty - p.y);
-      // (Diogo, 15-12) 'pinos' num ponto: {destino: [x, y, h]} põe o pin desse destino a meio de uma porta, h metros acima do chão de onde se está (1/4 da altura da porta), em vez de no chão do destino
+      // 'pinos' num ponto: {destino: [x, y, h]} põe o pin desse destino a meio de uma porta, h metros acima do chão de onde se está (1/4 da altura da porta), em vez de no chão do destino
       // o pin fica no chão do destino, visto da altura dos olhos de onde se está: conta com a diferença de cota entre pisos e com o patamar da escada
       // ('chao' = altura do chão do ponto acima do pavimento do piso). Limitado a ±60° para ficar sempre ao alcance da vista.
       const zc = z => (V.pisos ? V.pisos[String(z.piso)] : 0) + (z.chao || 0), dz = (pp ? zc(p) + (pp[2] || 0) : zc(q)) - (zc(p) - (p.chao || 0) + p.altura);
       return { nodeId: id, position: { yaw: azim(p, tx, ty), pitch: Math.max(-1.05, Math.min(1.05, Math.atan2(dz, Math.max(d, 0.5)))) } }; }),
   }));
   const seta = link => { const q = P[link.nodeId], cur = P[tour.getCurrentNode()?.id] || q;
-    const el = document.createElement('div'); el.className = 'seta'; el.innerHTML = '<i></i><b></b>';
+    const el = document.createElement('div'); el.className = naC(cur.id) ? 'seta duplex' : 'seta';
+    if ((cur.id === 'p3_patamar' && q.id === 'p3_quarto') ||
+        (cur.id === 'p2_patamar' && q.id === 'p1_patamar')) el.dataset.patamar = '1';
+    if (cur.id === 'p2_escada' && q.id === 'p2_quarto') el.dataset.quartoEscada = '1';
+    if ((cur.id === 'p2_sala' && q.id === 'p2_quarto') ||
+        (cur.id === 'p2_cozinha' && q.id === 'p2_varanda_tardoz')) el.classList.add('cima');
+    el.innerHTML = '<i></i><b></b>';
     el.lastChild.textContent = (q.piso > cur.piso ? '↑ ' : q.piso < cur.piso ? '↓ ' : '') + q.nome; return el; };
   const h0 = decodeURIComponent(location.hash.slice(1)), inicio = P[h0] ? h0 : rota[0];
   const viewer = new Viewer({
@@ -865,18 +883,18 @@ function start(V) {
     navbar: ['zoom', 'gyroscope', 'caption', 'fullscreen'], loadingTxt: 'A carregar…', touchmoveTwoFingers: false, mousewheelCtrlKey: false,
     lang: { gyroscope: 'Giroscópio', loading: 'A carregar…', zoom: 'Zoom', zoomOut: 'Afastar', zoomIn: 'Aproximar', fullscreen: 'Ecrã inteiro', menu: 'Menu', close: 'Fechar', loadError: 'Falta a imagem deste ponto.' },
     plugins: [...(GyroscopePlugin ? [GyroscopePlugin] : []), VirtualTourPlugin.withConfig({
-      positionMode: 'manual', renderMode: '2d', nodes: nos(), startNodeId: inicio, preload: true, showLinkTooltip: false,   // (Diogo, 10-12) sem popover nas setas
+      positionMode: 'manual', renderMode: '2d', nodes: nos(), startNodeId: inicio, preload: true, showLinkTooltip: false,   // sem popover nas setas
       arrowStyle: { element: seta, size: { width: 130, height: 72 } },
       // Por uma seta: roda para o destino e aproxima (dá a ideia de avançar) enquanto as imagens se fundem; depois o zoom volta ao normal.
       // Pelo percurso ou pelo menu: funde e roda até à vista de abertura do ponto. Com "reduzir movimento" no sistema, troca direta.
-      transitionOptions: (to, from, link) => (zU = viewer.getZoomLevel(), manter) ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? undefined : olhar(P[to.id]), zoomTo: zU }
+      transitionOptions: (to, from, link) => (cancelarMelhoria(), zU = viewer.getZoomLevel(), manter) ? { showLoader: false, effect: calmo ? 'none' : 'fade', rotation: false, speed: 350, rotateTo: manter.pos, zoomTo: manter.zoom } : calmo ? { effect: 'none', rotation: false, showLoader: false, rotateTo: link ? (naC(to.id) ? chegar(from.id, to.id) : undefined) : olhar(P[to.id]), zoomTo: zU }
         : link ? { showLoader: false, effect: 'fade', rotation: true, speed: 900, rotateTo: chegar(from.id, to.id), zoomTo: Math.min(90, zU + 28) }
         : { showLoader: false, effect: 'fade', rotation: true, speed: 1100, rotateTo: olhar(P[to.id]), zoomTo: zU },
     })],
   });
   const tour = viewer.getPlugin(VirtualTourPlugin);
   window.__psv = { viewer, tour };
-  // ---- (Diogo, 17-12, experiência) projeção Panini: com o campo largo, as bordas comprimem-se em vez de esticar e as verticais ficam direitas.
+  // ---- projeção Panini: com o campo largo, as bordas comprimem-se em vez de esticar e as verticais ficam direitas.
   // A esfera é capturada num cubo e cada pixel do ecrã é lido pela fórmula Panini geral (d = 0 é a perspetiva normal, d = 1 é a Panini clássica).
   // d sobe suavemente com o campo horizontal: 0 até 60°, 1 a partir de 100°. As setas e os cliques usam a mesma fórmula.
   let proj = 'panini'; try { proj = localStorage.getItem('c168-projecao') || 'panini'; } catch (e) {}
@@ -919,20 +937,57 @@ function start(V) {
     const r = base ? base.length() : 10, v = new THREE.Vector3(Math.cos(lat) * Math.sin(lon), Math.sin(lat), -Math.cos(lat) * Math.cos(lon)).applyMatrix3(new THREE.Matrix3().setFromMatrix4(c.matrixWorld));
     return v.multiplyScalar(r); };
   // as setas da visita são desenhadas pelo plugin em perspetiva: depois de cada desenho, são repostas na posição Panini
+  const tmpLegenda = new THREE.Vector3();
+  const legenda = (el, x, y) => {
+    const {width:w, height:h} = viewer.state.size, s = el.lastElementChild.style;
+    if (x < 0 || x > w || y < 15 || y > h - 25) { s.visibility = 'hidden'; return; }
+    s.visibility = '';
+    if (el.dataset.quartoEscada && h < 300 && !estado()) {
+      s.transform = x >= 92 ? 'translate(calc(-50% - 27px), -35px)' : 'translate(calc(50% + 27px), -35px)';
+      return;
+    }
+    s.transform = x < 90 || x > w - 90
+      ? `translateX(clamp(calc(50% + ${6-x}px), 0px, calc(${w-6-x}px - 50%)))` : '';
+  };
   const AR = tour.arrowsRenderer;
-  if (AR && AR.render) { const r0 = AR.render.bind(AR); AR.render = () => { r0(); if (!estado() || !AR.scene) return;
-    AR.scene.children.forEach(o => { const el = o.element; if (!el) return; o.updateMatrixWorld(); const p = dh.vector3ToViewerCoords(new THREE.Vector3().setFromMatrixPosition(o.matrixWorld));
-      if (p.x < -1e4) { el.style.display = 'none'; return; } el.style.display = ''; el.style.transform = `translate(-50%, -50%) translate(${p.x}px, ${p.y}px)`; }); }; }
+  if (AR && AR.render) {
+    const r0 = AR.render.bind(AR);
+    AR.render = () => {
+      r0();
+      const panini = estado();
+      if (!AR.scene) return;
+      AR.scene.children.forEach(o => {
+        const el = o.element;
+        if (!el) return;
+        const duplex = el.classList.contains('duplex');
+        if (!panini && (!duplex || el.style.display === 'none')) return;
+        if (!panini && !el.dataset.patamar) {
+          const a = tmpLegenda.setFromMatrixPosition(o.matrixWorld).project(cam()), v = viewer.state.size;
+          legenda(el, (a.x+1)*v.width/2, (1-a.y)*v.height/2);
+          return;
+        }
+        o.updateMatrixWorld();
+        const p = dh.vector3ToViewerCoords(tmpLegenda.setFromMatrixPosition(o.matrixWorld));
+        if (p.x < -1e4) { el.style.display = 'none'; return; }
+        el.style.display = '';
+        // Evitar que a barra tape as setas dos patamares num telemóvel horizontal.
+        // Ajustar apenas o controlo 2D, mantendo a posição da porta no espaço.
+        const y = el.dataset.patamar ? Math.min(p.y, Math.max(viewer.state.size.height - 82, p.y - 86)) : p.y;
+        if (duplex) legenda(el, p.x, y);
+        el.style.transform = `translate(-50%, -50%) translate(${p.x}px, ${y}px)`;
+      });
+    };
+  }
   for (const [k, nome] of [['panini', 'Panini'], ['normal', 'Normal']]) { const b = document.createElement('button'); b.type = 'button'; b.textContent = nome; b.setAttribute('aria-pressed', k === proj);
     b.onclick = () => { proj = k; try { localStorage.setItem('c168-projecao', k); } catch (e) {} for (const x of $('#proj').children) x.setAttribute('aria-pressed', x === b); viewer.needsUpdate(); };
     $('#proj').append(b); }
   const ui = id => { const cur = P[id], i = rota.indexOf(id);
-    $('#ponto').value = id;   // (Diogo, 03-12) sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
+    $('#ponto').value = id;   // sem a barra de baixo (anterior / seguinte): anda-se pelos pins, pelo duplo clique e pelo menu dos pontos
     try { history.replaceState(null, '', '#' + id); } catch (e) {} };
   tour.addEventListener('node-changed', ({ node, data }) => { ui(node.id); botoes(); manter = null; melhora(node.id); $('#lnk3d').href = '../carrascal-168-3d/#' + node.id;   // o modelo 3D abre no mesmo ponto
     if (data.fromLink && !calmo && Math.abs(viewer.getZoomLevel() - zU) > 1) viewer.animate({ zoom: zU, speed: 500 }); });
   const go = id => { if (P[id]) tour.setCurrentNode(id); };
-  // (Diogo, 03-12) duplo clique (ou duplo toque): avança para o pin que está em frente, isto é, o mais próximo da direção para onde se está a olhar
+  // duplo clique (ou duplo toque): avança para o pin que está em frente, isto é, o mais próximo da direção para onde se está a olhar
   // (até 40° para cada lado); se não houver nenhum, não faz nada.
   viewer.addEventListener('dblclick', () => { const n = tour.getCurrentNode(); if (!n || !n.links || !n.links.length) return;
     const y = viewer.getPosition().yaw, dif = a => Math.abs(Math.atan2(Math.sin(a - y), Math.cos(a - y)));
@@ -946,18 +1001,23 @@ function start(V) {
   // versões das imagens: botões (um por conjunto). Num ponto que o conjunto escolhido não cobre mostra-se a imagem base e o botão fica esbatido.
   const cobre = (c, id) => !c.pontos || c.pontos.includes(id);
   const botoes = () => { const id = tour.getCurrentNode()?.id || inicio;
+    for (const b of $('#qual').children)
+      b.hidden = b.dataset.nivel === 'alta' && !naC(id) && !conjuntos.some(c => c.niveis?.alta <= maxTex);
     for (const b of $('#conj').children) { const c = conjuntos.find(c => c.id === b.dataset.id);
-      b.setAttribute('aria-pressed', c.id === conj); b.classList.toggle('falta', !cobre(c, id)); b.title = cobre(c, id) ? '' : 'Este ponto ainda não tem imagem nesta versão: mostra-se a do Blender'; } };
+      b.hidden = naC(id) && c !== base;
+      b.disabled = naC(id);
+      b.setAttribute('aria-pressed', c.id === (naC(id) ? base.id : conj));
+      b.classList.toggle('falta', !cobre(c, id)); b.title = cobre(c, id) ? '' : 'Este ponto ainda não tem imagem nesta versão: mostra-se a do Blender'; } };
   for (const c of conjuntos) { const b = document.createElement('button'); b.type = 'button'; b.dataset.id = c.id; b.textContent = c.curto || c.nome;
-    b.onclick = () => { if (conj === c.id) return; conj = c.id; const id = tour.getCurrentNode().id, pos = viewer.getPosition(), z = viewer.getZoomLevel();
+    b.onclick = () => { if (!tour.getCurrentNode() || naC(tour.getCurrentNode().id) || conj === c.id) return; conj = c.id; const id = tour.getCurrentNode().id, pos = viewer.getPosition(), z = viewer.getZoomLevel();
       manter = { pos, zoom: z }; tour.setNodes(nos(), id); botoes(); };
     $('#conj').append(b); }
   // qualidade: automática (pelo dispositivo e pela rede) ou fixa; a alta só aparece se existir e se a placa gráfica aguentar a textura
-  const temNivel = k => conjuntos.some(c => c.niveis && c.niveis[k] && c.niveis[k] <= maxTex);
+  const temNivel = k => [...conjuntos, base.pisos23].some(c => c.niveis?.[k] <= maxTex);
   const QUAL = [['auto', 'Auto'], ...(temNivel('leve') ? [['leve', 'Leve']] : []), ['normal', 'Normal'], ...(temNivel('alta') ? [['alta', 'Alta']] : [])];
   if (!QUAL.some(q => q[0] === escolha)) escolha = 'auto';
-  for (const [k, nome] of QUAL) { const b = document.createElement('button'); b.type = 'button'; b.textContent = nome; b.setAttribute('aria-pressed', k === escolha);
-    b.onclick = () => { escolha = k; try { localStorage.setItem('c168-qualidade', k); } catch (e) {}
+  for (const [k, nome] of QUAL) { const b = document.createElement('button'); b.type = 'button'; b.dataset.nivel = k; b.textContent = nome; b.setAttribute('aria-pressed', k === escolha);
+    b.onclick = () => { if (!tour.getCurrentNode()) return; escolha = k; try { localStorage.setItem('c168-qualidade', k); } catch (e) {}
       for (const x of $('#qual').children) x.setAttribute('aria-pressed', x === b);
       const id = tour.getCurrentNode().id; if (ORDEM.indexOf(alvo(id)) < ORDEM.indexOf(nivelAtual)) { manter = { pos: viewer.getPosition(), zoom: viewer.getZoomLevel() }; tour.setNodes(nos(), id); } else melhora(id); };
     $('#qual').append(b); }
@@ -968,7 +1028,7 @@ function start(V) {
     noite: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>' };
   for (const m of modos) { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', m === modo);
     if (ICO[m.id]) { b.innerHTML = ICO[m.id]; b.setAttribute('aria-label', m.nome); b.title = m.nome; } else b.textContent = m.nome;
-    b.onclick = () => { if (modo === m) return; modo = m; for (const x of $('#modo').children) x.setAttribute('aria-pressed', x === b);
+    b.onclick = () => { if (!tour.getCurrentNode() || modo === m) return; modo = m; for (const x of $('#modo').children) x.setAttribute('aria-pressed', x === b);
       const id = tour.getCurrentNode().id; manter = { pos: viewer.getPosition(), zoom: viewer.getZoomLevel() }; tour.setNodes(nos(), id); };
     $('#modo').append(b); }
   $('#modo').hidden = modos.length < 2;

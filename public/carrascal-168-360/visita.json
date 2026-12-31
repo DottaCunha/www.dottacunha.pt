@@ -1,6 +1,4 @@
 {
- "nota": "Visita 360 do Carrascal 168. Coordenadas do modelo (x, y em metros); no Blender x = x - 4.224. 'altura' é a dos olhos acima do pavimento do piso. 'olhar' é o ponto para onde a vista abre. 'liga' são os pontos para onde se pode ir a partir deste (setas no chão). 'percurso' é a ordem do botão Seguinte. O ponto p2_escada fica no segundo patamar da escada do sótão (56 cm acima do piso 2): daí a altura de 2,06. 'costura' é a direção (graus a partir de +Y, a rodar para +X) onde fica a emenda do panorama no render e na IA: escolhida num pano liso; as imagens publicadas já vêm rodadas de volta (centro em +Y). 'exposicao' num ponto vale só para esse ponto (exteriores). 'chao' é a altura do chão do ponto acima do pavimento do piso (patamar da escada): serve para pôr os pins à cota certa. 'chegada':'olhar' faz com que, ao chegar por um pin, a vista rode para 'olhar' (com 'inclina' graus acima do horizonte) em vez de ficar na direção em que se vinha. (04-12) Escada comum: entrada do prédio no piso 0, patamares de acesso aos pisos 1 e 2 e patamares intermédios ('chao' acima do piso de baixo). (05-12) p1_is: casa de banho do piso 1, no mesmo sítio da do piso 2; liga só ao patamar do 1.º andar (o piso 1 não tem outros pontos). (06-12) p0_is: casa de banho do piso 0, no mesmo sítio das dos pisos 1 e 2; liga só à entrada do prédio (o piso 0 não tem outros pontos). (07-12) Racionalização a pedido do Diogo: 17 pontos. Saíram os patamares intermédios da escada comum (as entradas dos pisos ligam-se diretamente); a entrada e o corredor do piso 2 juntaram-se num ponto (p2_porta_quarto, junto à porta do quarto: vê o quarto, a casa de banho e a sala); o quarto do sótão ficou com um só ponto (p3_quarto, aos pés da cama, em vez de p3_quarto + p3_trapeira). 'niveis' e 'largura' num conjunto: níveis de qualidade das imagens (subpastas leve/ e alta/) para o visualizador adaptativo. (15-12) Piso 0: p0_corredor, p0_cozinha, p0_sala e p0_quarto, com base nos do piso 1; o quarto fica na plataforma (+0,35: 'chao' 0,35, altura 1,85). p0_is passa a ligar ao corredor do apartamento. (15-12) 'pinos' num ponto: {destino: [x, y, h]} põe o pin desse destino a meio de uma porta, h metros acima do chão de onde se está (Diogo: a 1/4 da altura da porta), em vez de no chão do destino; calculado para todas as ligações que atravessam uma porta. (15-12, regra do Diogo) se de um ponto se vê toda a porta de um compartimento, há um pin para esse compartimento (na porta): p1_cozinha→p1_quarto_2, p2_sala→p2_quarto, p2_escada→p2_quarto, p2_cozinha→p2_varanda_tardoz (calculado com raios sobre o IFC; vê-se toda = 12 raios em 12, sem atravessar outra porta). (15-12) Jardim: p0_jardim_deck (no deck) e p0_jardim_fundo (junto ao muro do fundo, ao centro); pontos de exterior.",
- "exposicao": 1.5,
  "pisos": {
   "0": 0.0,
   "1": 3.75,
@@ -565,6 +563,11 @@
      1.54,
      4.49,
      0.51
+    ],
+    "p1_patamar": [
+     1.85,
+     2.22,
+     -0.9062
     ]
    },
    "exposicao": 2.0,
@@ -572,6 +575,12 @@
     "p1_patamar": [
      2.326,
      1.052
+    ]
+   },
+   "angulosChegada": {
+    "p2_porta_quarto": [
+     -166,
+     -37
     ]
    }
   },
@@ -777,7 +786,13 @@
      0.51
     ]
    },
-   "exposicao": 0.8
+   "exposicao": 0.8,
+   "angulosChegada": {
+    "p2_cozinha": [
+     -63,
+     -22
+    ]
+   }
   },
   {
    "id": "p2_varanda_tardoz",
@@ -857,8 +872,8 @@
    "y": 4.6,
    "altura": 1.45,
    "olhar": [
-    2.74,
-    3.0
+    3.39,
+    4.62
    ],
    "liga": [
     "p2_escada",
@@ -873,7 +888,19 @@
      0.51
     ]
    },
-   "exposicao": 1.0
+   "exposicao": 1.0,
+   "chegada": "olhar",
+   "inclina": -31,
+   "chegadas": {
+    "p3_is": [
+     4.130000000000001,
+     4.6
+    ],
+    "p3_quarto": [
+     -0.41999999999999993,
+     3.749999999999999
+    ]
+   }
   },
   {
    "id": "p3_is",
@@ -926,7 +953,15 @@
      0.53
     ]
    },
-   "exposicao": 0.8
+   "exposicao": 0.8,
+   "chegada": "olhar",
+   "inclina": -12,
+   "chegadas": {
+    "p3_terraco": [
+     5.260000000000001,
+     3.3500000000000005
+    ]
+   }
   },
   {
    "id": "p3_terraco",
@@ -989,7 +1024,15 @@
   {
    "id": "base",
    "nome": "Blender",
-   "curto": "Blender"
+   "curto": "Blender",
+   "largura": 3840,
+   "pisos23": {
+    "largura": 3840,
+    "niveis": {
+     "leve": 2048,
+     "alta": 4096
+    }
+   }
   },
   {
    "id": "ia_v6",
@@ -998,21 +1041,8 @@
    "pontos": [
     "p0_entrada",
     "p1_patamar",
-    "p2_patamar",
-    "p2_porta_quarto",
-    "p2_quarto",
-    "p2_cozinha",
-    "p2_varanda_rua",
-    "p2_sala",
-    "p2_varanda_tardoz",
-    "p2_escada",
-    "p3_patamar",
-    "p3_is",
-    "p3_quarto",
-    "p3_terraco",
     "p0_is",
-    "p1_is",
-    "p2_is"
+    "p1_is"
    ],
    "largura": 3840,
    "niveis": {
@@ -1021,8 +1051,6 @@
    }
   }
  ],
- "exposicao_noite": 3.4,
- "fundo_noite": 0.25,
  "modos": [
   {
    "id": "dia",
@@ -1035,12 +1063,5 @@
    "sufixo": "_noite"
   }
  ],
- "predefinido": "ia_v6",
- "reflexo_vidro_interior": 0.33,
- "reflexo_vidro_interior_noite": 0.6,
- "ceu_noite": 0.25,
- "nota_luz": "(11-12, estudo de iluminação) luzes na escala real (IFC/luminarias.json): exposição de noite de 1,4 para 3,4 (exteriores +2); a foto da vista e o céu da cidade descem para 0,25, para a rua ficar com o mesmo aspeto. De dia não muda.",
- "nota_exposicao_dia": "(Diogo, 15-12, 19:40) sol de dia a 15 de julho às 11:00 (atualiza_render.py) e exposição de dia por ponto ('exposicao' em cada ponto): ~1,0 nas salas e cozinhas do tardoz (onde o sol entra), 2,3 nos quartos e na cozinha do lado da rua, 1,8 a 2,1 em corredores, patamares e casas de banho, 0,8 a 1,0 no sótão; exteriores entre -1,8 e -3,0. Calibrado em baixa resolução (out/cal). A 'exposicao' da visita (1,5) fica só como valor por omissão. (Diogo, 15-12, 03:24) de dia, exposição 1,5 em todos os pontos de interior (era 0,8); os de exterior mantêm a sua. (Diogo, 11-12) de dia, exposição 2,0 nos pontos do piso 1 (pouca luz natural); os outros ficam com a da visita (1,2)",
- "balanco_brancos_noite": 4000,
- "nota_chegadas": "(Diogo, 17-12) 'chegadas': para cada ponto de origem, o ponto [x, y] para onde se fica a olhar ao chegar por essa ligação (em vez da direção da viagem), quando a direção da viagem dava para uma parede; calculado com raios no modelo (logs/scripts/analisa_vistas_parede.py). Sem entrada, mantém-se a direção da viagem."
+ "predefinido": "ia_v6"
 }
