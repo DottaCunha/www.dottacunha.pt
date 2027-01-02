@@ -792,7 +792,7 @@ try {
   ({ VirtualTourPlugin } = await import('@photo-sphere-viewer/virtual-tour-plugin'));
 
   try { ({ GyroscopePlugin } = await import('@photo-sphere-viewer/gyroscope-plugin')); } catch (e) {}
-  start(await (await fetch('./visita.json?v=c265')).json());
+  start(await (await fetch('./visita.json?v=c272')).json());
 } catch (e) { console.error(e); report('Não foi possível carregar a visita (biblioteca ou visita.json).'); }
 
 function start(V) {
@@ -813,7 +813,7 @@ function start(V) {
   const ORDEM = ['leve', 'normal', 'alta'];
   const niveis = id => ORDEM.filter(k => k === 'normal' || perfil(id).niveis?.[k]);
   const caminho = (id, nv) => 'imagens/' + versao(id).id + modo.sufixo + '/' +
-    (nv && nv !== 'normal' ? nv + '/' : '') + id + '.jpg' + (naC(id) ? '?v=c265' : '');
+    (nv && nv !== 'normal' ? nv + '/' : '') + id + '.jpg' + (naC(id) ? '?v=c272' : '');
   const primeiro = id => niveis(id)[0];
   const larguraDe = (id, nv) => nv === 'normal' ? perfil(id).largura : perfil(id).niveis[nv];
   const maxTex = (() => { try { const g = document.createElement('canvas').getContext('webgl'); return g.getParameter(g.MAX_TEXTURE_SIZE); } catch (e) { return 4096; } })();
